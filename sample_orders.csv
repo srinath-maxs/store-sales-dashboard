@@ -1,0 +1,2803 @@
+Order ID,Order Date,Customer ID,Country,Channel,Product,Category,Quantity,Unit Price,Discount %
+#2142,2025-09-21,C0832,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2600,2025-11-16,C1167,United States,WhatsApp,Knot Studs,Studs,1,15,15
+#1137,2025-02-12,C0106,Australia,Instagram,Mini Hoops,Hoops,1,16,0
+#1991,2025-08-25,C0718,United States,Instagram,Twist Hoops,Hoops,1,20,10
+#2446,2025-10-29,C1044,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#1367,2025-04-06,C0277,Germany,Website,Mini Hoops,Hoops,1,16,0
+#1383,2025-04-10,C0287,Canada,Instagram,Bar Drops,Drops,1,19,0
+#2218,2025-10-04,C0888,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#2638,2025-11-20,C1199,Germany,WhatsApp,Leaf Drops,Drops,2,22,0
+#1171,2025-02-19,C0130,Germany,Instagram,Star Studs,Studs,1,12,0
+#1690,2025-06-27,C0173,United States,Instagram,Knot Studs,Studs,2,15,15
+#2418,2025-10-26,C1025,Canada,Website,Twist Hoops,Hoops,1,20,0
+#1516,2025-05-15,C0386,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2033,2025-09-01,C0753,India,Instagram,Bar Drops,Drops,1,19,0
+#2039,2025-09-03,C0758,United Kingdom,Instagram,Pearl Studs,Studs,1,14,10
+#1794,2025-07-20,C0257,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1754,2025-07-11,C0548,,Website,TWIST HOOPS,Hoops,1,20,15
+#2950,2025-12-31,C1430,United States,Website,Pearl Studs,Studs,1,14,0
+#1734,2025-07-07,C0533,United States,Pop-up stall,Star Studs,Studs,1,12,0
+#1273,2025-03-13,C0204,United Kingdom,Pop-up stall,Pearl Studs,Studs,1,14,10
+#2322,2025-10-15,C0963,United States,Instagram,Knot Studs,Studs,2,15,0
+#2628,2025-11-19,C1192,India,Website,STAR STUDS,Studs,1,12,0
+#2628,2025-11-19,C1192,India,Website,Knot Studs,Studs,1,15,0
+#1812,2025-07-22,C0589,United States,Instagram,Leaf Drops,Drops,1,22,0
+#1743,2025-07-08,C0542,Canada,WhatsApp,Mini Hoops,Hoops,1,16,10
+#1676,2025-06-23,C0494,,Instagram,Pearl Studs,Studs,1,14,0
+#1473,2025-05-03,C0351,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2734,2025-11-30,C1270,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,15
+#1863,2025-08-03,C0620,United Kingdom,Pop-up stall,Knot Studs,Studs,1,15,0
+#2602,2025-11-16,C1168,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#2376,2025-10-22,C0345,Germany,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#1785,2025-07-19,C0571,India,Instagram,Star Studs,Studs,2,12,0
+#2160,2025-09-26,C0845,United States,Instagram,Mini Hoops,Hoops,1,16,15
+#1199,2025-02-25,C0130,Germany,Pop-up stall,Star Studs,Studs,1,12,10
+#1302,2025-03-21,C0227,United States,Website,Ear Cuff,Cuffs,1,13,0
+#1525,2025-05-16,C0393,Canada,Instagram,Chunky Hoops,Hoops,1,24,0
+#2677,2025-11-23,C1230,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#1295,2025-03-19,C0150,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2805,2025-12-10,C0820,United States,Instagram,Chunky Hoops,Hoops,2,24,0
+#2840,2025-12-14,C1345,United States,Instagram,LEAF DROPS,Drops,1,$22,0
+#1067,2025-01-23,C0027,Australia,WhatsApp,Twist Hoops,Hoops,2,20,0
+#1157,2025-02-15,C0122,Australia,WhatsApp,Chunky Hoops,Hoops,1,$24,0
+#2325,2025-10-16,C0966,United Kingdom,Website,Bar Drops,Drops,1,19,0
+#2661,2025-11-22,C1219,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#2430,2025-10-27,C1034,Australia,Instagram,Pearl Studs,Studs,1,14,0
+#1103,2025-02-05,C0081,India,Website,Everyday Set of 3,Sets,1,39,0
+#1241,2025-03-06,C0182,Australia,Website,Mini Hoops,Hoops,1,$16,0
+#1962,2025-08-19,C0068,Australia,Instagram,Leaf Drops,Drops,1,22,0
+#2563,2025-11-11,C0781,United States,Instagram,Twist Hoops,Hoops,1,20,10
+#1140,2025-02-12,C0109,Australia,Instagram,Mini Hoops,Hoops,1,16,0
+#2859,2025-12-16,C1359,India,Website,Pearl Studs,Studs,2,14,0
+#2129,2025-09-18,C0822,Canada,Website,Chunky Hoops,Hoops,1,24,0
+#1260,2025-03-10,C0196,United States,Website,Leaf Drops,Drops,1,22,0
+#2130,2025-09-18,C0823,Canada,Website,Bar Drops,Drops,1,19,0
+#2740,2025-12-01,C1273,United Kingdom,Website,EVERYDAY SET OF 3,Sets,1,39,0
+#1373,2025-04-08,C0282,United States,Website,Ear Cuff,Cuffs,1,13,0
+#2351,2025-10-18,C0984,Canada,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#1343,2025-03-30,C0262,United Kingdom,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#2871,2025-12-18,C1367,United Kingdom,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2465,2025-11-01,C1060,Germany,WhatsApp,Leaf Drops,Drops,1,22,0
+#2336,2025-10-16,C0974,United States,website ,STAR STUDS,Studs,1,12,0
+#2020,2025-08-30,C0742,Canada,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2668,2025-11-22,C0905,Australia,Website,Bar Drops,Drops,1,19,0
+#1002,2025-01-01,C0002,United Kingdom,Website,Knot Studs,Studs,1,15,15
+#2164,2025-09-26,C0847,Canada,Website,Mini Hoops,Hoops,1,16,15
+#1756,2025-07-12,C0549,United States,Website,Twist Hoops,Hoops,2,20,0
+#2763,2025-12-04,C1290,United States,Website,Mini Hoops,Hoops,1,$16,0
+#2030,2025-08-31,C0750,Canada,Instagram,Everyday Set of 3,Sets,2,39,0
+#1239,2025-03-05,C0181,United Kingdom,Pop-up stall,Ear Cuff,Cuffs,2,13,0
+#1775,2025-07-16,C0152,Canada,Instagram,Ear Cuff,Cuffs,1,13,0
+#2700,2025-11-26,C1245,Canada,Instagram,Knot Studs,Studs,1,15,0
+#2311,2025-10-13,C0954,Germany,Instagram,Mini Hoops,Hoops,1,16,15
+#2458,2025-10-31,C0202,India,instagram ,Twist Hoops,Hoops,1,20,0
+#2610,2025-11-17,C1175,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1419,2025-04-19,C0313,Canada,Instagram,Star Studs,Studs,1,12,0
+#1452,2025-04-27,C0334,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#2493,2025-11-05,C1085,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2113,2025-09-15,C0809,Germany,Website,Knot Studs,Studs,1,15,10
+#1309,2025-03-22,C0233,Canada,website ,Chunky Hoops,Hoops,1,24,10
+#2921,2025-12-26,C1409,United Kingdom,WhatsApp,Pearl Studs,Studs,1,14,0
+#2219,2025-10-04,C0889,India,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1611,2025-06-06,C0423,United States,Website,Mini Hoops,Hoops,1,16,10
+#2929,2025-12-27,C1416,United States,website ,Everyday Set of 3,Sets,1,39,10
+#2450,2025-10-30,C1047,United Kingdom,Instagram,Pearl Studs,Studs,2,14,0
+#1379,2025-04-09,C0285,United States,Website,Twist Hoops,Hoops,1,20,0
+#1984,2025-08-24,C0713,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2284,2025-10-11,C0938,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#2432,2025-10-27,C0212,Australia,WhatsApp,Star Studs,Studs,1,12,10
+#2167,2025-09-26,C0849,United States,Instagram,Bar Drops,Drops,1,19,0
+#1365,2025-04-06,C0275,United Kingdom,Website,Leaf Drops,Drops,1,22,15
+#1198,2025-02-25,C0149,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2922,2025-12-26,C1410,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#1897,2025-08-08,C0649,United States,Website,LEAF DROPS,Drops,1,22,10
+#2699,2025-11-26,C1244,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1667,2025-06-21,C0487,United Kingdom,Instagram,Chunky Hoops,Hoops,2,$24,0
+#1467,2025-05-02,C0017,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#2353,2025-10-18,C0822,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#2356,2025-10-19,C0405,United Kingdom,Instagram,Ear Cuff,Cuffs,2,13,0
+#1900,2025-08-09,C0023,United States,Website,Everyday Set of 3,Sets,1,39,0
+#2118,2025-09-16,C0814,United States,WhatsApp,Bar Drops,Drops,1,19,0
+#2603,2025-11-16,C1169,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1528,2025-05-17,C0229,India,Instagram,Chunky Hoops,Hoops,2,24,0
+#1252,2025-03-08,C0190,United States,Instagram,Everyday Set of 3,Sets,1,39,10
+#1437,2025-04-23,C0325,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1531,2025-05-18,C0397,United Kingdom,Website,Twist Hoops,Hoops,1,20,0
+#1532,2025-05-18,C0398,United States,instagram ,Knot Studs,Studs,1,15,0
+#2274,2025-10-09,C0931,United States,Pop-up stall,Leaf Drops,Drops,1,22,10
+#1508,2025-05-13,C0378,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1160,2025-02-16,C0124,India,Instagram,Ear Cuff,Cuffs,1,13,0
+#2366,2025-10-20,C0992,Germany,Website,Ear Cuff,Cuffs,1,13,10
+#1304,2025-03-22,C0229,India,Instagram,Ear Cuff,Cuffs,1,13,0
+#1637,2025-06-14,C0469,Canada,Website,Star Studs,Studs,1,12,0
+#2672,2025-11-23,C1134,United Kingdom,Website,Everyday Set of 3,Sets,1,39,10
+#1325,2025-03-27,C0245,Australia,Instagram,Mini Hoops,Hoops,1,16,0
+#1606,2025-06-04,C0449,Australia,Instagram,Twist Hoops,Hoops,1,20,10
+#1957,2025-08-18,C0692,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2537,2025-11-09,C1120,United States,Website,Knot Studs,Studs,1,15,0
+#1498,2025-05-09,C0106,Australia,Website,Star Studs,Studs,1,12,0
+#1048,2025-01-17,C0039,United States,Instagram,Pearl Studs,Studs,1,14,10
+#2567,2025-11-12,C1142,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2044,2025-09-03,C0762,United States,Instagram,Bar Drops,Drops,1,19,0
+#2267,2025-10-09,C0926,Germany,Website,Mini Hoops,Hoops,1,16,0
+#2123,2025-09-16,C0818,Germany,Instagram,Leaf Drops,Drops,1,22,10
+#1912,2025-08-10,C0661,Canada,WhatsApp,Mini Hoops,Hoops,1,16,10
+#1798,2025-07-20,C0579,Australia,Instagram,Chunky Hoops,Hoops,1,24,0
+#1479,2025-05-04,C0035,United States,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2320,2025-10-15,C0376,United States,Instagram,Star Studs,Studs,1,12,10
+#2733,2025-11-30,C1269,Australia,Website,Star Studs,Studs,1,12,0
+#1842,2025-07-29,C0605,United States,instagram ,Twist Hoops,Hoops,1,20,0
+#1103,2025-02-05,C0081,India,Website,Everyday Set of 3,Sets,1,39,0
+#2269,2025-10-09,C0928,United States,Pop-up stall,Bar Drops,Drops,1,19,0
+#1976,2025-08-23,C0706,India,Website,Knot Studs,Studs,2,15,10
+#1647,2025-06-15,C0475,Canada,WhatsApp,Star Studs,Studs,1,12,0
+#2695,2025-11-26,C1241,Australia,Website,Twist Hoops,Hoops,1,20,10
+#1913,2025-08-10,C0655,Canada,Pop-up stall,Knot Studs,Studs,1,15,0
+#1676,2025-06-23,C0494,,Instagram,Pearl Studs,Studs,1,14,0
+#2021,2025-08-30,C0743,United Kingdom,Website,Everyday Set of 3,Sets,1,39,15
+#2584,2025-11-14,C0582,United States,instagram ,Ear Cuff,Cuffs,1,13,0
+#2448,2025-10-30,C1046,Australia,Website,Mini Hoops,Hoops,1,16,0
+#2517,2025-11-07,C1103,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#2634,2025-11-20,C1195,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#2190,2025-09-30,C0868,United States,Instagram,Pearl Studs,Studs,1,14,15
+#1327,2025-03-28,C0247,Australia,website ,EVERYDAY SET OF 3,Sets,1,39,0
+#1808,2025-07-22,C0586,Australia,Instagram,Leaf Drops,Drops,1,22,10
+#1266,2025-03-10,C0199,United Kingdom,WhatsApp,Knot Studs,Studs,1,15,15
+#1522,2025-05-15,C0390,United States,Pop-up stall,Pearl Studs,Studs,1,14,10
+#1295,2025-03-19,C0150,United States,Pop-up stall,Leaf Drops,Drops,1,22,0
+#2890,2025-12-21,C1382,United States,Pop-up stall,Leaf Drops,Drops,1,22,0
+#1343,2025-03-30,C0262,United Kingdom,Pop-up stall,LEAF DROPS,Drops,1,22,0
+#2574,2025-11-13,C1147,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2173,2025-09-27,C0819,India,Website,Chunky Hoops,Hoops,1,24,0
+#2601,2025-11-16,C0324,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,15
+#2485,2025-11-04,C1077,India,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#1999,2025-08-26,C0724,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2743,2025-12-01,C1275,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#1254,2025-03-08,C0047,United States,Website,Chunky Hoops,Hoops,1,24,0
+#2173,2025-09-27,C0819,India,Website,Knot Studs,Studs,1,15,0
+#2342,2025-10-17,C0717,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#2722,2025-11-29,C1260,United States,Instagram,Knot Studs,Studs,1,15,0
+#1778,2025-07-17,C0565,United States,Website,Mini Hoops,Hoops,1,16,15
+#2843,2025-12-15,C1347,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#2239,2025-10-05,C0903,United States,Pop-up stall,Leaf Drops,Drops,1,22,15
+#2518,2025-11-07,C1104,United States,Instagram,Leaf Drops,Drops,1,22,0
+#1420,2025-04-20,C0314,Australia,Pop-up stall,Leaf Drops,Drops,1,$22,0
+#1019,2025-01-08,C0018,United States,Instagram,Bar Drops,Drops,1,19,0
+#1928,2025-08-13,C0470,Australia,Pop-up stall,Ear Cuff,Cuffs,1,13,15
+#1563,2025-05-25,C0269,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2909,2025-12-24,C1399,India,Website,Twist Hoops,Hoops,1,20,0
+#1545,2025-05-22,C0406,Germany,instagram ,Everyday Set of 3,Sets,1,39,0
+#2903,2025-12-23,C1395,Canada,WhatsApp,Pearl Studs,Studs,1,14,0
+#1324,2025-03-27,C0244,United Kingdom,Instagram,Bar Drops,Drops,1,19,10
+#1566,2025-05-26,C0420,Canada,Instagram,Ear Cuff,Cuffs,1,13,10
+#2745,2025-12-01,C1277,Canada,Instagram,Mini Hoops,Hoops,1,16,10
+#1109,2025-02-06,C0085,United Kingdom,Instagram,Twist Hoops,Hoops,1,$20,0
+#2488,2025-11-05,C1080,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1742,2025-07-08,C0541,India,Instagram,Chunky Hoops,Hoops,1,24,0
+#1251,2025-03-07,C0189,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1566,2025-05-26,C0420,Canada,Instagram,Twist Hoops,Hoops,1,20,10
+#1135,2025-02-12,C0039,United States,Instagram,Star Studs,Studs,2,12,0
+#1663,2025-06-20,C0134,United States,Instagram,Star Studs,Studs,1,12,0
+#2836,2025-12-14,C0316,United Kingdom,Pop-up stall,Leaf Drops,Drops,1,22,0
+#2135,2025-09-19,C0303,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,0
+#2680,2025-11-23,C0770,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#1740,2025-07-08,C0539,India,instagram ,Pearl Studs,Studs,1,14,0
+#2209,2025-10-02,C0881,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#1148,2025-02-13,C0116,United Kingdom,Website,Knot Studs,Studs,1,15,0
+#1804,2025-07-21,C0065,India,Website,Star Studs,Studs,1,12,0
+#2935,2025-12-28,C1419,Australia,Instagram,Pearl Studs,Studs,1,14,10
+#2943,2025-12-30,C1426,United States,Website,Mini Hoops,Hoops,1,16,0
+#1593,2025-05-31,C0440,India,Website,Ear Cuff,Cuffs,1,13,0
+#2506,2025-11-06,C1095,Germany,Website,Leaf Drops,Drops,1,22,10
+#1305,2025-03-22,C0230,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#1596,2025-06-01,C0442,United Kingdom,WhatsApp,Star Studs,Studs,1,12,10
+#1307,2025-03-22,C0026,Germany,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1214,2025-02-28,C0163,United Kingdom,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1415,2025-04-18,C0309,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2608,2025-11-17,C0384,United States,WhatsApp,Star Studs,Studs,1,12,0
+#2136,2025-09-20,C0112,India,Instagram,Ear Cuff,Cuffs,1,13,15
+#2436,2025-10-28,C0063,Australia,Instagram,Pearl Studs,Studs,1,14,0
+#1225,2025-03-02,C0110,United Kingdom,Instagram,Mini Hoops,Hoops,2,16,10
+#2908,2025-12-24,C1152,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#1518,2025-05-15,C0387,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1550,2025-05-23,C0410,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2687,2025-11-25,C1235,Canada,Website,Twist Hoops,Hoops,1,20,0
+#1627,2025-06-11,C0460,India,Instagram,Leaf Drops,Drops,1,22,0
+#2719,2025-11-28,C1257,United States,Instagram,Pearl Studs,Studs,1,14,15
+#1840,2025-07-29,C0199,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#1192,2025-02-23,C0144,,Instagram,Ear Cuff,Cuffs,1,13,0
+#1489,2025-05-07,C0223,India,WhatsApp,Bar Drops,Drops,1,19,10
+#2389,2025-10-23,C1006,Canada,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#1817,2025-07-23,C0403,United Kingdom,Instagram,Knot Studs,Studs,1,15,10
+#1161,2025-02-16,C0097,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#2758,2025-12-03,C1287,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2878,2025-12-19,C1374,United States,Instagram,Bar Drops,Drops,1,19,0
+#2809,2025-12-11,C1258,Canada,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1882,2025-08-06,C0636,United States,Website,Everyday Set of 3,Sets,2,39,0
+#2833,2025-12-14,C0659,Canada,WhatsApp,Star Studs,Studs,1,12,0
+#2288,2025-10-11,C0941,Canada,WhatsApp,Twist Hoops,Hoops,2,20,15
+#1691,2025-06-28,C0504,India,Website,Pearl Studs,Studs,2,14,0
+#2176,2025-09-28,C0856,United States,Website,Twist Hoops,Hoops,1,20,0
+#2611,2025-11-17,C1176,United States,Instagram,Bar Drops,Drops,1,19,0
+#1541,2025-05-20,C0187,United Kingdom,Website,Twist Hoops,Hoops,1,20,0
+#2406,2025-10-25,C0830,Germany,WhatsApp,Chunky Hoops,Hoops,1,24,10
+#2876,2025-12-19,C1372,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1209,2025-02-26,C0078,Canada,Instagram,Star Studs,Studs,1,12,10
+#1596,2025-06-01,C0442,United Kingdom,WhatsApp,Twist Hoops,Hoops,1,20,10
+#2801,2025-12-10,C1319,United States,Website,Mini Hoops,Hoops,1,16,0
+#1579,2025-05-28,C0428,United States,Instagram,Bar Drops,Drops,1,19,0
+#1841,2025-07-29,C0333,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2371,2025-10-21,C0996,India,Instagram,Chunky Hoops,Hoops,1,24,0
+#2247,2025-10-06,C0805,Canada,Instagram,Pearl Studs,Studs,2,14,0
+#1456,2025-04-27,C0338,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1041,2025-01-13,C0033,United States,Instagram,TWIST HOOPS,Hoops,1,20,0
+#2377,2025-10-22,C1000,United Kingdom,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2938,2025-12-28,C1017,United States,WhatsApp,Mini Hoops,Hoops,2,$16,0
+#1293,2025-03-18,C0222,United Kingdom,Website,Twist Hoops,Hoops,2,20,0
+#2170,2025-09-27,C0852,United Kingdom,Website,Mini Hoops,Hoops,2,16,10
+#1832,2025-07-28,C0600,United Kingdom,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#2570,2025-11-13,C0469,Canada,WhatsApp,Star Studs,Studs,1,12,0
+#2305,2025-10-13,C0951,United Kingdom,WhatsApp,Leaf Drops,Drops,1,22,0
+#2752,2025-12-02,C1282,United States,Website,Twist Hoops,Hoops,1,20,0
+#2864,2025-12-17,C1362,Australia,Website,Star Studs,Studs,1,12,0
+#1801,2025-07-21,C0040,United Kingdom,Website,Twist Hoops,Hoops,1,20,15
+#1857,2025-08-02,C0615,,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1509,2025-05-14,C0379,Australia,WhatsApp,Bar Drops,Drops,1,19,0
+#1990,2025-08-24,C0717,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#1590,2025-05-31,C0438,United States,WhatsApp,Everyday Set of 3,Sets,1,39,10
+#2306,2025-10-13,C0829,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1077,2025-01-26,C0029,United States,Website,Bar Drops,Drops,1,19,0
+#1375,2025-04-08,C0283,Germany,Instagram,EAR CUFF,Cuffs,2,13,15
+#1531,2025-05-18,C0397,United Kingdom,Website,Bar Drops,Drops,1,19,0
+#2946,2025-12-31,C1428,Canada,Instagram,Pearl Studs,Studs,1,14,10
+#2434,2025-10-28,C0822,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#1752,2025-07-11,C0547,Australia,Instagram,Chunky Hoops,Hoops,1,24,10
+#2151,2025-09-24,C0840,United States,whatsapp ,Pearl Studs,Studs,1,14,0
+#1812,2025-07-22,C0589,United States,Instagram,Knot Studs,Studs,1,15,0
+#1606,2025-06-04,C0449,Australia,Instagram,Mini Hoops,Hoops,1,16,10
+#1474,2025-05-03,C0352,United Kingdom,instagram ,Mini Hoops,Hoops,1,16,0
+#2132,2025-09-19,C0825,United Kingdom,WhatsApp,Knot Studs,Studs,1,15,10
+#1439,2025-04-24,C0327,Germany,Website,Twist Hoops,Hoops,1,20,0
+#2775,2025-12-06,C1299,United States,Website,Ear Cuff,Cuffs,1,13,0
+#2592,2025-11-15,C1160,Germany,Instagram,Bar Drops,Drops,1,19,10
+#2759,2025-12-03,C0520,Canada,Website,Knot Studs,Studs,1,15,0
+#1418,2025-04-19,C0312,United States,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#2551,2025-11-10,C1130,Australia,Website,Mini Hoops,Hoops,1,16,10
+#2839,2025-12-14,C1344,United States,Website,Pearl Studs,Studs,1,14,0
+#1524,2025-05-16,C0392,United States,Pop-up stall,Knot Studs,Studs,1,15,0
+#1322,2025-03-26,C0055,India,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#1130,2025-02-11,C0037,United States,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1190,2025-02-22,C0142,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2064,2025-09-07,C0778,Canada,WhatsApp,Pearl Studs,Studs,1,14,0
+#2439,2025-10-28,C1039,India,WhatsApp,Pearl Studs,Studs,1,14,0
+#2327,2025-10-16,C0968,Germany,Pop-up stall,Chunky Hoops,Hoops,1,24,10
+#1997,2025-08-26,C0723,Australia,WhatsApp,Mini Hoops,Hoops,1,16,10
+#2017,2025-08-30,C0739,Australia,WhatsApp,Star Studs,Studs,1,12,0
+#2684,2025-11-24,C0161,India,Instagram,Mini Hoops,Hoops,1,16,0
+#1903,2025-08-09,C0041,Germany,Website,Twist Hoops,Hoops,1,20,0
+#1603,2025-06-03,C0446,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2499,2025-11-06,C1089,Australia,Instagram,Leaf Drops,Drops,2,22,10
+#2632,2025-11-19,C0810,Canada,WhatsApp,Pearl Studs,Studs,1,14,0
+#2042,2025-09-03,C0271,United States,Pop-up stall,Star Studs,Studs,1,12,0
+#1042,2025-01-15,C0031,Australia,WhatsApp,Ear Cuff,Cuffs,1,13,10
+#2951,2025-12-31,C1105,Australia,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1831,2025-07-27,C0599,Germany,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1835,2025-07-28,C0601,India,Website,Twist Hoops,Hoops,1,20,10
+#1449,2025-04-26,C0186,Canada,Instagram,Bar Drops,Drops,1,19,0
+#1996,2025-08-26,C0713,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#1745,2025-07-09,C0205,United States,Instagram,Mini Hoops,Hoops,1,16,15
+#2163,2025-09-26,C0217,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2633,2025-11-19,C0330,,Instagram,Star Studs,Studs,1,12,10
+#2009,2025-08-29,C0732,Australia,Website,Pearl Studs,Studs,1,14,0
+#1971,2025-08-22,C0204,United Kingdom,Instagram,Everyday Set of 3,Sets,1,$39,0
+#1231,2025-03-03,C0140,Australia,whatsapp ,Twist Hoops,Hoops,1,20,0
+#2829,2025-12-13,C1338,United States,Instagram,Chunky Hoops,Hoops,2,24,0
+#2457,2025-10-30,C1053,Australia,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1412,2025-04-17,C0306,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2321,2025-10-15,C0962,United States,Website,Chunky Hoops,Hoops,1,$24,10
+#2595,2025-11-15,C1162,United Kingdom,Instagram,Pearl Studs,Studs,1,14,15
+#1183,2025-02-20,C0138,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#1811,2025-07-22,C0588,United States,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#1256,2025-03-09,C0193,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1667,2025-06-21,C0487,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#2630,2025-11-19,C0279,United States,Instagram,Knot Studs,Studs,1,15,0
+#2644,2025-11-20,C1204,United States,Instagram,KNOT STUDS,Studs,1,15,0
+#2031,2025-08-31,C0751,India,Instagram,Star Studs,Studs,1,12,0
+#2333,2025-10-16,C0540,Canada,WhatsApp,Star Studs,Studs,1,12,0
+#2263,2025-10-08,C0922,United States,Website,Everyday Set of 3,Sets,1,39,0
+#2919,2025-12-26,C1173,India,Website,Twist Hoops,Hoops,2,20,15
+#2814,2025-12-11,C1203,India,Website,Pearl Studs,Studs,1,14,0
+#2910,2025-12-24,C1400,United Kingdom,Instagram,Everyday Set of 3,Sets,2,39,15
+#1951,2025-08-17,C0051,Canada,Website,Mini Hoops,Hoops,1,16,0
+#1894,2025-08-08,C0647,Canada,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#2107,2025-09-14,C0804,India,instagram ,LEAF DROPS,Drops,1,22,0
+#1397,2025-04-13,C0294,Canada,Instagram,Leaf Drops,Drops,1,22,15
+#2173,2025-09-27,C0819,India,Website,Chunky Hoops,Hoops,1,24,0
+#1595,2025-06-01,C0441,United States,Website,Chunky Hoops,Hoops,1,24,0
+#2573,2025-11-13,C1146,Germany,Website,Star Studs,Studs,1,12,10
+#2233,2025-10-05,C0901,United States,Website,Everyday Set of 3,Sets,1,39,10
+#2639,2025-11-20,C1200,United States,Instagram,Bar Drops,Drops,1,19,15
+#1232,2025-03-03,C0175,India,Instagram,Bar Drops,Drops,1,19,15
+#1569,2025-05-27,C0069,Canada,Instagram,Knot Studs,Studs,1,15,0
+#2828,2025-12-13,C1337,United States,Instagram,Knot Studs,Studs,1,15,10
+#2576,2025-11-13,C1149,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,0
+#1786,2025-07-19,C0572,United States,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#2543,2025-11-09,C0300,United States,Instagram,Chunky Hoops,Hoops,1,24,10
+#1299,2025-03-20,C0225,Germany,Pop-up stall,Star Studs,Studs,1,12,15
+#2650,2025-11-21,C1209,United States,Website,Chunky Hoops,Hoops,2,24,0
+#2046,2025-09-04,C0764,United States,Instagram,Star Studs,Studs,1,12,0
+#2482,2025-11-04,C1074,Canada,Instagram,Star Studs,Studs,2,12,0
+#1660,2025-06-19,C0094,India,Website,Mini Hoops,Hoops,1,$16,10
+#2473,2025-11-02,C1065,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#1556,2025-05-24,C0412,Canada,Instagram,Star Studs,Studs,1,12,0
+#1965,2025-08-20,C0448,Germany,Instagram,Knot Studs,Studs,1,15,0
+#2230,2025-10-05,C0899,India,Instagram,Star Studs,Studs,1,12,0
+#2498,2025-11-05,C1088,United Kingdom,Website,Pearl Studs,Studs,1,14,0
+#1543,2025-05-21,C0405,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#2080,2025-09-11,C0554,United Kingdom,Website,Pearl Studs,Studs,1,14,0
+#1154,2025-02-15,C0121,United States,Website,Knot Studs,Studs,1,15,0
+#1696,2025-06-29,C0348,India,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2234,2025-10-05,C0231,United States,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2007,2025-08-28,C0731,India,Instagram,Mini Hoops,Hoops,1,$16,0
+#1998,2025-08-26,C0573,Germany,Instagram,Leaf Drops,Drops,1,22,0
+#2250,2025-10-07,C0912,Canada,Website,Leaf Drops,Drops,2,22,10
+#2476,2025-11-03,C1068,United States,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2240,2025-10-05,C0904,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#1154,2025-02-15,C0121,United States,Website,Twist Hoops,Hoops,1,20,0
+#2572,2025-11-13,C1145,India,Instagram,Everyday Set of 3,Sets,1,39,0
+#1482,2025-05-05,C0359,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1242,2025-03-06,C0183,Germany,Instagram,Everyday Set of 3,Sets,2,39,15
+#1105,2025-02-05,C0082,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#1485,2025-05-06,C0362,United States,Pop-up stall,Pearl Studs,Studs,2,14,10
+#2694,2025-11-26,C0481,Australia,instagram ,Ear Cuff,Cuffs,1,13,0
+#1409,2025-04-16,C0304,United Kingdom,Website,Chunky Hoops,Hoops,2,24,10
+#2671,2025-11-23,C1225,United States,Instagram,Star Studs,Studs,1,12,0
+#1905,2025-08-09,C0655,Canada,pop-up stall ,Pearl Studs,Studs,1,14,15
+#1156,2025-02-15,C0021,Canada,WhatsApp,Twist Hoops,Hoops,1,20,15
+#2445,2025-10-29,C1043,,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#1541,2025-05-20,C0187,United Kingdom,Website,Chunky Hoops,Hoops,1,24,0
+#2408,2025-10-25,C1017,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2532,2025-11-09,C1115,United Kingdom,WhatsApp,Everyday Set of 3,Sets,1,$39,0
+#2521,2025-11-07,C1106,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,10
+#1728,2025-07-06,C0527,United States,Pop-up stall,Knot Studs,Studs,1,$15,0
+#1240,2025-03-06,C0006,Germany,Website,Everyday Set of 3,Sets,1,39,10
+#2784,2025-12-07,C1306,United Kingdom,Instagram,Chunky Hoops,Hoops,2,24,0
+#1454,2025-04-27,C0336,India,Instagram,Pearl Studs,Studs,1,14,0
+#2354,2025-10-19,C0986,Germany,Instagram,Ear Cuff,Cuffs,2,13,10
+#1524,2025-05-16,C0392,United States,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#1928,2025-08-13,C0470,Australia,Pop-up stall,Mini Hoops,Hoops,1,16,15
+#1960,2025-08-18,C0694,United States,website ,Knot Studs,Studs,1,$15,10
+#2319,2025-10-15,C0091,United States,Pop-up stall,Star Studs,Studs,1,12,0
+#1385,2025-04-10,C0253,United Kingdom,Pop-up stall,CHUNKY HOOPS,Hoops,1,24,0
+#1814,2025-07-23,C0590,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#1086,2025-01-29,C0069,Canada,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1589,2025-05-31,C0437,Australia,Instagram,Twist Hoops,Hoops,1,20,10
+#1372,2025-04-07,C0281,United Kingdom,Pop-up stall,Leaf Drops,Drops,1,22,10
+#2663,2025-11-22,C1221,United States,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#1986,2025-08-24,C0715,United States,Pop-up stall,LEAF DROPS,Drops,1,22,0
+#2792,2025-12-08,C1313,,instagram ,Mini Hoops,Hoops,1,16,0
+#1265,2025-03-10,C0168,Canada,Instagram,Leaf Drops,Drops,1,22,10
+#2473,2025-11-02,C1065,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1386,2025-04-10,C0289,Canada,Instagram,Mini Hoops,Hoops,1,16,10
+#1531,2025-05-18,C0397,United Kingdom,Website,Ear Cuff,Cuffs,1,13,0
+#1530,2025-05-18,C0396,India,Website,Leaf Drops,Drops,1,22,0
+#1266,2025-03-10,C0199,United Kingdom,WhatsApp,Chunky Hoops,Hoops,1,24,15
+#1108,2025-02-05,C0084,United Kingdom,Website,Bar Drops,Drops,1,19,10
+#2546,2025-11-10,C1126,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1736,2025-07-07,C0535,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,15
+#2421,2025-10-27,C1027,United States,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1179,2025-02-20,C0020,Germany,Website,Ear Cuff,Cuffs,1,13,0
+#1758,2025-07-12,C0511,Australia,whatsapp ,Leaf Drops,Drops,1,22,10
+#2711,2025-11-27,C0436,Australia,Instagram,Everyday Set of 3,Sets,1,39,0
+#2539,2025-11-09,C1121,United Kingdom,Instagram,Knot Studs,Studs,1,15,15
+#2330,2025-10-16,C0409,India,Instagram,Pearl Studs,Studs,1,14,15
+#1550,2025-05-23,C0410,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2852,2025-12-15,C1353,United States,WhatsApp,Ear Cuff,Cuffs,1,13,15
+#1364,2025-04-06,C0274,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2086,2025-09-12,C0791,Canada,Instagram,Ear Cuff,Cuffs,1,$13,0
+#1971,2025-08-22,C0204,United Kingdom,Instagram,Pearl Studs,Studs,2,14,0
+#1401,2025-04-13,C0296,Germany,Instagram,Everyday Set of 3,Sets,1,$39,0
+#1700,2025-06-30,C0121,United States,Website,Mini Hoops,Hoops,1,16,0
+#1371,2025-04-07,C0280,Canada,Instagram,Bar Drops,Drops,1,19,0
+#2104,2025-09-14,C0802,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1724,2025-07-06,C0160,United Kingdom,Website,Ear Cuff,Cuffs,2,13,10
+#1654,2025-06-16,C0479,Canada,Website,Knot Studs,Studs,2,15,0
+#1798,2025-07-20,C0579,Australia,Instagram,Pearl Studs,Studs,2,14,0
+#1493,2025-05-08,C0366,United States,WhatsApp,Leaf Drops,Drops,2,22,10
+#1558,2025-05-24,C0414,United Kingdom,Instagram,Pearl Studs,Studs,1,14,15
+#1139,2025-02-12,C0108,United States,Pop-up stall,Star Studs,Studs,1,12,0
+#2166,2025-09-26,C0848,United States,Website,Bar Drops,Drops,1,19,0
+#2588,2025-11-14,C0360,Canada,Instagram,Everyday Set of 3,Sets,1,39,15
+#1897,2025-08-08,C0649,United States,Website,Star Studs,Studs,1,12,10
+#1594,2025-06-01,C0406,Germany,Instagram,Everyday Set of 3,Sets,1,39,0
+#2919,2025-12-26,C1173,,Website,Ear Cuff,Cuffs,2,13,15
+#2203,2025-10-02,C0878,United Kingdom,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1458,2025-04-28,C0340,United States,Instagram,Star Studs,Studs,1,12,10
+#2166,2025-09-26,C0848,United States,Website,Bar Drops,Drops,1,19,0
+#1060,2025-01-19,C0051,Canada,Instagram,Chunky Hoops,Hoops,2,24,0
+#2462,2025-10-31,C1057,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1411,2025-04-16,C0305,Germany,Instagram,Mini Hoops,Hoops,2,16,0
+#1013,2025-01-06,C0012,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#1210,2025-02-26,C0159,Australia,Website,Star Studs,Studs,1,$12,0
+#2483,2025-11-04,C1075,Germany,Instagram,Bar Drops,Drops,1,19,0
+#1365,2025-04-06,C0275,United Kingdom,Website,Chunky Hoops,Hoops,1,24,15
+#2467,2025-11-01,C1062,Australia,WhatsApp,Pearl Studs,Studs,2,14,0
+#1500,2025-05-09,C0370,India,Instagram,Everyday Set of 3,Sets,1,39,10
+#1338,2025-03-30,C0258,United States,Instagram,Ear Cuff,Cuffs,1,13,10
+#2649,2025-11-21,C1208,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1082,2025-01-26,C0058,United States,Pop-up stall,Bar Drops,Drops,1,19,10
+#2516,2025-11-07,C1102,India,Website,Chunky Hoops,Hoops,1,24,15
+#2888,2025-12-21,C1121,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2692,2025-11-26,C1239,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2227,2025-10-04,C0896,Germany,Instagram,Pearl Studs,Studs,1,14,10
+#2928,2025-12-27,C1415,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,0
+#2002,2025-08-27,C0726,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2451,2025-10-30,C1048,United States,website ,Chunky Hoops,Hoops,1,24,0
+#1186,2025-02-21,C0139,India,Instagram,Twist Hoops,Hoops,1,20,0
+#1425,2025-04-20,C0318,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,10
+#2004,2025-08-28,C0728,United Kingdom,Instagram,Leaf Drops,Drops,1,22,15
+#1357,2025-04-02,C0185,United States,Pop-up stall,Bar Drops,Drops,1,19,10
+#1626,2025-06-11,C0361,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1806,2025-07-22,C0032,United States,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#1762,2025-07-13,C0551,India,Website,Star Studs,Studs,2,12,0
+#2486,2025-11-04,C1078,Canada,Website,Pearl Studs,Studs,1,14,0
+#2407,2025-10-25,C1016,Canada,WhatsApp,Chunky Hoops,Hoops,2,24,0
+#1211,2025-02-27,C0160,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,10
+#2599,2025-11-16,C1166,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#1565,2025-05-26,C0419,United Kingdom,Website,Mini Hoops,Hoops,1,16,10
+#2841,2025-12-14,C1346,India,Instagram,Mini Hoops,Hoops,1,16,0
+#2667,2025-11-22,C1224,India,Instagram,Pearl Studs,Studs,2,14,0
+#2659,2025-11-22,C1217,India,Instagram,Mini Hoops,Hoops,1,16,0
+#1738,2025-07-07,C0537,India,Instagram,Ear Cuff,Cuffs,1,13,0
+#2631,2025-11-19,C1194,United States,Website,Twist Hoops,Hoops,1,20,0
+#1001,2025-01-01,C0001,Germany,Instagram,Pearl Studs,Studs,1,14,10
+#1026,2025-01-09,C0022,United States,Instagram,Star Studs,Studs,2,12,0
+#2575,2025-11-13,C1148,India,instagram ,Chunky Hoops,Hoops,1,24,15
+#1461,2025-04-29,C0342,Australia,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2836,2025-12-14,C0316,United Kingdom,Pop-up stall,Star Studs,Studs,1,12,0
+#1282,2025-03-17,C0212,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#1849,2025-08-01,C0610,United States,Website,Everyday Set of 3,Sets,1,$39,0
+#2745,2025-12-01,C1277,Canada,Instagram,Everyday Set of 3,Sets,1,39,10
+#2944,2025-12-30,C0601,India,Instagram,Knot Studs,Studs,1,15,0
+#2844,2025-12-15,C0550,United States,Pop-up stall,Pearl Studs,Studs,1,14,10
+#1698,2025-06-29,C0503,India,WhatsApp,Knot Studs,Studs,1,15,0
+#2478,2025-11-03,C1070,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2739,2025-12-01,C0083,United Kingdom,Pop-up stall,MINI HOOPS,Hoops,1,16,0
+#1488,2025-05-07,C0364,United States,instagram ,Mini Hoops,Hoops,1,16,0
+#1728,2025-07-06,C0527,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1280,2025-03-16,C0210,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#1063,2025-01-22,C0054,United States,Instagram,Star Studs,Studs,1,12,0
+#1591,2025-05-31,C0439,Germany,Website,Ear Cuff,Cuffs,1,13,0
+#1823,2025-07-25,C0545,Australia,Website,Ear Cuff,Cuffs,2,13,0
+#1448,2025-04-26,C0311,United States,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2013,2025-08-29,C0736,United Kingdom,WhatsApp,Star Studs,Studs,1,12,0
+#1284,2025-03-17,C0214,India,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#1633,2025-06-13,C0465,India,Website,Mini Hoops,Hoops,1,16,0
+#2066,2025-09-07,C0666,Australia,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1040,2025-01-13,C0032,United States,Website,Pearl Studs,Studs,1,14,0
+#2516,2025-11-07,C1102,India,Website,Ear Cuff,Cuffs,2,13,15
+#1744,2025-07-09,C0543,United States,Pop-up stall,Star Studs,Studs,1,12,0
+#2547,2025-11-10,C1127,United States,Instagram,Mini Hoops,Hoops,1,16,15
+#2357,2025-10-20,C0586,Australia,instagram ,Leaf Drops,Drops,1,22,15
+#2731,2025-11-30,C1268,India,WhatsApp,Knot Studs,Studs,1,15,0
+#1315,2025-03-23,C0237,Canada,Pop-up stall,Knot Studs,Studs,1,15,0
+#2423,2025-10-27,C1028,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1496,2025-05-09,C0368,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#1141,2025-02-12,C0110,United Kingdom,Website,Leaf Drops,Drops,1,22,15
+#2870,2025-12-18,C0089,India,Instagram,Chunky Hoops,Hoops,1,24,0
+#1289,2025-03-18,C0041,Germany,Instagram,Bar Drops,Drops,1,19,0
+#2174,2025-09-27,C0747,Australia,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#2137,2025-09-20,C0828,United Kingdom,WhatsApp,Twist Hoops,Hoops,2,20,0
+#2446,2025-10-29,C1044,United States,WhatsApp,Leaf Drops,Drops,1,22,0
+#1510,2025-05-14,C0380,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#1474,2025-05-03,C0352,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#1542,2025-05-20,C0175,India,Instagram,Leaf Drops,Drops,1,22,0
+#2622,2025-11-18,C1186,United States,whatsapp ,Twist Hoops,Hoops,1,$20,0
+#1224,2025-03-02,C0170,United Kingdom,WhatsApp,Star Studs,Studs,1,12,0
+#1954,2025-08-18,C0690,United States,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2769,2025-12-04,C1295,United Kingdom,pop-up stall ,Star Studs,Studs,1,12,0
+#2256,2025-10-07,C0916,Australia,Instagram,Star Studs,Studs,1,12,0
+#1794,2025-07-20,C0257,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#1257,2025-03-09,C0194,United States,Website,Everyday Set of 3,Sets,1,39,0
+#1035,2025-01-12,C0001,Germany,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#2419,2025-10-26,C0809,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#1414,2025-04-18,C0308,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#2139,2025-09-20,C0830,Germany,Instagram,Bar Drops,Drops,2,$19,15
+#1695,2025-06-28,C0501,Australia,Instagram,Ear Cuff,Cuffs,1,13,0
+#2751,2025-12-02,C1281,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#2492,2025-11-05,C1084,Canada,Instagram,Mini Hoops,Hoops,1,16,10
+#1085,2025-01-28,C0068,Australia,Instagram,Pearl Studs,Studs,2,14,0
+#1123,2025-02-09,C0095,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#1023,2025-01-08,C0013,United States,WhatsApp,Chunky Hoops,Hoops,1,$24,15
+#2424,2025-10-27,C1029,Australia,Instagram,Chunky Hoops,Hoops,1,24,0
+#1875,2025-08-05,C0630,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1720,2025-07-05,C0521,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#1826,2025-07-25,C0595,United Kingdom,Website,Everyday Set of 3,Sets,1,39,10
+#2759,2025-12-03,C0520,Canada,Website,PEARL STUDS,Studs,1,14,0
+#1471,2025-05-03,C0349,Germany,Instagram,Leaf Drops,Drops,1,22,10
+#2554,2025-11-11,C1133,United Kingdom,Website,Star Studs,Studs,1,$12,15
+#2697,2025-11-26,C1243,Australia,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#2363,2025-10-20,C0991,Australia,Instagram,Chunky Hoops,Hoops,1,24,0
+#2203,2025-10-02,C0878,United Kingdom,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2415,2025-10-26,C1022,United States,WhatsApp,MINI HOOPS,Hoops,1,16,15
+#2396,2025-10-24,C1008,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#1538,2025-05-20,C0403,United Kingdom,Pop-up stall,Knot Studs,Studs,1,15,0
+#1876,2025-08-05,C0631,United States,Website,Leaf Drops,Drops,1,22,0
+#2641,2025-11-20,C1202,Canada,Instagram,Everyday Set of 3,Sets,1,39,10
+#2490,2025-11-05,C1082,United States,Instagram,Everyday Set of 3,Sets,1,$39,0
+#1455,2025-04-27,C0337,United States,Website,Twist Hoops,Hoops,1,20,0
+#1204,2025-02-25,C0154,Australia,WhatsApp,CHUNKY HOOPS,Hoops,1,24,0
+#2717,2025-11-28,C0965,Canada,whatsapp ,Bar Drops,Drops,1,19,0
+#2616,2025-11-18,C1181,United Kingdom,instagram ,Twist Hoops,Hoops,1,20,0
+#2810,2025-12-11,C1323,Canada,Instagram,Everyday Set of 3,Sets,1,39,10
+#2911,2025-12-24,C0733,India,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2409,2025-10-26,C0837,Australia,WhatsApp,Leaf Drops,Drops,1,22,0
+#2479,2025-11-03,C1071,United States,website ,Twist Hoops,Hoops,1,20,0
+#1503,2025-05-12,C0373,Canada,Instagram,Twist Hoops,Hoops,1,20,15
+#1685,2025-06-26,C0500,Canada,Website,Leaf Drops,Drops,2,22,0
+#1808,2025-07-22,C0586,Australia,Instagram,Knot Studs,Studs,1,15,10
+#1630,2025-06-13,C0463,Australia,Website,Chunky Hoops,Hoops,1,24,0
+#1144,2025-02-13,C0113,United States,Website,Mini Hoops,Hoops,1,16,0
+#2236,2025-10-05,C0650,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#1918,2025-08-11,C0666,Australia,Website,Pearl Studs,Studs,1,14,0
+#1601,2025-06-03,C0445,India,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1372,2025-04-07,C0281,United Kingdom,Pop-up stall,Star Studs,Studs,2,12,10
+#2771,2025-12-04,C1296,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#2605,2025-11-16,C1171,United Kingdom,Pop-up stall,Everyday Set of 3,Sets,1,39,15
+#1360,2025-04-05,C0062,Germany,website ,Knot Studs,Studs,1,15,15
+#1340,2025-03-30,C0259,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#1535,2025-05-19,C0401,India,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2016,2025-08-29,C0088,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#1281,2025-03-16,C0211,India,Website,Mini Hoops,Hoops,1,16,10
+#2529,2025-11-08,C0770,United Kingdom,Instagram,Knot Studs,Studs,2,15,0
+#1944,2025-08-17,C0635,Australia,Instagram,Chunky Hoops,Hoops,1,24,0
+#1860,2025-08-03,C0617,,Instagram,Pearl Studs,Studs,1,14,0
+#2731,2025-11-30,C1268,India,WhatsApp,Leaf Drops,Drops,1,22,0
+#2165,2025-09-26,C0829,Canada,Website,Mini Hoops,Hoops,1,16,15
+#1170,2025-02-19,C0126,Australia,Instagram,Pearl Studs,Studs,1,14,0
+#1730,2025-07-06,C0529,Germany,Instagram,Leaf Drops,Drops,1,22,0
+#1320,2025-03-25,C0241,United States,instagram ,TWIST HOOPS,Hoops,1,20,0
+#2602,2025-11-16,C1168,United States,whatsapp ,Everyday Set of 3,Sets,2,39,0
+#1011,2025-01-05,C0010,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#2937,2025-12-28,C1421,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#2103,2025-09-14,C0369,Germany,Instagram,MINI HOOPS,Hoops,1,16,0
+#2683,2025-11-24,C0636,United States,instagram ,STAR STUDS,Studs,1,12,0
+#1266,2025-03-10,C0199,United Kingdom,WhatsApp,Pearl Studs,Studs,1,14,15
+#2115,2025-09-15,C0811,India,WhatsApp,Leaf Drops,Drops,1,22,0
+#1187,2025-02-21,C0140,Australia,Website,Star Studs,Studs,1,12,0
+#1357,2025-04-02,C0185,United States,Pop-up stall,Pearl Studs,Studs,1,14,10
+#2383,2025-10-23,C1002,United Kingdom,Instagram,Knot Studs,Studs,1,15,10
+#2058,2025-09-06,C0773,Australia,WhatsApp,Pearl Studs,Studs,1,14,0
+#1501,2025-05-11,C0371,Canada,Website,Ear Cuff,Cuffs,1,13,0
+#2746,2025-12-01,C0955,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#1165,2025-02-16,C0055,India,WhatsApp,Chunky Hoops,Hoops,1,24,10
+#2495,2025-11-05,C0856,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#2168,2025-09-26,C0850,United States,Website,Pearl Studs,Studs,1,14,10
+#2932,2025-12-28,C0119,Australia,Instagram,Ear Cuff,Cuffs,1,13,0
+#1665,2025-06-20,C0486,Germany,Instagram,Star Studs,Studs,1,12,10
+#2912,2025-12-24,C1401,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#2098,2025-09-14,C0799,United Kingdom,Pop-up stall,Bar Drops,Drops,1,19,0
+#1618,2025-06-07,C0454,United States,Instagram,Chunky Hoops,Hoops,1,$24,15
+#1125,2025-02-09,C0097,Canada,WhatsApp,Leaf Drops,Drops,1,22,10
+#1102,2025-02-03,C0080,India,Instagram,Chunky Hoops,Hoops,1,24,10
+#1147,2025-02-13,C0084,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#2676,2025-11-23,C1229,Germany,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2206,2025-10-02,C0314,Australia,Website,Leaf Drops,Drops,1,22,10
+#2348,2025-10-18,C0982,United Kingdom,Website,Pearl Studs,Studs,1,14,0
+#1891,2025-08-08,C0644,United States,Website,Mini Hoops,Hoops,1,16,0
+#2917,2025-12-25,C1406,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#2390,2025-10-23,C0672,Canada,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1426,2025-04-20,C0319,Germany,Website,Bar Drops,Drops,1,19,0
+#1974,2025-08-22,C0364,United States,Website,Leaf Drops,Drops,1,22,0
+#2003,2025-08-27,C0727,Australia,Pop-up stall,Bar Drops,Drops,2,19,10
+#1847,2025-07-31,C0608,Australia,Website,Bar Drops,Drops,2,19,10
+#1529,2025-05-18,C0329,,Website,Pearl Studs,Studs,1,14,10
+#2260,2025-10-08,C0920,India,Website,Twist Hoops,Hoops,1,20,0
+#2211,2025-10-03,C0882,Canada,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1646,2025-06-15,C0474,United Kingdom,Instagram,PEARL STUDS,Studs,2,14,0
+#1490,2025-05-07,C0070,United Kingdom,Website,Star Studs,Studs,1,12,0
+#1363,2025-04-06,C0175,India,WhatsApp,Bar Drops,Drops,1,19,0
+#1795,2025-07-20,C0578,Australia,Instagram,Mini Hoops,Hoops,1,16,0
+#2261,2025-10-08,C0921,United Kingdom,Instagram,Star Studs,Studs,1,$12,15
+#1068,2025-01-24,C0058,United States,Website,Ear Cuff,Cuffs,1,13,0
+#1010,2025-01-04,C0009,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#1689,2025-06-27,C0138,Canada,Instagram,Knot Studs,Studs,1,15,10
+#2914,2025-12-25,C1403,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#1827,2025-07-26,C0596,Canada,Instagram,Leaf Drops,Drops,1,22,10
+#2942,2025-12-29,C1425,Australia,Website,Twist Hoops,Hoops,1,20,0
+#2178,2025-09-28,C0858,India,Website,Everyday Set of 3,Sets,1,39,0
+#2700,2025-11-26,C1245,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#1549,2025-05-23,C0409,India,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1084,2025-01-27,C0067,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#2456,2025-10-30,C1052,United States,Instagram,Pearl Studs,Studs,1,$14,0
+#2268,2025-10-09,C0927,Canada,Website,Ear Cuff,Cuffs,1,13,0
+#1398,2025-04-13,C0232,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2755,2025-12-02,C1284,United States,Website,Leaf Drops,Drops,1,22,0
+#1348,2025-04-01,C0238,Canada,Website,LEAF DROPS,Drops,1,22,0
+#1033,2025-01-11,C0027,Australia,Pop-up stall,Bar Drops,Drops,1,19,15
+#1350,2025-04-01,C0266,United States,WhatsApp,Star Studs,Studs,1,12,0
+#2148,2025-09-23,C0513,Australia,WhatsApp,Leaf Drops,Drops,1,22,0
+#1477,2025-05-04,C0355,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2790,2025-12-08,C0897,Germany,Website,Knot Studs,Studs,1,15,0
+#2726,2025-11-29,C1263,United Kingdom,WhatsApp,Everyday Set of 3,Sets,1,39,10
+#1756,2025-07-12,C0549,United States,Website,Mini Hoops,Hoops,1,16,0
+#1894,2025-08-08,C0647,Canada,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#1616,2025-06-07,C0413,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#2462,2025-10-31,C1057,United States,Instagram,Twist Hoops,Hoops,2,20,0
+#2380,2025-10-22,C1001,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1541,2025-05-20,C0187,United Kingdom,Website,Chunky Hoops,Hoops,1,24,0
+#2084,2025-09-12,C0789,Australia,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2293,2025-10-12,C0032,United States,Website,Mini Hoops,Hoops,1,16,0
+#2253,2025-10-07,C0913,Canada,Website,Star Studs,Studs,1,12,0
+#1432,2025-04-22,C0085,United Kingdom,Website,Chunky Hoops,Hoops,1,24,0
+#1520,2025-05-15,C0067,United States,Website,Pearl Studs,Studs,2,14,0
+#1463,2025-05-01,C0344,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1994,2025-08-25,C0721,Australia,Instagram,Everyday Set of 3,Sets,1,39,10
+#2582,2025-11-14,C1153,Australia,Instagram,Star Studs,Studs,1,$12,0
+#1407,2025-04-15,C0302,Canada,pop-up stall ,Everyday Set of 3,Sets,1,39,0
+#1681,2025-06-24,C0498,United Kingdom,Instagram,Twist Hoops,Hoops,2,20,0
+#2069,2025-09-08,C0781,United States,Website,Leaf Drops,Drops,1,22,15
+#2254,2025-10-07,C0914,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1953,2025-08-18,C0689,Canada,Website,Everyday Set of 3,Sets,1,39,0
+#2666,2025-11-22,C0728,United Kingdom,WhatsApp,Twist Hoops,Hoops,2,20,0
+#1917,2025-08-11,C0665,Canada,WhatsApp,Pearl Studs,Studs,1,14,0
+#2358,2025-10-20,C0987,Australia,pop-up stall ,Everyday Set of 3,Sets,1,39,0
+#1915,2025-08-11,C0663,United States,Instagram,Knot Studs,Studs,1,15,0
+#2837,2025-12-14,C1317,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#1455,2025-04-27,C0337,United States,Website,Chunky Hoops,Hoops,1,24,0
+#1509,2025-05-14,C0379,Australia,WhatsApp,EAR CUFF,Cuffs,1,13,0
+#1031,2025-01-11,C0026,Germany,Website,Star Studs,Studs,1,12,0
+#1006,2025-01-03,C0006,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#2762,2025-12-03,C1289,United States,WhatsApp,Star Studs,Studs,1,12,0
+#1022,2025-01-08,C0003,United States,Instagram,Knot Studs,Studs,1,15,0
+#1726,2025-07-06,C0526,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1335,2025-03-30,C0255,United States,Instagram,TWIST HOOPS,Hoops,1,20,0
+#1301,2025-03-20,C0034,United States,Website,Leaf Drops,Drops,1,22,0
+#2018,2025-08-30,C0740,India,Website,Star Studs,Studs,1,12,0
+#2785,2025-12-07,C1307,Canada,WhatsApp,Star Studs,Studs,1,12,0
+#1886,2025-08-07,C0639,United States,Instagram,TWIST HOOPS,Hoops,1,20,0
+#2902,2025-12-23,C1394,United States,Instagram,Twist Hoops,Hoops,1,$20,0
+#2770,2025-12-04,C0823,Canada,Instagram,TWIST HOOPS,Hoops,1,20,0
+#1858,2025-08-03,C0202,India,Instagram,Pearl Studs,Studs,1,14,10
+#1967,2025-08-20,C0699,United States,Website,Pearl Studs,Studs,1,14,0
+#1593,2025-05-31,C0440,India,Website,Chunky Hoops,Hoops,2,24,0
+#1332,2025-03-28,C0252,,WhatsApp,Knot Studs,Studs,1,15,0
+#2598,2025-11-16,C1165,Germany,Instagram,Twist Hoops,Hoops,1,20,0
+#1987,2025-08-24,C0351,United Kingdom,Website,Chunky Hoops,Hoops,1,24,0
+#2497,2025-11-05,C1087,United States,Website,Everyday Set of 3,Sets,1,39,10
+#1970,2025-08-22,C0702,Australia,Instagram,Bar Drops,Drops,1,19,0
+#2182,2025-09-28,C0862,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,10
+#2851,2025-12-15,C1352,United States,WhatsApp,Chunky Hoops,Hoops,1,24,15
+#1869,2025-08-04,C0626,United Kingdom,Website,Everyday Set of 3,Sets,1,39,0
+#1525,2025-05-16,C0393,Canada,Instagram,Twist Hoops,Hoops,2,20,0
+#1751,2025-07-11,C0447,United States,Instagram,Leaf Drops,Drops,1,22,15
+#1968,2025-08-21,C0700,United Kingdom,Website,Pearl Studs,Studs,1,$14,0
+#1851,2025-08-01,C0176,Australia,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2204,2025-10-02,C0519,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2621,2025-11-18,C1105,Australia,pop-up stall ,Twist Hoops,Hoops,1,20,0
+#1631,2025-06-13,C0427,United States,Pop-up stall,Chunky Hoops,Hoops,1,24,15
+#1995,2025-08-25,C0722,Germany,Website,Chunky Hoops,Hoops,1,24,0
+#1308,2025-03-22,C0232,United States,instagram ,Ear Cuff,Cuffs,1,13,0
+#2008,2025-08-29,C0689,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#1088,2025-01-31,C0070,United Kingdom,Website,Mini Hoops,Hoops,1,16,10
+#1043,2025-01-15,C0034,United States,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2147,2025-09-23,C0837,Australia,Instagram,Chunky Hoops,Hoops,1,24,0
+#2300,2025-10-12,C0947,United States,Instagram,Bar Drops,Drops,2,19,0
+#1526,2025-05-16,C0394,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#1092,2025-02-01,C0017,United States,Website,Knot Studs,Studs,1,15,10
+#1873,2025-08-05,C0628,Australia,Instagram,Mini Hoops,Hoops,2,16,0
+#1625,2025-06-11,C0459,United Kingdom,Instagram,Everyday Set of 3,Sets,2,39,0
+#2499,2025-11-06,C1089,Australia,Instagram,Mini Hoops,Hoops,2,16,10
+#2149,2025-09-24,C0838,United States,Website,Bar Drops,Drops,1,19,0
+#2287,2025-10-11,C0940,United States,Website,Star Studs,Studs,1,12,10
+#1588,2025-05-31,C0009,United States,Website,Mini Hoops,Hoops,1,16,0
+#1169,2025-02-18,C0124,India,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1507,2025-05-13,C0377,Canada,Website,EAR CUFF,Cuffs,2,13,0
+#1850,2025-08-01,C0611,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#2125,2025-09-17,C0819,India,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2653,2025-11-21,C1212,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,10
+#2536,2025-11-09,C1119,India,Website,EAR CUFF,Cuffs,1,13,0
+#1262,2025-03-10,C0145,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1370,2025-04-07,C0279,United States,WhatsApp,Mini Hoops,Hoops,2,16,0
+#2501,2025-11-06,C1091,Australia,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1051,2025-01-18,C0042,Canada,Website,Star Studs,Studs,1,12,0
+#2901,2025-12-23,C1393,India,Instagram,Chunky Hoops,Hoops,1,24,0
+#1038,2025-01-12,C0031,Australia,Website,EAR CUFF,Cuffs,1,13,0
+#1189,2025-02-22,C0141,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1977,2025-08-23,C0707,United States,Website,Knot Studs,Studs,2,15,0
+#2067,2025-09-07,C0779,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#2481,2025-11-03,C1073,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#2898,2025-12-22,C1390,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2281,2025-10-10,C0936,India,Website,KNOT STUDS,Studs,2,15,10
+#2526,2025-11-08,C1111,United Kingdom,Website,Leaf Drops,Drops,1,22,0
+#2603,2025-11-16,C1169,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1601,2025-06-03,C0445,India,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#2172,2025-09-27,C0854,India,Website,Pearl Studs,Studs,1,14,15
+#2831,2025-12-13,C0604,United Kingdom,instagram ,Ear Cuff,Cuffs,1,13,0
+#1938,2025-08-15,C0678,Germany,Instagram,Ear Cuff,Cuffs,1,13,0
+#2026,2025-08-31,C0505,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2898,2025-12-22,C1390,United States,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#1331,2025-03-28,C0251,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2001,2025-08-27,C0627,United States,Instagram,Mini Hoops,Hoops,1,16,15
+#1196,2025-02-24,C0148,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#2048,2025-09-04,C0766,United Kingdom,Instagram,EVERYDAY SET OF 3,Sets,1,39,0
+#1655,2025-06-17,C0480,Germany,Website,Twist Hoops,Hoops,1,20,0
+#1800,2025-07-21,C0581,United Kingdom,Website,Bar Drops,Drops,1,19,10
+#1961,2025-08-18,C0695,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#2627,2025-11-19,C1191,United States,Website,Everyday Set of 3,Sets,1,39,10
+#1434,2025-04-22,C0324,United Kingdom,Website,Star Studs,Studs,1,12,0
+#2318,2025-10-15,C0961,Canada,Pop-up stall,Knot Studs,Studs,1,15,10
+#2341,2025-10-17,C0447,United States,WhatsApp,Mini Hoops,Hoops,2,16,15
+#1829,2025-07-27,C0419,United Kingdom,Website,Ear Cuff,Cuffs,1,13,0
+#1923,2025-08-13,C0671,Canada,Instagram,Mini Hoops,Hoops,1,16,15
+#1420,2025-04-20,C0314,Australia,Pop-up stall,Twist Hoops,Hoops,1,$20,0
+#2055,2025-09-05,C0771,United States,Website,Pearl Studs,Studs,1,14,0
+#2070,2025-09-08,C0663,United States,Website,Mini Hoops,Hoops,1,16,0
+#2041,2025-09-03,C0760,United Kingdom,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2779,2025-12-06,C1302,United States,WhatsApp,Bar Drops,Drops,1,19,0
+#2842,2025-12-14,C1068,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2690,2025-11-25,C1237,United Kingdom,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#1261,2025-03-10,C0197,Australia,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2198,2025-10-01,C0873,Germany,Instagram,Pearl Studs,Studs,2,14,15
+#2875,2025-12-19,C1371,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#1943,2025-08-16,C0683,Canada,Website,Star Studs,Studs,1,12,0
+#1908,2025-08-10,C0657,Canada,Instagram,PEARL STUDS,Studs,1,14,0
+#1604,2025-06-03,C0447,United States,Website,Knot Studs,Studs,1,15,0
+#1066,2025-01-23,C0057,United States,WhatsApp,PEARL STUDS,Studs,1,14,0
+#2720,2025-11-28,C1258,Canada,Instagram,Star Studs,Studs,1,12,0
+#1935,2025-08-14,C0676,United States,WhatsApp,Twist Hoops,Hoops,1,20,10
+#1270,2025-03-12,C0004,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#2900,2025-12-22,C1392,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1296,2025-03-19,C0224,Germany,Instagram,Ear Cuff,Cuffs,1,13,0
+#2037,2025-09-02,C0756,,Pop-up stall,Leaf Drops,Drops,1,22,0
+#1020,2025-01-08,C0019,Germany,Website,Mini Hoops,Hoops,1,16,15
+#2846,2025-12-15,C0945,Australia,Website,Mini Hoops,Hoops,1,16,0
+#1620,2025-06-08,C0421,United States,Instagram,Bar Drops,Drops,2,19,0
+#1609,2025-06-05,C0450,United States,Website,Star Studs,Studs,1,12,0
+#2657,2025-11-21,C1215,India,Instagram,Star Studs,Studs,1,12,10
+#2655,2025-11-21,C1214,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2826,2025-12-13,C1336,India,Instagram,Mini Hoops,Hoops,1,16,0
+#2249,2025-10-07,C0911,United States,Instagram,Leaf Drops,Drops,1,22,0
+#1138,2025-02-12,C0107,Canada,Website,EAR CUFF,Cuffs,1,13,0
+#2786,2025-12-08,C1308,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#2887,2025-12-20,C1380,United States,Website,Chunky Hoops,Hoops,1,24,0
+#1862,2025-08-03,C0619,United States,Website,Mini Hoops,Hoops,1,16,0
+#2094,2025-09-13,C0011,Canada,Instagram,Everyday Set of 3,Sets,1,39,10
+#2658,2025-11-21,C1216,Australia,WhatsApp,Leaf Drops,Drops,1,22,0
+#1511,2025-05-14,C0381,United Kingdom,Website,Everyday Set of 3,Sets,1,39,0
+#1747,2025-07-10,C0545,Australia,website ,Star Studs,Studs,1,12,0
+#1869,2025-08-04,C0626,United Kingdom,Website,Leaf Drops,Drops,1,22,0
+#2742,2025-12-01,C1274,India,Website,Chunky Hoops,Hoops,1,24,15
+#2128,2025-09-18,C0821,United States,WhatsApp,Mini Hoops,Hoops,1,16,10
+#2112,2025-09-15,C0065,India,Instagram,Knot Studs,Studs,1,15,0
+#2078,2025-09-10,C0787,Canada,Website,Mini Hoops,Hoops,1,16,0
+#1966,2025-08-20,C0698,United Kingdom,Instagram,Pearl Studs,Studs,1,14,10
+#2723,2025-11-29,C1261,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#2163,2025-09-26,C0217,United States,Instagram,Leaf Drops,Drops,1,22,0
+#1003,2025-01-01,C0003,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#1904,2025-08-09,C0654,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#2402,2025-10-25,C1012,United States,Instagram,Leaf Drops,Drops,1,22,10
+#2236,2025-10-05,C0650,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#2631,2025-11-19,C1194,United States,website ,Bar Drops,Drops,1,19,0
+#2691,2025-11-26,C1238,United Kingdom,Website,Bar Drops,Drops,1,19,0
+#2021,2025-08-30,C0743,United Kingdom,Website,Chunky Hoops,Hoops,1,24,15
+#1249,2025-03-07,C0169,Australia,Website,Star Studs,Studs,1,12,10
+#1582,2025-05-30,C0431,United States,Instagram,BAR DROPS,Drops,1,19,15
+#2664,2025-11-22,C1222,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#2185,2025-09-29,C0864,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1469,2025-05-02,C0347,Australia,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2788,2025-12-08,C1310,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#1025,2025-01-09,C0021,Canada,WhatsApp,Leaf Drops,Drops,1,22,10
+#2343,2025-10-18,C0977,United States,Instagram,Everyday Set of 3,Sets,1,39,15
+#2703,2025-11-27,C1064,Germany,WhatsApp,Star Studs,Studs,1,12,0
+#2358,2025-10-20,C0987,Australia,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1113,2025-02-07,C0087,Germany,Instagram,Ear Cuff,Cuffs,1,13,0
+#2869,2025-12-18,C1366,United Kingdom,Instagram,EAR CUFF,Cuffs,1,13,10
+#1271,2025-03-13,C0203,Canada,Website,Ear Cuff,Cuffs,1,13,10
+#1899,2025-08-08,C0651,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1879,2025-08-05,C0634,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#2496,2025-11-05,C1086,India,Instagram,Pearl Studs,Studs,1,14,0
+#1101,2025-02-03,C0051,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#2296,2025-10-12,C0944,United States,Website,Everyday Set of 3,Sets,1,39,0
+#1332,2025-03-28,C0252,United States,WhatsApp,Chunky Hoops,Hoops,2,24,0
+#1716,2025-07-04,C0517,United Kingdom,Website,Ear Cuff,Cuffs,1,13,0
+#1212,2025-02-27,C0161,India,Website,Star Studs,Studs,1,12,0
+#2011,2025-08-29,C0734,Canada,Instagram,STAR STUDS,Studs,1,12,0
+#1282,2025-03-17,C0212,Australia,Instagram,Star Studs,Studs,1,12,0
+#2141,2025-09-21,C0022,United States,Website,Mini Hoops,Hoops,1,16,15
+#1824,2025-07-25,C0593,United States,Instagram,Pearl Studs,Studs,2,14,15
+#1993,2025-08-25,C0720,United States,WhatsApp,Bar Drops,Drops,1,19,0
+#1380,2025-04-09,C0197,Australia,Website,Mini Hoops,Hoops,1,16,0
+#2209,2025-10-02,C0881,United States,Instagram,Bar Drops,Drops,1,19,10
+#1008,2025-01-04,C0007,United States,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#1684,2025-06-25,C0499,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#1579,2025-05-28,C0428,United States,Instagram,Leaf Drops,Drops,1,22,0
+#1018,2025-01-07,C0017,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#2012,2025-08-29,C0735,United Kingdom,Instagram,Twist Hoops,Hoops,2,20,0
+#2008,2025-08-29,C0689,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1982,2025-08-23,C0712,Australia,Instagram,Everyday Set of 3,Sets,1,39,0
+#2146,2025-09-22,C0836,United States,Instagram,Leaf Drops,Drops,2,22,0
+#1178,2025-02-20,C0136,United States,Instagram,Knot Studs,Studs,1,$15,0
+#2659,2025-11-22,C1217,India,Instagram,Leaf Drops,Drops,1,$22,0
+#1975,2025-08-23,C0705,United Kingdom,Instagram,Star Studs,Studs,1,12,10
+#1568,2025-05-27,C0422,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,10
+#1942,2025-08-16,C0682,United Kingdom,Pop-up stall,Knot Studs,Studs,1,15,15
+#1829,2025-07-27,C0419,United Kingdom,Website,Leaf Drops,Drops,1,22,0
+#1508,2025-05-13,C0378,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#1703,2025-07-01,C0314,Australia,Website,Pearl Studs,Studs,2,14,15
+#2910,2025-12-24,C1400,United Kingdom,Instagram,Leaf Drops,Drops,1,22,15
+#1790,2025-07-19,C0574,Canada,pop-up stall ,Bar Drops,Drops,1,19,0
+#2541,2025-11-09,C1123,Canada,Website,Bar Drops,Drops,1,19,0
+#2449,2025-10-30,C0138,Canada,Instagram,LEAF DROPS,Drops,1,22,0
+#2905,2025-12-23,C0476,Australia,WhatsApp,Pearl Studs,Studs,1,14,0
+#1846,2025-07-31,C0059,Australia,Website,Star Studs,Studs,1,12,15
+#1731,2025-07-06,C0530,India,Website,Leaf Drops,Drops,2,22,0
+#1015,2025-01-06,C0014,United Kingdom,instagram ,Everyday Set of 3,Sets,1,39,15
+#1198,2025-02-25,C0149,United States,Instagram,Everyday Set of 3,Sets,1,$39,0
+#1523,2025-05-16,C0391,United States,Instagram,Bar Drops,Drops,1,19,0
+#1065,2025-01-22,C0056,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,10
+#1729,2025-07-06,C0528,United States,Instagram,Star Studs,Studs,1,12,0
+#1316,2025-03-24,C0091,United States,Website,Twist Hoops,Hoops,1,20,15
+#1125,2025-02-09,C0097,Canada,WhatsApp,Mini Hoops,Hoops,1,16,10
+#2226,2025-10-04,C0895,Canada,Website,Ear Cuff,Cuffs,1,13,0
+#1716,2025-07-04,C0517,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#2789,2025-12-08,C1311,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2146,2025-09-22,C0836,United States,Instagram,Star Studs,Studs,1,12,0
+#2845,2025-12-15,C1348,India,WhatsApp,CHUNKY HOOPS,Hoops,1,24,0
+#1854,2025-08-02,C0468,United States,Instagram,Bar Drops,Drops,1,19,0
+#2199,2025-10-01,C0874,United States,Website,Everyday Set of 3,Sets,1,39,10
+#1233,2025-03-04,C0176,Australia,Instagram,STAR STUDS,Studs,1,12,10
+#2408,2025-10-25,C1017,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2566,2025-11-12,C1141,India,Instagram,Twist Hoops,Hoops,1,20,0
+#2556,2025-11-11,C1135,Australia,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#2239,2025-10-05,C0903,United States,Pop-up stall,Twist Hoops,Hoops,1,20,15
+#1529,2025-05-18,C0329,India,Website,Bar Drops,Drops,1,19,10
+#2747,2025-12-02,C1278,Canada,Instagram,Chunky Hoops,Hoops,1,24,0
+#2533,2025-11-09,C1116,United States,Website,Chunky Hoops,Hoops,1,24,10
+#1058,2025-01-19,C0049,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2435,2025-10-28,C0834,United States,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1064,2025-01-22,C0055,India,Website,Mini Hoops,Hoops,1,16,0
+#1936,2025-08-14,C0677,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#2442,2025-10-29,C1041,Australia,WhatsApp,Star Studs,Studs,1,12,0
+#2629,2025-11-19,C1193,Australia,Instagram,Star Studs,Studs,2,12,10
+#1659,2025-06-19,C0483,India,WhatsApp,Pearl Studs,Studs,1,14,0
+#2272,2025-10-09,C0546,,Instagram,Bar Drops,Drops,1,19,0
+#2820,2025-12-12,C0655,Canada,Website,Leaf Drops,Drops,1,22,15
+#1898,2025-08-08,C0650,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#1932,2025-08-14,C0674,Australia,Instagram,Chunky Hoops,Hoops,1,24,0
+#1420,2025-04-20,C0314,Australia,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1464,2025-05-01,C0345,Germany,Website,Bar Drops,Drops,1,19,10
+#2245,2025-10-06,C0908,India,Website,Twist Hoops,Hoops,1,20,0
+#1708,2025-07-02,C0510,United States,Website,Bar Drops,Drops,1,19,10
+#2933,2025-12-28,C1417,Canada,website ,Mini Hoops,Hoops,1,16,15
+#1956,2025-08-18,C0691,United States,Website,Mini Hoops,Hoops,1,16,0
+#2347,2025-10-18,C0981,United States,Instagram,Ear Cuff,Cuffs,1,13,10
+#2528,2025-11-08,C1113,United States,Pop-up stall,Bar Drops,Drops,1,19,0
+#1392,2025-04-12,C0252,United States,Website,MINI HOOPS,Hoops,2,16,0
+#1756,2025-07-12,C0549,United States,Website,Pearl Studs,Studs,1,14,0
+#2652,2025-11-21,C1211,United Kingdom,Instagram,Twist Hoops,Hoops,2,20,15
+#1382,2025-04-10,C0027,Australia,Pop-up stall,Twist Hoops,Hoops,2,20,10
+#2818,2025-12-12,C1330,United Kingdom,Instagram,Pearl Studs,Studs,1,14,10
+#2885,2025-12-20,C1378,United States,Pop-up stall,Star Studs,Studs,1,12,0
+#1188,2025-02-22,C0002,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,15
+#2486,2025-11-04,C1078,Canada,Website,Twist Hoops,Hoops,2,20,0
+#1319,2025-03-25,C0240,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#1152,2025-02-15,C0119,Australia,Instagram,EVERYDAY SET OF 3,Sets,1,39,0
+#1686,2025-06-26,C0501,Australia,Website,Twist Hoops,Hoops,1,20,0
+#1267,2025-03-12,C0200,India,Website,Everyday Set of 3,Sets,1,39,0
+#2346,2025-10-18,C0980,India,Website,Chunky Hoops,Hoops,2,24,10
+#1853,2025-08-02,C0206,United States,Website,Twist Hoops,Hoops,1,20,0
+#1692,2025-06-28,C0505,United States,instagram ,Everyday Set of 3,Sets,2,39,0
+#1822,2025-07-25,C0085,United Kingdom,Website,Star Studs,Studs,1,12,0
+#2568,2025-11-12,C0356,Australia,WhatsApp,Star Studs,Studs,1,12,0
+#2460,2025-10-31,C1055,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#1213,2025-02-27,C0162,Germany,WhatsApp,Leaf Drops,Drops,1,22,15
+#2058,2025-09-06,C0773,Australia,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2251,2025-10-07,C0026,Germany,Website,Chunky Hoops,Hoops,1,24,0
+#2637,2025-11-20,C1198,Canada,WhatsApp,Leaf Drops,Drops,1,22,0
+#1390,2025-04-12,C0292,United States,Instagram,Twist Hoops,Hoops,2,20,0
+#1346,2025-03-31,C0264,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1397,2025-04-13,C0294,Canada,Instagram,Everyday Set of 3,Sets,1,39,15
+#1816,2025-07-23,C0591,United Kingdom,Instagram,Star Studs,Studs,1,12,10
+#1333,2025-03-29,C0253,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#2353,2025-10-18,C0822,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#1814,2025-07-23,C0590,Canada,instagram ,Star Studs,Studs,2,12,0
+#1334,2025-03-29,C0254,Canada,Website,Bar Drops,Drops,1,19,15
+#2761,2025-12-03,C1090,India,Pop-up stall,Bar Drops,Drops,1,19,0
+#2329,2025-10-16,C0469,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#2073,2025-09-09,C0783,United Kingdom,Instagram,Bar Drops,Drops,1,19,10
+#2920,2025-12-26,C1408,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2355,2025-10-19,C0163,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#1999,2025-08-26,C0724,United States,Instagram,Bar Drops,Drops,1,19,0
+#1813,2025-07-23,C0163,United Kingdom,Pop-up stall,Pearl Studs,Studs,1,14,15
+#2272,2025-10-09,C0546,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2716,2025-11-28,C0079,India,WhatsApp,Knot Studs,Studs,1,15,0
+#2685,2025-11-24,C0370,India,Instagram,Leaf Drops,Drops,1,22,10
+#1223,2025-03-02,C0030,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2125,2025-09-17,C0819,India,WhatsApp,Leaf Drops,Drops,1,22,0
+#1607,2025-06-04,C0284,United States,Instagram,Everyday Set of 3,Sets,1,39,10
+#2464,2025-11-01,C1059,United States,Website,Twist Hoops,Hoops,1,20,10
+#2774,2025-12-05,C1097,Germany,Website,Star Studs,Studs,1,12,10
+#2648,2025-11-21,C1207,Australia,Instagram,Everyday Set of 3,Sets,1,39,0
+#2382,2025-10-23,C0848,United States,Instagram,Leaf Drops,Drops,1,22,0
+#1315,2025-03-23,C0237,Canada,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1667,2025-06-21,C0487,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1016,2025-01-06,C0015,Germany,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1130,2025-02-11,C0037,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1777,2025-07-17,C0564,,Website,Knot Studs,Studs,1,15,15
+#2695,2025-11-26,C1241,Australia,website ,Star Studs,Studs,1,12,10
+#1753,2025-07-11,C0410,,Website,Star Studs,Studs,1,12,15
+#2663,2025-11-22,C1221,United States,WhatsApp,Star Studs,Studs,1,12,0
+#2489,2025-11-05,C1081,United States,Instagram,Twist Hoops,Hoops,1,20,15
+#2473,2025-11-02,C1065,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2065,2025-09-07,C0179,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#1763,2025-07-13,C0552,Australia,WhatsApp,PEARL STUDS,Studs,1,14,0
+#1147,2025-02-13,C0084,United Kingdom,Website,Ear Cuff,Cuffs,1,13,0
+#2835,2025-12-14,C1342,India,WhatsApp,MINI HOOPS,Hoops,1,16,0
+#1445,2025-04-25,C0332,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1796,2025-07-20,C0235,,Instagram,Twist Hoops,Hoops,2,20,0
+#1945,2025-08-17,C0684,Australia,WhatsApp,Twist Hoops,Hoops,1,20,10
+#2338,2025-10-17,C0976,Canada,Website,Mini Hoops,Hoops,2,16,15
+#1813,2025-07-23,C0163,United Kingdom,Pop-up stall,Bar Drops,Drops,1,19,15
+#1836,2025-07-28,C0602,United Kingdom,WhatsApp,Star Studs,Studs,1,12,0
+#1345,2025-03-31,C0263,United Kingdom,Website,Leaf Drops,Drops,1,22,0
+#1163,2025-02-16,C0125,United States,Website,Pearl Studs,Studs,1,14,0
+#2238,2025-10-05,C0261,United States,Instagram,Ear Cuff,Cuffs,1,13,15
+#2795,2025-12-09,C1314,Germany,Website,Twist Hoops,Hoops,1,20,10
+#2421,2025-10-27,C1027,United States,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2088,2025-09-12,C0793,Germany,Instagram,Star Studs,Studs,1,12,0
+#2774,2025-12-05,C1097,Germany,Website,Ear Cuff,Cuffs,1,13,10
+#1204,2025-02-25,C0154,Australia,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1848,2025-07-31,C0609,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#1480,2025-05-04,C0357,United Kingdom,Website,Pearl Studs,Studs,1,14,10
+#1326,2025-03-28,C0246,Canada,Website,Twist Hoops,Hoops,1,20,0
+#2075,2025-09-10,C0785,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#2189,2025-09-30,C0867,Germany,Website,Knot Studs,Studs,2,15,15
+#2535,2025-11-09,C1118,Germany,Instagram,Star Studs,Studs,1,12,10
+#1572,2025-05-28,C0063,Australia,Instagram,Knot Studs,Studs,1,15,0
+#1476,2025-05-04,C0354,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2463,2025-11-01,C1058,Germany,Instagram,Everyday Set of 3,Sets,1,39,0
+#1308,2025-03-22,C0232,United States,Instagram,Star Studs,Studs,1,12,0
+#2028,2025-08-31,C0748,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#2620,2025-11-18,C1185,United States,instagram ,Everyday Set of 3,Sets,1,39,15
+#2370,2025-10-21,C0995,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2934,2025-12-28,C1418,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#1244,2025-03-06,C0184,Germany,Instagram,Twist Hoops,Hoops,1,20,10
+#1440,2025-04-24,C0328,United States,instagram ,Star Studs,Studs,2,12,0
+#2857,2025-12-16,C0910,United States,Instagram,TWIST HOOPS,Hoops,1,20,0
+#2741,2025-12-01,C0554,United Kingdom,WhatsApp,Leaf Drops,Drops,2,22,0
+#1989,2025-08-24,C0698,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,15
+#1675,2025-06-23,C0493,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1566,2025-05-26,C0420,Canada,Instagram,Knot Studs,Studs,2,15,10
+#1661,2025-06-19,C0090,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2107,2025-09-14,C0804,India,Instagram,Everyday Set of 3,Sets,1,39,0
+#1130,2025-02-11,C0037,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1047,2025-01-17,C0038,India,Instagram,Star Studs,Studs,1,12,0
+#2595,2025-11-15,C1162,United Kingdom,Instagram,Knot Studs,Studs,1,15,15
+#2003,2025-08-27,C0727,Australia,Pop-up stall,Mini Hoops,Hoops,1,16,10
+#1677,2025-06-23,C0324,United Kingdom,Instagram,Pearl Studs,Studs,1,14,15
+#2531,2025-11-08,C1114,Australia,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1093,2025-02-01,C0073,Canada,Instagram,Star Studs,Studs,1,12,0
+#2413,2025-10-26,C1021,Germany,Website,PEARL STUDS,Studs,2,14,0
+#1672,2025-06-22,C0490,Australia,Pop-up stall,Pearl Studs,Studs,2,14,0
+#1641,2025-06-14,C0470,Australia,Website,Twist Hoops,Hoops,1,20,0
+#1579,2025-05-28,C0428,United States,Instagram,Bar Drops,Drops,1,19,0
+#2190,2025-09-30,C0868,United States,Instagram,Star Studs,Studs,2,12,15
+#1206,2025-02-25,C0156,United States,Website,Mini Hoops,Hoops,2,16,0
+#1849,2025-08-01,C0610,United States,Website,Ear Cuff,Cuffs,2,13,0
+#2432,2025-10-27,C0212,Australia,WhatsApp,Knot Studs,Studs,1,15,10
+#1091,2025-02-01,C0037,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2399,2025-10-25,C0574,Canada,Website,Star Studs,Studs,1,12,0
+#1202,2025-02-25,C0152,Canada,pop-up stall ,Leaf Drops,Drops,1,22,0
+#2471,2025-11-02,C0797,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1686,2025-06-26,C0501,Australia,Website,Knot Studs,Studs,1,15,0
+#1442,2025-04-25,C0329,India,Website,Star Studs,Studs,2,12,0
+#1624,2025-06-11,C0458,United States,WhatsApp,Star Studs,Studs,2,12,0
+#1335,2025-03-30,C0255,United States,Instagram,Leaf Drops,Drops,1,22,0
+#1489,2025-05-07,C0223,India,WhatsApp,Pearl Studs,Studs,1,14,10
+#1587,2025-05-31,C0436,Australia,Website,Bar Drops,Drops,1,19,0
+#2064,2025-09-07,C0778,Canada,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2478,2025-11-03,C1070,United States,instagram ,Star Studs,Studs,1,12,0
+#1089,2025-01-31,C0071,Germany,Pop-up stall,Everyday Set of 3,Sets,2,39,0
+#2712,2025-11-27,C1253,Australia,Website,Twist Hoops,Hoops,2,20,0
+#1599,2025-06-02,C0239,Australia,Website,Bar Drops,Drops,1,19,0
+#2841,2025-12-14,C1346,India,Instagram,Pearl Studs,Studs,1,14,0
+#1890,2025-08-08,C0643,United States,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2782,2025-12-06,C1304,India,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1979,2025-08-23,C0709,Australia,Website,Ear Cuff,Cuffs,1,13,10
+#1433,2025-04-22,C0213,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1329,2025-03-28,C0249,United States,Pop-up stall,Leaf Drops,Drops,1,22,0
+#2555,2025-11-11,C1134,United Kingdom,Instagram,TWIST HOOPS,Hoops,1,20,15
+#1534,2025-05-19,C0400,United Kingdom,Pop-up stall,Star Studs,Studs,2,12,0
+#2853,2025-12-16,C1354,Germany,Website,Star Studs,Studs,2,12,0
+#1331,2025-03-28,C0251,United Kingdom,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1388,2025-04-11,C0291,United States,Pop-up stall,Knot Studs,Studs,1,15,0
+#1561,2025-05-25,C0417,India,Instagram,EVERYDAY SET OF 3,Sets,1,39,10
+#1358,2025-04-02,C0271,United States,pop-up stall ,Leaf Drops,Drops,1,22,10
+#1219,2025-03-01,C0167,India,WhatsApp,Pearl Studs,Studs,1,14,0
+#1906,2025-08-09,C0420,Canada,Instagram,Bar Drops,Drops,1,19,10
+#1258,2025-03-09,C0195,Australia,WhatsApp,Pearl Studs,Studs,1,14,0
+#1410,2025-04-16,C0028,United Kingdom,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#2374,2025-10-21,C0302,Canada,Instagram,Mini Hoops,Hoops,2,16,0
+#1484,2025-05-05,C0361,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2500,2025-11-06,C1090,India,instagram ,Twist Hoops,Hoops,2,20,10
+#1075,2025-01-25,C0024,Germany,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#1361,2025-04-05,C0273,Canada,Instagram,Twist Hoops,Hoops,1,20,10
+#1708,2025-07-02,C0510,United States,Website,Chunky Hoops,Hoops,1,24,10
+#2807,2025-12-10,C1127,United States,WhatsApp,Pearl Studs,Studs,1,14,15
+#1667,2025-06-21,C0487,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#2000,2025-08-27,C0725,Germany,pop-up stall ,Bar Drops,Drops,2,19,0
+#2235,2025-10-05,C0902,Germany,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#1821,2025-07-25,C0213,United States,Website,Star Studs,Studs,2,12,0
+#2693,2025-11-26,C1240,United States,WhatsApp,Star Studs,Studs,1,12,0
+#1135,2025-02-12,C0039,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2578,2025-11-14,C1150,United States,Website,Everyday Set of 3,Sets,1,39,0
+#2338,2025-10-17,C0976,Canada,Website,Star Studs,Studs,1,12,15
+#2061,2025-09-07,C0607,Australia,Instagram,Star Studs,Studs,1,12,0
+#2899,2025-12-22,C1391,United States,Website,Knot Studs,Studs,1,15,10
+#2715,2025-11-28,C1256,Australia,Instagram,Mini Hoops,Hoops,1,16,15
+#1794,2025-07-20,C0257,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2095,2025-09-13,C0793,Germany,Website,Everyday Set of 3,Sets,1,39,15
+#2461,2025-10-31,C1056,United States,Instagram,Star Studs,Studs,1,12,10
+#1198,2025-02-25,C0149,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1964,2025-08-20,C0697,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1606,2025-06-04,C0449,Australia,Instagram,Knot Studs,Studs,1,15,10
+#2384,2025-10-23,C1003,United States,WhatsApp,Leaf Drops,Drops,1,22,0
+#2244,2025-10-06,C0907,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#1250,2025-03-07,C0188,Australia,WhatsApp,Leaf Drops,Drops,1,22,0
+#1724,2025-07-06,C0160,United Kingdom,Website,Mini Hoops,Hoops,2,16,10
+#2277,2025-10-10,C0933,Germany,Instagram,Everyday Set of 3,Sets,1,39,10
+#1519,2025-05-15,C0388,United States,Instagram,Knot Studs,Studs,1,15,0
+#1499,2025-05-09,C0026,Germany,Website,Mini Hoops,Hoops,1,16,0
+#2866,2025-12-17,C1364,United States,WhatsApp,Star Studs,Studs,2,12,10
+#2557,2025-11-11,C0540,Canada,Website,Mini Hoops,Hoops,1,16,0
+#2667,2025-11-22,C1224,India,Instagram,Star Studs,Studs,1,12,0
+#1115,2025-02-07,C0089,India,Instagram,Mini Hoops,Hoops,1,16,0
+#2646,2025-11-21,C1016,Canada,Instagram,Star Studs,Studs,1,12,0
+#1740,2025-07-08,C0539,India,Instagram,MINI HOOPS,Hoops,1,16,0
+#1897,2025-08-08,C0649,United States,Website,Everyday Set of 3,Sets,1,39,10
+#1901,2025-08-09,C0652,India,website ,Everyday Set of 3,Sets,1,39,0
+#1116,2025-02-07,C0090,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#1959,2025-08-18,C0693,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1852,2025-08-02,C0612,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#1134,2025-02-11,C0104,Germany,Pop-up stall,Pearl Studs,Studs,2,14,0
+#2276,2025-10-10,C0732,Australia,Website,Pearl Studs,Studs,1,14,0
+#2822,2025-12-12,C1333,United States,Pop-up stall,Bar Drops,Drops,1,19,0
+#2079,2025-09-11,C0353,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#1705,2025-07-01,C0373,Canada,website ,Pearl Studs,Studs,1,14,0
+#2512,2025-11-06,C1099,Australia,WhatsApp,Bar Drops,Drops,1,19,0
+#2081,2025-09-11,C0256,United Kingdom,Website,Star Studs,Studs,1,12,10
+#1262,2025-03-10,C0145,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1755,2025-07-12,C0341,Australia,Pop-up stall,Leaf Drops,Drops,1,22,10
+#1350,2025-04-01,C0266,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#2306,2025-10-13,C0829,Canada,Instagram,Ear Cuff,Cuffs,1,13,0
+#2379,2025-10-22,C0795,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#1236,2025-03-05,C0117,United Kingdom,Instagram,Leaf Drops,Drops,1,22,10
+#2513,2025-11-07,C1068,United States,Pop-up stall,Bar Drops,Drops,1,19,0
+#1558,2025-05-24,C0414,,Instagram,Everyday Set of 3,Sets,1,$39,15
+#2504,2025-11-06,C1093,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1269,2025-03-12,C0202,India,Instagram,Pearl Studs,Studs,1,14,10
+#2228,2025-10-04,C0897,Germany,Instagram,Bar Drops,Drops,1,19,0
+#2524,2025-11-08,C1109,United States,Instagram,Twist Hoops,Hoops,1,20,10
+#2777,2025-12-06,C1300,United Kingdom,WhatsApp,Pearl Studs,Studs,1,14,0
+#2164,2025-09-26,C0847,Canada,Website,Mini Hoops,Hoops,1,16,15
+#2931,2025-12-27,C0665,,Instagram,Ear Cuff,Cuffs,1,13,10
+#2823,2025-12-12,C0131,Canada,whatsapp ,Twist Hoops,Hoops,1,20,15
+#2612,2025-11-17,C1177,United Kingdom,Website,Twist Hoops,Hoops,2,20,0
+#2591,2025-11-15,C1159,India,Website,Knot Studs,Studs,1,15,15
+#2509,2025-11-06,C0629,Canada,Pop-up stall,Leaf Drops,Drops,1,$22,0
+#1149,2025-02-13,C0117,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#2111,2025-09-15,C0808,Germany,instagram ,Leaf Drops,Drops,2,22,0
+#2915,2025-12-25,C1404,Canada,Instagram,Knot Studs,Studs,1,15,0
+#1768,2025-07-14,C0556,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#1619,2025-06-08,C0455,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#1104,2025-02-05,C0054,United States,Website,Everyday Set of 3,Sets,1,39,0
+#1176,2025-02-19,C0134,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2535,2025-11-09,C1118,Germany,Instagram,Pearl Studs,Studs,1,14,10
+#2925,2025-12-26,C1413,United States,Website,Everyday Set of 3,Sets,2,39,15
+#2145,2025-09-22,C0835,Canada,Website,Chunky Hoops,Hoops,1,24,10
+#2864,2025-12-17,C1362,Australia,Website,Mini Hoops,Hoops,1,16,0
+#2352,2025-10-18,C0985,Canada,Instagram,Knot Studs,Studs,1,15,0
+#2760,2025-12-03,C1288,India,Website,STAR STUDS,Studs,1,12,0
+#2056,2025-09-05,C0772,United Kingdom,WhatsApp,Twist Hoops,Hoops,1,20,15
+#2696,2025-11-26,C1242,United States,Instagram,Leaf Drops,Drops,1,$22,0
+#2688,2025-11-25,C0750,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#1838,2025-07-29,C0603,United Kingdom,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2262,2025-10-08,C0893,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#2158,2025-09-26,C0381,United Kingdom,Website,Bar Drops,Drops,1,19,10
+#1844,2025-07-30,C0606,United States,Website,Chunky Hoops,Hoops,1,24,0
+#2308,2025-10-13,C0952,Canada,Website,Knot Studs,Studs,1,15,10
+#1540,2025-05-20,C0404,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2323,2025-10-15,C0964,India,Instagram,Chunky Hoops,Hoops,1,24,15
+#1105,2025-02-05,C0082,United States,WhatsApp,Twist Hoops,Hoops,2,20,0
+#2202,2025-10-01,C0877,Australia,Website,Ear Cuff,Cuffs,1,13,15
+#2208,2025-10-02,C0386,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1930,2025-08-14,C0673,United States,WhatsApp,Twist Hoops,Hoops,1,20,15
+#2858,2025-12-16,C1358,Australia,WhatsApp,Mini Hoops,Hoops,1,16,10
+#1784,2025-07-18,C0570,United Kingdom,Instagram,Twist Hoops,Hoops,2,20,0
+#1228,2025-03-02,C0173,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1078,2025-01-26,C0063,,Instagram,Star Studs,Studs,1,12,0
+#1416,2025-04-19,C0310,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#1855,2025-08-02,C0613,India,Instagram,Mini Hoops,Hoops,1,16,10
+#2301,2025-10-12,C0948,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1099,2025-02-02,C0053,Germany,Instagram,Chunky Hoops,Hoops,1,24,0
+#1464,2025-05-01,C0345,Germany,Website,Chunky Hoops,Hoops,1,24,10
+#2119,2025-09-16,C0815,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#1980,2025-08-23,C0710,Canada,Instagram,Chunky Hoops,Hoops,1,24,0
+#1734,2025-07-07,C0533,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2345,2025-10-18,C0979,United Kingdom,Website,Twist Hoops,Hoops,1,20,0
+#1656,2025-06-17,C0481,Australia,Instagram,Everyday Set of 3,Sets,2,39,0
+#1158,2025-02-16,C0098,United States,instagram ,Leaf Drops,Drops,1,22,15
+#1653,2025-06-16,C0392,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2120,2025-09-16,C0816,Germany,Instagram,Chunky Hoops,Hoops,1,24,0
+#2926,2025-12-27,C1313,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2350,2025-10-18,C0983,United Kingdom,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2751,2025-12-02,C1281,Canada,Instagram,Bar Drops,Drops,1,19,0
+#1429,2025-04-21,C0322,United Kingdom,Website,Twist Hoops,Hoops,1,20,0
+#2316,2025-10-14,C0959,Germany,Instagram,Bar Drops,Drops,1,19,0
+#1884,2025-08-07,C0637,United States,WhatsApp,Leaf Drops,Drops,1,22,0
+#1922,2025-08-13,C0670,Australia,Instagram,Star Studs,Studs,2,12,0
+#1080,2025-01-26,C0065,India,Instagram,Pearl Studs,Studs,2,14,0
+#1692,2025-06-28,C0505,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#2133,2025-09-19,C0826,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1856,2025-08-02,C0614,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#1160,2025-02-16,C0124,India,Instagram,Mini Hoops,Hoops,1,16,0
+#1368,2025-04-06,C0278,United States,Website,Bar Drops,Drops,1,19,15
+#1781,2025-07-18,C0568,Australia,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#1024,2025-01-09,C0020,Germany,Instagram,Star Studs,Studs,1,12,0
+#1586,2025-05-31,C0435,Germany,Website,Mini Hoops,Hoops,1,16,0
+#2763,2025-12-04,C1290,United States,Website,Leaf Drops,Drops,1,22,0
+#2329,2025-10-16,C0469,Canada,instagram ,Ear Cuff,Cuffs,2,13,0
+#1246,2025-03-06,C0186,Canada,Instagram,Ear Cuff,Cuffs,1,13,0
+#1120,2025-02-08,C0059,Australia,Website,Twist Hoops,Hoops,1,20,0
+#2701,2025-11-27,C1246,Canada,Pop-up stall,Leaf Drops,Drops,1,22,0
+#1083,2025-01-26,C0066,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#1374,2025-04-08,C0119,Australia,Website,Knot Studs,Studs,1,15,15
+#2635,2025-11-20,C1196,United Kingdom,Instagram,Pearl Studs,Studs,1,14,15
+#1227,2025-03-02,C0172,India,Website,Twist Hoops,Hoops,1,20,0
+#1719,2025-07-05,C0520,Canada,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1337,2025-03-30,C0257,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2128,2025-09-18,C0821,United States,WhatsApp,Knot Studs,Studs,1,15,10
+#2422,2025-10-27,C0931,United States,Website,Pearl Studs,Studs,1,14,10
+#1920,2025-08-12,C0668,India,Instagram,Pearl Studs,Studs,1,14,0
+#2626,2025-11-19,C1190,India,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1161,2025-02-16,C0097,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#2525,2025-11-08,C1110,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1717,2025-07-04,C0518,United Kingdom,Website,KNOT STUDS,Studs,1,15,0
+#2399,2025-10-25,C0574,Canada,website ,Everyday Set of 3,Sets,1,39,0
+#2537,2025-11-09,C1120,United States,Website,Pearl Studs,Studs,1,14,0
+#1054,2025-01-18,C0045,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1876,2025-08-05,C0631,United States,Website,Knot Studs,Studs,1,15,0
+#2945,2025-12-30,C1427,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1475,2025-05-03,C0353,United Kingdom,Website,Twist Hoops,Hoops,1,20,10
+#2278,2025-10-10,C0934,Germany,WhatsApp,Mini Hoops,Hoops,1,16,10
+#1597,2025-06-01,C0193,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2708,2025-11-27,C1250,Australia,Website,Mini Hoops,Hoops,1,16,15
+#2183,2025-09-28,C0863,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#2783,2025-12-07,C1305,United States,Instagram,Everyday Set of 3,Sets,2,$39,10
+#1366,2025-04-06,C0276,United States,WhatsApp,Twist Hoops,Hoops,1,20,10
+#1076,2025-01-25,C0017,United States,Instagram,Star Studs,Studs,2,12,0
+#2299,2025-10-12,C0946,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#2184,2025-09-29,C0188,Australia,Pop-up stall,Ear Cuff,Cuffs,1,13,10
+#2776,2025-12-06,C1122,United Kingdom,instagram ,Ear Cuff,Cuffs,1,13,0
+#1787,2025-07-19,C0228,Germany,WhatsApp,Pearl Studs,Studs,1,14,0
+#1758,2025-07-12,C0511,Australia,WhatsApp,Star Studs,Studs,1,12,10
+#1221,2025-03-01,C0150,United States,Instagram,Chunky Hoops,Hoops,1,24,15
+#1931,2025-08-14,C0304,United Kingdom,pop-up stall ,Chunky Hoops,Hoops,1,24,0
+#1014,2025-01-06,C0013,United States,Instagram,Chunky Hoops,Hoops,2,24,0
+#1253,2025-03-08,C0191,Australia,Website,Bar Drops,Drops,1,19,0
+#1255,2025-03-09,C0192,Germany,Instagram,Everyday Set of 3,Sets,1,39,15
+#2817,2025-12-11,C1329,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#2179,2025-09-28,C0859,United Kingdom,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#1277,2025-03-15,C0098,United States,Instagram,PEARL STUDS,Studs,1,14,0
+#2369,2025-10-21,C0262,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#2110,2025-09-15,C0807,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#1467,2025-05-02,C0017,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#2834,2025-12-14,C1341,United States,Website,CHUNKY HOOPS,Hoops,2,24,10
+#2739,2025-12-01,C0083,United Kingdom,Pop-up stall,Star Studs,Studs,1,12,0
+#2108,2025-09-14,C0805,Canada,Website,Star Studs,Studs,1,12,0
+#2120,2025-09-16,C0816,Germany,Instagram,Ear Cuff,Cuffs,1,13,0
+#2297,2025-10-12,C0714,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#2882,2025-12-20,C0823,Canada,Pop-up stall,PEARL STUDS,Studs,1,14,0
+#1263,2025-03-10,C0077,United Kingdom,Pop-up stall,Mini Hoops,Hoops,1,16,10
+#1988,2025-08-24,C0716,United States,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1222,2025-03-01,C0169,Australia,Instagram,Chunky Hoops,Hoops,2,24,0
+#2820,2025-12-12,C0655,Canada,Website,Leaf Drops,Drops,1,22,15
+#1419,2025-04-19,C0313,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#1681,2025-06-24,C0498,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1146,2025-02-13,C0115,United Kingdom,Instagram,Leaf Drops,Drops,1,22,10
+#2154,2025-09-25,C0843,Australia,Website,Mini Hoops,Hoops,1,16,0
+#2892,2025-12-21,C1384,India,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2528,2025-11-08,C1113,United States,Pop-up stall,Star Studs,Studs,1,12,0
+#2680,2025-11-23,C0770,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#1314,2025-03-23,C0139,India,Instagram,Star Studs,Studs,1,12,0
+#1232,2025-03-03,C0175,India,Instagram,Chunky Hoops,Hoops,1,24,15
+#2210,2025-10-03,C0657,Canada,Website,Pearl Studs,Studs,1,14,15
+#2765,2025-12-04,C1292,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1273,2025-03-13,C0204,United Kingdom,Pop-up stall,Star Studs,Studs,1,12,10
+#1730,2025-07-06,C0529,Germany,Instagram,Twist Hoops,Hoops,1,20,0
+#2034,2025-09-01,C0754,United Kingdom,Pop-up stall,MINI HOOPS,Hoops,1,16,0
+#1825,2025-07-25,C0594,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,15
+#1200,2025-02-25,C0150,United States,Instagram,Twist Hoops,Hoops,2,20,0
+#1952,2025-08-17,C0688,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1250,2025-03-07,C0188,Australia,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1030,2025-01-10,C0022,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#2587,2025-11-14,C1156,Germany,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1069,2025-01-24,C0059,Australia,Website,Pearl Studs,Studs,1,14,0
+#1318,2025-03-24,C0239,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#2183,2025-09-28,C0863,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#1097,2025-02-02,C0077,United Kingdom,Instagram,Twist Hoops,Hoops,2,$20,0
+#1405,2025-04-14,C0300,United States,Instagram,Knot Studs,Studs,2,15,0
+#1615,2025-06-07,C0430,United States,Website,Mini Hoops,Hoops,1,16,15
+#1885,2025-08-07,C0638,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1602,2025-06-03,C0273,Canada,Website,Bar Drops,Drops,2,19,15
+#1091,2025-02-01,C0037,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#1530,2025-05-18,C0396,India,Website,Ear Cuff,Cuffs,1,13,0
+#1404,2025-04-14,C0299,Canada,WhatsApp,Twist Hoops,Hoops,1,20,10
+#2630,2025-11-19,C0279,United States,Instagram,BAR DROPS,Drops,1,19,0
+#2764,2025-12-04,C1291,Germany,Website,Bar Drops,Drops,2,19,0
+#1615,2025-06-07,C0430,United States,Website,Twist Hoops,Hoops,1,20,15
+#1070,2025-01-25,C0020,Germany,Website,Pearl Studs,Studs,1,14,0
+#1976,2025-08-23,C0706,India,Website,Leaf Drops,Drops,1,22,10
+#1291,2025-03-18,C0220,India,Instagram,TWIST HOOPS,Hoops,1,20,15
+#2180,2025-09-28,C0860,United States,Website,Mini Hoops,Hoops,1,16,0
+#1820,2025-07-24,C0198,Australia,WhatsApp,Pearl Studs,Studs,1,14,0
+#1427,2025-04-20,C0320,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#2882,2025-12-20,C0823,Canada,Pop-up stall,Leaf Drops,Drops,2,22,0
+#2171,2025-09-27,C0853,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#2792,2025-12-08,C1313,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#1272,2025-03-13,C0057,United States,Website,Twist Hoops,Hoops,1,20,10
+#2105,2025-09-14,C0803,United Kingdom,Website,Star Studs,Studs,1,$12,0
+#2365,2025-10-20,C0909,United States,Website,Bar Drops,Drops,1,19,10
+#1506,2025-05-13,C0376,United States,instagram ,PEARL STUDS,Studs,1,14,0
+#1230,2025-03-03,C0174,Australia,Website,Twist Hoops,Hoops,1,20,0
+#1053,2025-01-18,C0044,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#1381,2025-04-10,C0286,Canada,Website,Leaf Drops,Drops,1,22,0
+#1252,2025-03-08,C0190,United States,Instagram,Leaf Drops,Drops,1,22,10
+#1254,2025-03-08,C0047,United States,Website,Bar Drops,Drops,1,19,0
+#1714,2025-07-03,C0515,United States,Instagram,Everyday Set of 3,Sets,2,39,10
+#2941,2025-12-29,C1424,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,15
+#1642,2025-06-14,C0471,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#1218,2025-03-01,C0056,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#2344,2025-10-18,C0978,Canada,Instagram,BAR DROPS,Drops,1,19,10
+#2797,2025-12-09,C1316,United States,Instagram,Chunky Hoops,Hoops,2,24,0
+#2507,2025-11-06,C1096,Australia,Instagram,Ear Cuff,Cuffs,1,13,10
+#1920,2025-08-12,C0668,India,Instagram,Twist Hoops,Hoops,1,20,0
+#1620,2025-06-08,C0421,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1496,2025-05-09,C0368,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2060,2025-09-06,C0775,Australia,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1002,2025-01-01,C0002,United Kingdom,Website,Everyday Set of 3,Sets,1,39,15
+#1155,2025-02-15,C0044,Germany,Instagram,Mini Hoops,Hoops,1,16,10
+#1685,2025-06-26,C0500,Canada,Website,Everyday Set of 3,Sets,1,39,0
+#1066,2025-01-23,C0057,United States,whatsapp ,Mini Hoops,Hoops,1,16,0
+#2924,2025-12-26,C1412,India,Instagram,Knot Studs,Studs,1,15,15
+#1920,2025-08-12,C0668,India,Instagram,Bar Drops,Drops,1,19,0
+#2779,2025-12-06,C1302,United States,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2682,2025-11-24,C1233,Canada,Website,Everyday Set of 3,Sets,1,39,0
+#1990,2025-08-24,C0717,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#1828,2025-07-26,C0597,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#1984,2025-08-24,C0713,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2058,2025-09-06,C0773,Australia,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1497,2025-05-09,C0369,Germany,Website,Twist Hoops,Hoops,2,20,10
+#1327,2025-03-28,C0247,Australia,Website,Mini Hoops,Hoops,1,16,0
+#2554,2025-11-11,C1133,United Kingdom,Website,Pearl Studs,Studs,1,14,15
+#2660,2025-11-22,C1218,United Kingdom,pop-up stall ,Knot Studs,Studs,1,15,15
+#1370,2025-04-07,C0279,United States,whatsapp ,Bar Drops,Drops,1,19,0
+#1875,2025-08-05,C0630,United States,Instagram,Bar Drops,Drops,1,19,0
+#2420,2025-10-26,C1026,United States,Website,Knot Studs,Studs,1,15,10
+#1727,2025-07-06,C0261,United States,Website,Star Studs,Studs,1,12,10
+#1275,2025-03-14,C0206,United States,Website,Pearl Studs,Studs,1,14,0
+#1669,2025-06-22,C0420,Canada,Website,Star Studs,Studs,1,12,0
+#1292,2025-03-18,C0221,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2043,2025-09-03,C0761,United States,Instagram,Everyday Set of 3,Sets,1,39,10
+#2888,2025-12-21,C1121,United Kingdom,WhatsApp,Knot Studs,Studs,1,15,0
+#2672,2025-11-23,C1134,United Kingdom,Website,Ear Cuff,Cuffs,1,13,10
+#1880,2025-08-06,C0457,United States,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2187,2025-09-29,C0751,,Instagram,Bar Drops,Drops,1,19,0
+#2191,2025-09-30,C0712,Australia,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#1715,2025-07-04,C0516,United Kingdom,WhatsApp,Knot Studs,Studs,1,15,0
+#1356,2025-04-02,C0270,Australia,Website,Leaf Drops,Drops,1,22,10
+#2862,2025-12-17,C1360,United Kingdom,Instagram,Pearl Studs,Studs,2,14,0
+#1536,2025-05-19,C0402,Australia,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2445,2025-10-29,C1043,Australia,Pop-up stall,Bar Drops,Drops,1,19,0
+#1305,2025-03-22,C0230,United States,Instagram,MINI HOOPS,Hoops,1,16,0
+#2248,2025-10-06,C0910,United States,Website,Star Studs,Studs,1,12,0
+#1796,2025-07-20,C0235,Germany,instagram ,Knot Studs,Studs,1,15,0
+#1050,2025-01-18,C0041,Germany,Instagram,Pearl Studs,Studs,1,14,10
+#1018,2025-01-07,C0017,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1788,2025-07-19,C0246,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1798,2025-07-20,C0579,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#1359,2025-04-03,C0272,Canada,WhatsApp,Star Studs,Studs,1,12,10
+#2257,2025-10-07,C0917,Germany,Website,Twist Hoops,Hoops,1,20,0
+#2797,2025-12-09,C1316,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#1937,2025-08-15,C0615,Canada,Instagram,Chunky Hoops,Hoops,1,24,0
+#1782,2025-07-18,C0569,Canada,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2001,2025-08-27,C0627,United States,Instagram,Everyday Set of 3,Sets,1,39,15
+#1415,2025-04-18,C0309,United States,Pop-up stall,EVERYDAY SET OF 3,Sets,1,39,0
+#2035,2025-09-01,C0755,Germany,Website,Chunky Hoops,Hoops,1,24,10
+#1434,2025-04-22,C0324,United Kingdom,Website,Knot Studs,Studs,1,15,0
+#1797,2025-07-20,C0119,Australia,Website,Twist Hoops,Hoops,1,20,0
+#1304,2025-03-22,C0229,India,Instagram,Pearl Studs,Studs,1,14,0
+#1461,2025-04-29,C0342,Australia,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2217,2025-10-03,C0887,Canada,Website,Chunky Hoops,Hoops,1,24,0
+#2939,2025-12-28,C1422,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1398,2025-04-13,C0232,United States,Instagram,Mini Hoops,Hoops,1,$16,0
+#2505,2025-11-06,C1094,United States,Pop-up stall,Leaf Drops,Drops,1,22,10
+#1622,2025-06-10,C0456,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2908,2025-12-24,C1152,United Kingdom,Instagram,Everyday Set of 3,Sets,2,39,0
+#2613,2025-11-17,C1178,Canada,Website,Everyday Set of 3,Sets,1,39,10
+#2881,2025-12-20,C1173,India,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#2697,2025-11-26,C1243,Australia,Pop-up stall,Chunky Hoops,Hoops,2,24,0
+#1447,2025-04-26,C0093,Canada,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2233,2025-10-05,C0901,United States,Website,Leaf Drops,Drops,1,22,10
+#2454,2025-10-30,C0716,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1355,2025-04-02,C0269,United States,Website,Pearl Studs,Studs,1,14,15
+#2792,2025-12-08,C1313,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2798,2025-12-09,C1317,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2334,2025-10-16,C0972,Canada,Instagram,Ear Cuff,Cuffs,1,13,0
+#1118,2025-02-08,C0076,United States,Website,Pearl Studs,Studs,2,14,0
+#2616,2025-11-18,C1181,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1172,2025-02-19,C0031,Australia,WhatsApp,MINI HOOPS,Hoops,1,16,10
+#2859,2025-12-16,C1359,India,Website,Twist Hoops,Hoops,1,20,0
+#1268,2025-03-12,C0201,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,10
+#1757,2025-07-12,C0483,India,Instagram,Mini Hoops,Hoops,1,16,0
+#2059,2025-09-06,C0774,India,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2732,2025-11-30,C1030,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#1208,2025-02-26,C0158,India,Instagram,Pearl Studs,Studs,1,14,10
+#2134,2025-09-19,C0827,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#2119,2025-09-16,C0815,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#2378,2025-10-22,C0714,Germany,Instagram,Star Studs,Studs,1,12,10
+#2886,2025-12-20,C1379,Germany,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2930,2025-12-27,C1102,India,Website,Ear Cuff,Cuffs,1,13,0
+#1223,2025-03-02,C0030,United States,WhatsApp,Ear Cuff,Cuffs,2,13,0
+#1373,2025-04-08,C0282,United States,website ,Pearl Studs,Studs,1,14,0
+#2929,2025-12-27,C1416,United States,Website,PEARL STUDS,Studs,1,14,10
+#1820,2025-07-24,C0198,Australia,WhatsApp,Knot Studs,Studs,1,15,0
+#1136,2025-02-12,C0105,United States,pop-up stall ,Ear Cuff,Cuffs,1,13,0
+#1019,2025-01-08,C0018,United States,Instagram,Leaf Drops,Drops,2,22,0
+#2152,2025-09-24,C0841,Canada,whatsapp ,Mini Hoops,Hoops,1,16,0
+#2273,2025-10-09,C0916,Australia,Instagram,Mini Hoops,Hoops,1,16,0
+#2458,2025-10-31,C0202,India,Instagram,Ear Cuff,Cuffs,1,13,0
+#1750,2025-07-11,C0546,United States,Website,Star Studs,Studs,1,12,10
+#2056,2025-09-05,C0772,United Kingdom,whatsapp ,Leaf Drops,Drops,1,22,15
+#2168,2025-09-26,C0850,United States,Website,Star Studs,Studs,1,12,10
+#2265,2025-10-08,C0924,India,Website,STAR STUDS,Studs,1,12,10
+#2140,2025-09-21,C0831,Canada,Instagram,Ear Cuff,Cuffs,1,13,0
+#2736,2025-11-30,C1271,Canada,Instagram,Chunky Hoops,Hoops,1,24,0
+#1929,2025-08-14,C0504,India,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2386,2025-10-23,C0568,Australia,Instagram,Leaf Drops,Drops,1,22,15
+#2448,2025-10-30,C1046,Australia,Website,Everyday Set of 3,Sets,1,39,0
+#1415,2025-04-18,C0309,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1591,2025-05-31,C0439,Germany,Website,Leaf Drops,Drops,1,22,0
+#1505,2025-05-13,C0375,United States,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#2938,2025-12-28,C1017,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#2614,2025-11-17,C1179,United States,Website,Chunky Hoops,Hoops,1,24,0
+#1869,2025-08-04,C0626,United Kingdom,Website,Pearl Studs,Studs,1,14,0
+#2381,2025-10-22,C0371,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#2673,2025-11-23,C1226,India,Pop-up stall,Star Studs,Studs,1,12,0
+#2042,2025-09-03,C0271,United States,Pop-up stall,Knot Studs,Studs,1,$15,0
+#1577,2025-05-28,C0426,United States,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2738,2025-12-01,C0276,United States,Website,Ear Cuff,Cuffs,1,13,0
+#2116,2025-09-15,C0812,Canada,Pop-up stall,Star Studs,Studs,2,12,0
+#1674,2025-06-23,C0492,United States,Website,Twist Hoops,Hoops,1,$20,0
+#1214,2025-02-28,C0163,United Kingdom,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1404,2025-04-14,C0299,Canada,WhatsApp,Pearl Studs,Studs,1,14,10
+#1448,2025-04-26,C0311,United States,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2593,2025-11-15,C1142,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2904,2025-12-23,C1396,United Kingdom,Website,Chunky Hoops,Hoops,1,24,0
+#2266,2025-10-09,C0925,United Kingdom,WhatsApp,Knot Studs,Studs,1,15,0
+#1744,2025-07-09,C0543,United States,Pop-up stall,Leaf Drops,Drops,1,22,0
+#2786,2025-12-08,C1308,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2600,2025-11-16,C1167,United States,WhatsApp,Mini Hoops,Hoops,1,16,15
+#2393,2025-10-24,C0260,United States,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2153,2025-09-25,C0842,United States,Instagram,Knot Studs,Studs,1,15,10
+#2441,2025-10-28,C0059,Australia,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2437,2025-10-28,C1037,United Kingdom,WhatsApp,Leaf Drops,Drops,1,22,0
+#2071,2025-09-09,C0782,Australia,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#1649,2025-06-15,C0476,Australia,Website,Leaf Drops,Drops,1,22,15
+#1512,2025-05-14,C0382,Canada,Pop-up stall,Bar Drops,Drops,1,19,0
+#1041,2025-01-13,C0033,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2553,2025-11-11,C1132,Canada,Instagram,Mini Hoops,Hoops,1,16,10
+#2853,2025-12-16,C1354,Germany,Website,Pearl Studs,Studs,1,14,0
+#2159,2025-09-26,C0138,Canada,Instagram,Twist Hoops,Hoops,1,20,10
+#1017,2025-01-07,C0016,India,Instagram,Knot Studs,Studs,1,15,10
+#1408,2025-04-16,C0303,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#1485,2025-05-06,C0362,United States,Pop-up stall,Mini Hoops,Hoops,1,16,10
+#1711,2025-07-02,C0512,Australia,Website,Twist Hoops,Hoops,1,20,0
+#1246,2025-03-06,C0186,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#2469,2025-11-02,C0684,Australia,WhatsApp,Pearl Studs,Studs,1,14,0
+#2943,2025-12-30,C1426,United States,Website,Star Studs,Studs,1,12,0
+#1007,2025-01-03,C0003,United States,Instagram,Star Studs,Studs,1,12,15
+#2918,2025-12-26,C1407,Canada,whatsapp ,LEAF DROPS,Drops,1,22,0
+#1162,2025-02-16,C0013,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1347,2025-03-31,C0265,United States,Website,Chunky Hoops,Hoops,1,24,0
+#2669,2025-11-23,C0577,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#1585,2025-05-30,C0434,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2212,2025-10-03,C0883,Germany,Instagram,Star Studs,Studs,1,12,0
+#1321,2025-03-26,C0242,Germany,instagram ,Leaf Drops,Drops,1,22,0
+#2617,2025-11-18,C1182,United States,WhatsApp,Star Studs,Studs,1,$12,0
+#1012,2025-01-06,C0011,Canada,Instagram,EAR CUFF,Cuffs,2,13,0
+#1777,2025-07-17,C0564,United States,Website,Star Studs,Studs,1,12,15
+#2849,2025-12-15,C0234,Germany,WhatsApp,Bar Drops,Drops,1,19,10
+#2651,2025-11-21,C1210,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2589,2025-11-15,C1157,Germany,Instagram,Everyday Set of 3,Sets,1,39,0
+#1582,2025-05-30,C0431,United States,Instagram,PEARL STUDS,Studs,1,$14,15
+#2342,2025-10-17,C0717,United Kingdom,Instagram,Everyday Set of 3,Sets,1,$39,0
+#1852,2025-08-02,C0612,United States,WhatsApp,Star Studs,Studs,1,12,0
+#2168,2025-09-26,C0850,United States,Website,Ear Cuff,Cuffs,1,13,10
+#2729,2025-11-30,C1266,Canada,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2288,2025-10-11,C0941,Canada,WhatsApp,Star Studs,Studs,1,12,15
+#1854,2025-08-02,C0468,United States,Instagram,CHUNKY HOOPS,Hoops,1,24,0
+#2390,2025-10-23,C0672,Canada,WhatsApp,Star Studs,Studs,1,12,0
+#1707,2025-07-02,C0106,Australia,Pop-up stall,Star Studs,Studs,1,12,0
+#2388,2025-10-23,C1005,United States,Website,Chunky Hoops,Hoops,1,24,0
+#2780,2025-12-06,C0778,Canada,Instagram,Knot Studs,Studs,1,15,0
+#2410,2025-10-26,C1018,Canada,Instagram,Mini Hoops,Hoops,1,16,10
+#1771,2025-07-16,C0559,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#2408,2025-10-25,C1017,United States,Instagram,Star Studs,Studs,1,12,0
+#1250,2025-03-07,C0188,Australia,WhatsApp,Star Studs,Studs,2,12,0
+#2109,2025-09-15,C0806,United States,Instagram,Leaf Drops,Drops,2,22,0
+#1316,2025-03-24,C0091,United States,Website,Mini Hoops,Hoops,1,16,15
+#1001,2025-01-01,C0001,Germany,Instagram,Chunky Hoops,Hoops,1,24,10
+#1203,2025-02-25,C0153,Australia,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#1553,2025-05-24,C0333,United States,Website,Star Studs,Studs,1,12,0
+#1605,2025-06-04,C0448,Germany,Website,Everyday Set of 3,Sets,1,39,10
+#2142,2025-09-21,C0832,United States,Instagram,Bar Drops,Drops,1,19,0
+#2735,2025-11-30,C0591,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#1247,2025-03-07,C0074,United States,Pop-up stall,Star Studs,Studs,1,12,0
+#1045,2025-01-16,C0036,Australia,WhatsApp,Star Studs,Studs,1,12,0
+#1286,2025-03-17,C0216,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#2530,2025-11-08,C0822,Canada,Website,Everyday Set of 3,Sets,1,39,0
+#1533,2025-05-19,C0399,United States,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#1564,2025-05-26,C0418,United Kingdom,Website,Star Studs,Studs,1,12,0
+#1735,2025-07-07,C0534,Australia,Pop-up stall,Bar Drops,Drops,1,19,0
+#1743,2025-07-08,C0542,Canada,WhatsApp,Mini Hoops,Hoops,1,16,10
+#2581,2025-11-14,C1152,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#1129,2025-02-10,C0100,Australia,Website,Everyday Set of 3,Sets,1,39,10
+#1671,2025-06-22,C0489,Germany,Website,Knot Studs,Studs,1,15,10
+#1964,2025-08-20,C0697,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#2246,2025-10-06,C0909,United States,Website,Leaf Drops,Drops,1,22,10
+#2049,2025-09-04,C0148,United States,Instagram,Star Studs,Studs,1,12,0
+#2664,2025-11-22,C1222,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#2707,2025-11-27,C0512,Australia,Instagram,Chunky Hoops,Hoops,1,24,0
+#1179,2025-02-20,C0020,Germany,Website,Leaf Drops,Drops,1,22,0
+#2005,2025-08-28,C0729,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#1394,2025-04-12,C0096,United States,WhatsApp,PEARL STUDS,Studs,1,14,0
+#2105,2025-09-14,C0803,United Kingdom,Website,Leaf Drops,Drops,1,22,0
+#1140,2025-02-12,C0109,Australia,Instagram,Everyday Set of 3,Sets,1,39,0
+#2895,2025-12-21,C1387,Germany,Website,Knot Studs,Studs,1,15,0
+#2366,2025-10-20,C0992,Germany,Website,Star Studs,Studs,1,12,10
+#1317,2025-03-24,C0238,Canada,Website,Ear Cuff,Cuffs,1,13,0
+#2373,2025-10-21,C0998,,Website,Leaf Drops,Drops,1,22,15
+#2401,2025-10-25,C0883,Germany,WhatsApp,Star Studs,Studs,1,12,0
+#1926,2025-08-13,C0325,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#1181,2025-02-20,C0109,Australia,Website,Mini Hoops,Hoops,1,16,10
+#1323,2025-03-27,C0243,Germany,Website,Pearl Studs,Studs,2,14,0
+#2534,2025-11-09,C1117,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#2660,2025-11-22,C1218,United Kingdom,Pop-up stall,Ear Cuff,Cuffs,1,13,15
+#2623,2025-11-18,C1187,United Kingdom,Website,Leaf Drops,Drops,2,22,0
+#2596,2025-11-15,C1163,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#2882,2025-12-20,C0823,Canada,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#1668,2025-06-21,C0020,Germany,Website,Pearl Studs,Studs,1,14,15
+#1363,2025-04-06,C0175,India,WhatsApp,Pearl Studs,Studs,1,14,0
+#1973,2025-08-22,C0704,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2913,2025-12-24,C1402,Canada,Website,Knot Studs,Studs,1,15,0
+#2472,2025-11-02,C1064,Germany,Instagram,Knot Studs,Studs,1,15,0
+#1927,2025-08-13,C0008,India,Instagram,Mini Hoops,Hoops,1,16,10
+#1909,2025-08-10,C0658,Germany,WhatsApp,Pearl Studs,Studs,1,14,0
+#2101,2025-09-14,C0800,United States,instagram ,Pearl Studs,Studs,1,14,10
+#2753,2025-12-02,C1283,United Kingdom,WhatsApp,Bar Drops,Drops,1,19,0
+#2707,2025-11-27,C0512,Australia,Instagram,Knot Studs,Studs,1,15,0
+#2109,2025-09-15,C0806,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2586,2025-11-14,C0519,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,15
+#2560,2025-11-11,C1137,Germany,Website,MINI HOOPS,Hoops,1,16,0
+#1441,2025-04-25,C0181,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,10
+#2055,2025-09-05,C0771,United States,Website,Mini Hoops,Hoops,1,16,0
+#2086,2025-09-12,C0791,Canada,Instagram,Bar Drops,Drops,1,19,0
+#2303,2025-10-13,C0218,Canada,Pop-up stall,Everyday Set of 3,Sets,1,39,15
+#2823,2025-12-12,C0131,Canada,WhatsApp,Chunky Hoops,Hoops,1,24,15
+#1472,2025-05-03,C0350,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#1546,2025-05-22,C0270,Australia,WhatsApp,Mini Hoops,Hoops,1,16,15
+#1405,2025-04-14,C0300,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2621,2025-11-18,C1105,Australia,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2066,2025-09-07,C0666,Australia,WhatsApp,Bar Drops,Drops,1,19,0
+#2626,2025-11-19,C1190,India,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#1783,2025-07-18,C0051,Canada,Instagram,Leaf Drops,Drops,1,22,10
+#2571,2025-11-13,C1144,United Kingdom,WhatsApp,Ear Cuff,Cuffs,1,13,10
+#2644,2025-11-20,C1204,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2706,2025-11-27,C1249,United Kingdom,Website,Pearl Studs,Studs,1,14,0
+#1101,2025-02-03,C0051,Canada,Instagram,Bar Drops,Drops,1,19,0
+#2186,2025-09-29,C0865,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#1201,2025-02-25,C0151,United Kingdom,Website,Chunky Hoops,Hoops,2,24,0
+#1183,2025-02-20,C0138,Canada,Instagram,Leaf Drops,Drops,2,22,0
+#1438,2025-04-23,C0326,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2278,2025-10-10,C0934,Germany,WhatsApp,Bar Drops,Drops,1,19,10
+#2301,2025-10-12,C0948,United States,Instagram,Bar Drops,Drops,1,19,0
+#1514,2025-05-14,C0384,United States,Instagram,Twist Hoops,Hoops,1,20,10
+#2880,2025-12-20,C1375,Australia,pop-up stall ,Pearl Studs,Studs,1,14,15
+#1482,2025-05-05,C0359,United Kingdom,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2585,2025-11-14,C1155,Germany,Instagram,EAR CUFF,Cuffs,1,13,10
+#1805,2025-07-21,C0584,United Kingdom,Pop-up stall,Everyday Set of 3,Sets,1,$39,0
+#2104,2025-09-14,C0802,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1038,2025-01-12,C0031,Australia,Website,Everyday Set of 3,Sets,1,39,0
+#2447,2025-10-29,C1045,India,Instagram,Star Studs,Studs,2,12,10
+#1986,2025-08-24,C0715,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1894,2025-08-08,C0647,Canada,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1119,2025-02-08,C0092,United Kingdom,Pop-up stall,Everyday Set of 3,Sets,1,39,15
+#2282,2025-10-10,C0937,Canada,WhatsApp,Star Studs,Studs,1,12,0
+#1612,2025-06-06,C0452,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1950,2025-08-17,C0103,India,Instagram,Ear Cuff,Cuffs,1,13,0
+#1622,2025-06-10,C0456,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1623,2025-06-10,C0457,United States,Instagram,Bar Drops,Drops,1,19,0
+#2540,2025-11-09,C1122,United Kingdom,instagram ,Pearl Studs,Studs,2,14,0
+#1354,2025-04-02,C0268,United States,Instagram,Twist Hoops,Hoops,2,20,0
+#1508,2025-05-13,C0378,United States,WhatsApp,Leaf Drops,Drops,1,22,0
+#2775,2025-12-06,C1299,United States,Website,Mini Hoops,Hoops,1,16,0
+#1739,2025-07-07,C0538,Australia,Website,Ear Cuff,Cuffs,1,13,15
+#2783,2025-12-07,C1305,United States,Instagram,Bar Drops,Drops,1,19,10
+#1259,2025-03-09,C0002,United Kingdom,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2500,2025-11-06,C1090,India,instagram ,Twist Hoops,Hoops,2,20,10
+#2500,2025-11-06,C1090,India,Instagram,Star Studs,Studs,1,12,10
+#2186,2025-09-29,C0865,United Kingdom,Website,Leaf Drops,Drops,1,22,0
+#1190,2025-02-22,C0142,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1565,2025-05-26,C0419,United Kingdom,Website,Ear Cuff,Cuffs,1,13,10
+#1438,2025-04-23,C0326,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1423,2025-04-20,C0317,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1088,2025-01-31,C0070,United Kingdom,Website,Everyday Set of 3,Sets,1,39,10
+#1236,2025-03-05,C0117,United Kingdom,Instagram,Pearl Studs,Studs,1,14,10
+#2474,2025-11-02,C1066,United Kingdom,WhatsApp,Leaf Drops,Drops,1,22,0
+#2225,2025-10-04,C0494,Australia,website ,Pearl Studs,Studs,1,14,0
+#2724,2025-11-29,C1262,United Kingdom,WhatsApp,Pearl Studs,Studs,1,14,0
+#1687,2025-06-26,C0502,India,instagram ,Mini Hoops,Hoops,1,16,0
+#2738,2025-12-01,C0276,United States,Website,Mini Hoops,Hoops,1,16,0
+#2415,2025-10-26,C1022,United States,whatsapp ,Ear Cuff,Cuffs,1,13,15
+#1644,2025-06-15,C0472,Canada,Website,Star Studs,Studs,1,12,0
+#1753,2025-07-11,C0410,United States,Website,Pearl Studs,Studs,1,14,15
+#2467,2025-11-01,C1062,Australia,WhatsApp,Pearl Studs,Studs,2,14,0
+#1411,2025-04-16,C0305,Germany,Instagram,Star Studs,Studs,1,12,0
+#2466,2025-11-01,C1061,India,Instagram,Everyday Set of 3,Sets,1,39,10
+#1884,2025-08-07,C0637,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1892,2025-08-08,C0645,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1829,2025-07-27,C0419,United Kingdom,Website,Pearl Studs,Studs,1,14,0
+#1585,2025-05-30,C0434,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1694,2025-06-28,C0506,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#2350,2025-10-18,C0983,United Kingdom,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#1830,2025-07-27,C0598,Australia,Instagram,Chunky Hoops,Hoops,2,24,10
+#1940,2025-08-16,C0680,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2068,2025-09-08,C0780,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#2091,2025-09-13,C0795,Canada,Website,Bar Drops,Drops,1,19,10
+#2559,2025-11-11,C1136,United States,Website,Star Studs,Studs,1,12,0
+#2452,2025-10-30,C1049,Canada,Instagram,Chunky Hoops,Hoops,1,24,0
+#1290,2025-03-18,C0219,United Kingdom,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#2694,2025-11-26,C0481,Australia,Instagram,Pearl Studs,Studs,2,14,0
+#1211,2025-02-27,C0160,United Kingdom,instagram ,Knot Studs,Studs,1,15,10
+#1651,2025-06-16,C0477,India,Website,Mini Hoops,Hoops,1,16,0
+#1017,2025-01-07,C0016,India,Instagram,Leaf Drops,Drops,2,22,10
+#2856,2025-12-16,C1357,United States,Website,Leaf Drops,Drops,1,22,0
+#1517,2025-05-15,C0267,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#2317,2025-10-15,C0960,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#1908,2025-08-10,C0657,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#2205,2025-10-02,C0879,Canada,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1478,2025-05-04,C0356,,Instagram,Pearl Studs,Studs,1,14,0
+#1833,2025-07-28,C0133,India,Website,Bar Drops,Drops,1,19,0
+#1131,2025-02-11,C0101,United States,Instagram,Bar Drops,Drops,1,19,0
+#1208,2025-02-26,C0158,India,Instagram,Chunky Hoops,Hoops,1,24,10
+#1145,2025-02-13,C0114,Canada,Instagram,Knot Studs,Studs,1,15,0
+#2313,2025-10-14,C0956,Australia,Website,Ear Cuff,Cuffs,1,13,10
+#1090,2025-02-01,C0072,United States,Instagram,KNOT STUDS,Studs,1,15,10
+#1375,2025-04-08,C0283,Germany,Instagram,Bar Drops,Drops,2,$19,15
+#2000,2025-08-27,C0725,Germany,Pop-up stall,Star Studs,Studs,1,12,0
+#1143,2025-02-13,C0112,India,Instagram,Knot Studs,Studs,1,15,15
+#2050,2025-09-05,C0767,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2732,2025-11-30,C1030,Australia,Instagram,Ear Cuff,Cuffs,1,13,0
+#1491,2025-05-07,C0237,Canada,Instagram,TWIST HOOPS,Hoops,1,20,0
+#1660,2025-06-19,C0094,India,Website,Knot Studs,Studs,1,15,10
+#1487,2025-05-07,C0363,United States,Website,Bar Drops,Drops,1,19,0
+#1578,2025-05-28,C0427,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1156,2025-02-15,C0021,Canada,WhatsApp,Knot Studs,Studs,1,15,15
+#1887,2025-08-07,C0640,United States,Instagram,Bar Drops,Drops,1,19,10
+#1110,2025-02-06,C0050,Australia,Pop-up stall,Bar Drops,Drops,2,19,15
+#2571,2025-11-13,C1144,United Kingdom,WhatsApp,Mini Hoops,Hoops,2,16,10
+#2279,2025-10-10,C0935,United States,instagram ,Everyday Set of 3,Sets,1,39,0
+#1678,2025-06-23,C0495,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#1340,2025-03-30,C0259,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#1891,2025-08-08,C0644,United States,Website,Ear Cuff,Cuffs,1,13,0
+#2850,2025-12-15,C1351,United States,Pop-up stall,Star Studs,Studs,2,12,0
+#1804,2025-07-21,C0065,India,Website,Knot Studs,Studs,2,15,0
+#1574,2025-05-28,C0425,United States,WhatsApp,Leaf Drops,Drops,1,22,0
+#2767,2025-12-04,C0684,Australia,Instagram,Twist Hoops,Hoops,1,20,15
+#2087,2025-09-12,C0792,Canada,Website,Leaf Drops,Drops,1,22,0
+#1177,2025-02-20,C0135,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1594,2025-06-01,C0406,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#2559,2025-11-11,C1136,United States,Website,Mini Hoops,Hoops,1,16,0
+#1877,2025-08-05,C0632,Germany,Website,Pearl Studs,Studs,1,14,0
+#1706,2025-07-02,C0509,United States,Website,Ear Cuff,Cuffs,1,13,10
+#1232,2025-03-03,C0175,India,Instagram,Leaf Drops,Drops,1,22,15
+#1679,2025-06-24,C0496,Australia,instagram ,Twist Hoops,Hoops,1,20,10
+#1668,2025-06-21,C0020,Germany,Website,Everyday Set of 3,Sets,1,39,15
+#2403,2025-10-25,C1013,United States,Website,Mini Hoops,Hoops,1,16,0
+#1682,2025-06-25,C0453,Australia,Pop-up stall,Star Studs,Studs,1,12,15
+#1135,2025-02-12,C0039,United States,Instagram,Everyday Set of 3,Sets,2,39,0
+#1174,2025-02-19,C0132,United States,WhatsApp,Twist Hoops,Hoops,1,20,10
+#2264,2025-10-08,C0923,United States,Website,MINI HOOPS,Hoops,1,16,0
+#2631,2025-11-19,C1194,United States,Website,Ear Cuff,Cuffs,1,13,0
+#2906,2025-12-23,C1397,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#2773,2025-12-05,C1298,Germany,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1923,2025-08-13,C0671,Canada,Instagram,Knot Studs,Studs,1,15,15
+#1202,2025-02-25,C0152,Canada,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2506,2025-11-06,C1095,Germany,Website,Pearl Studs,Studs,1,14,10
+#2259,2025-10-08,C0919,United States,Website,Mini Hoops,Hoops,1,16,15
+#2498,2025-11-05,C1088,United Kingdom,Website,Leaf Drops,Drops,1,$22,0
+#2054,2025-09-05,C0770,United Kingdom,Website,Chunky Hoops,Hoops,1,24,0
+#1635,2025-06-13,C0467,Germany,Instagram,Pearl Studs,Studs,2,14,0
+#2824,2025-12-12,C1334,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#1880,2025-08-06,C0457,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2701,2025-11-27,C1246,Canada,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1684,2025-06-25,C0499,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2224,2025-10-04,C0894,India,website ,Mini Hoops,Hoops,1,16,0
+#2561,2025-11-11,C1138,United Kingdom,Instagram,Bar Drops,Drops,1,19,15
+#1087,2025-01-29,C0025,Canada,Pop-up stall,Chunky Hoops,Hoops,2,24,0
+#1749,2025-07-11,C0367,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#2074,2025-09-09,C0784,United States,Website,Twist Hoops,Hoops,1,20,0
+#1905,2025-08-09,C0655,Canada,Pop-up stall,Leaf Drops,Drops,1,22,15
+#1297,2025-03-19,C0161,India,WhatsApp,Pearl Studs,Studs,1,14,0
+#2710,2025-11-27,C1252,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#1610,2025-06-05,C0451,Canada,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1721,2025-07-05,C0522,Australia,Pop-up stall,Everyday Set of 3,Sets,1,39,10
+#2944,2025-12-30,C0601,India,Instagram,Chunky Hoops,Hoops,1,24,0
+#2391,2025-10-24,C0363,United States,WhatsApp,Leaf Drops,Drops,1,22,0
+#1534,2025-05-19,C0400,United Kingdom,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2079,2025-09-11,C0353,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#1807,2025-07-22,C0585,United States,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1773,2025-07-16,C0561,United Kingdom,WhatsApp,Bar Drops,Drops,1,19,0
+#1045,2025-01-16,C0036,Australia,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2475,2025-11-02,C1067,United Kingdom,WhatsApp,CHUNKY HOOPS,Hoops,1,24,0
+#1235,2025-03-04,C0178,Germany,Website,Leaf Drops,Drops,1,22,0
+#2113,2025-09-15,C0809,Germany,Website,Star Studs,Studs,1,12,10
+#1238,2025-03-05,C0180,United States,Website,Twist Hoops,Hoops,1,20,0
+#1640,2025-06-14,C0296,Germany,Website,Chunky Hoops,Hoops,1,24,0
+#2103,2025-09-14,C0369,Germany,Instagram,Knot Studs,Studs,1,15,0
+#2075,2025-09-10,C0785,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#2360,2025-10-20,C0989,Australia,instagram ,Pearl Studs,Studs,1,14,0
+#1336,2025-03-30,C0256,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1634,2025-06-13,C0466,United States,Website,Knot Studs,Studs,1,15,0
+#1982,2025-08-23,C0712,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#1608,2025-06-04,C0210,Canada,Instagram,EVERYDAY SET OF 3,Sets,1,39,0
+#2074,2025-09-09,C0784,United States,Website,Star Studs,Studs,1,12,0
+#1621,2025-06-09,C0247,Australia,Instagram,Mini Hoops,Hoops,1,$16,15
+#1340,2025-03-30,C0259,United States,Instagram,Star Studs,Studs,1,12,0
+#1925,2025-08-13,C0339,Australia,Instagram,Bar Drops,Drops,1,19,10
+#2097,2025-09-13,C0798,United States,Instagram,Star Studs,Studs,1,12,0
+#1935,2025-08-14,C0676,United States,WhatsApp,Star Studs,Studs,1,12,10
+#2305,2025-10-13,C0951,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2821,2025-12-12,C1332,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#1934,2025-08-14,C0412,Canada,Website,Mini Hoops,Hoops,1,16,15
+#2718,2025-11-28,C0736,United Kingdom,Website,Chunky Hoops,Hoops,1,24,0
+#1095,2025-02-01,C0075,Canada,Pop-up stall,Star Studs,Studs,1,12,15
+#2822,2025-12-12,C1333,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2220,2025-10-04,C0890,United States,WhatsApp,Leaf Drops,Drops,1,22,0
+#1687,2025-06-26,C0502,India,Instagram,Bar Drops,Drops,1,19,0
+#1855,2025-08-02,C0613,India,Instagram,Pearl Studs,Studs,1,14,10
+#2136,2025-09-20,C0112,India,Instagram,Everyday Set of 3,Sets,1,39,15
+#2471,2025-11-02,C0797,Canada,Instagram,Ear Cuff,Cuffs,1,13,0
+#2615,2025-11-17,C1180,Canada,Pop-up stall,Mini Hoops,Hoops,2,16,0
+#1803,2025-07-21,C0583,India,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2580,2025-11-14,C1151,Australia,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2653,2025-11-21,C1212,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,10
+#1181,2025-02-20,C0109,Australia,Website,Knot Studs,Studs,1,15,10
+#1389,2025-04-11,C0017,United States,WhatsApp,Ear Cuff,Cuffs,2,13,0
+#1450,2025-04-26,C0006,Germany,Website,Pearl Studs,Studs,2,14,0
+#1632,2025-06-13,C0464,Germany,Website,Ear Cuff,Cuffs,2,13,10
+#1205,2025-02-25,C0155,Germany,Instagram,Pearl Studs,Studs,1,14,10
+#2576,2025-11-13,C1149,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#1548,2025-05-23,C0408,Australia,WhatsApp,Chunky Hoops,Hoops,1,$24,15
+#2549,2025-11-10,C1128,United States,Website,Star Studs,Studs,1,12,0
+#1037,2025-01-12,C0030,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2689,2025-11-25,C1236,Canada,WhatsApp,Star Studs,Studs,1,12,0
+#1393,2025-04-12,C0021,Canada,Instagram,Star Studs,Studs,1,12,0
+#1029,2025-01-10,C0025,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#2385,2025-10-23,C1004,United Kingdom,WhatsApp,Pearl Studs,Studs,1,14,0
+#1818,2025-07-24,C0592,United States,Instagram,Pearl Studs,Studs,1,14,15
+#1185,2025-02-21,C0103,India,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2331,2025-10-16,C0970,United Kingdom,Instagram,Pearl Studs,Studs,1,14,10
+#2270,2025-10-09,C0929,United Kingdom,Pop-up stall,Star Studs,Studs,1,12,0
+#1055,2025-01-18,C0046,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2799,2025-12-09,C0906,Germany,Website,Knot Studs,Studs,1,15,0
+#2879,2025-12-19,C0039,United States,Instagram,Star Studs,Studs,2,12,0
+#1755,2025-07-12,C0341,Australia,Pop-up stall,Star Studs,Studs,1,12,10
+#2832,2025-12-14,C1340,Australia,Instagram,Everyday Set of 3,Sets,2,39,10
+#2204,2025-10-02,C0519,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#1022,2025-01-08,C0003,United States,Instagram,Star Studs,Studs,1,12,0
+#2075,2025-09-10,C0785,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#2333,2025-10-16,C0540,Canada,WhatsApp,PEARL STUDS,Studs,1,14,0
+#2586,2025-11-14,C0519,United Kingdom,Instagram,Pearl Studs,Studs,1,14,15
+#2011,2025-08-29,C0734,Canada,Instagram,STAR STUDS,Studs,1,12,0
+#2350,2025-10-18,C0983,United Kingdom,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#2808,2025-12-11,C1322,India,Instagram,Twist Hoops,Hoops,1,20,0
+#2122,2025-09-16,C0817,United Kingdom,Instagram,Pearl Studs,Studs,1,$14,0
+#1714,2025-07-03,C0515,United States,Instagram,Bar Drops,Drops,2,19,10
+#2748,2025-12-02,C1016,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#1981,2025-08-23,C0711,Australia,Instagram,Everyday Set of 3,Sets,1,39,0
+#2229,2025-10-05,C0898,United Kingdom,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#1838,2025-07-29,C0603,United Kingdom,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#2903,2025-12-23,C1395,Canada,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1034,2025-01-12,C0028,United Kingdom,Instagram,Pearl Studs,Studs,2,14,0
+#1151,2025-02-14,C0029,United States,Website,Twist Hoops,Hoops,1,20,0
+#2044,2025-09-03,C0762,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1628,2025-06-12,C0461,United Kingdom,Instagram,Star Studs,Studs,2,12,0
+#1110,2025-02-06,C0050,Australia,Pop-up stall,Twist Hoops,Hoops,1,20,15
+#2111,2025-09-15,C0808,Germany,Instagram,Bar Drops,Drops,1,19,0
+#1279,2025-03-16,C0209,Germany,Website,Ear Cuff,Cuffs,1,13,10
+#1801,2025-07-21,C0040,United Kingdom,Website,Knot Studs,Studs,1,15,15
+#1963,2025-08-19,C0696,Canada,instagram ,Twist Hoops,Hoops,1,20,10
+#1808,2025-07-22,C0586,Australia,Instagram,Twist Hoops,Hoops,2,20,10
+#1191,2025-02-23,C0143,United States,Instagram,Twist Hoops,Hoops,1,20,10
+#1272,2025-03-13,C0057,United States,Website,Ear Cuff,Cuffs,1,$13,10
+#2141,2025-09-21,C0022,United States,Website,Everyday Set of 3,Sets,1,39,15
+#1864,2025-08-03,C0621,United States,Website,Twist Hoops,Hoops,1,20,0
+#1029,2025-01-10,C0025,Canada,Instagram,Twist Hoops,Hoops,2,20,0
+#2937,2025-12-28,C1421,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#1421,2025-04-20,C0315,United Kingdom,whatsapp ,Leaf Drops,Drops,1,22,0
+#1758,2025-07-12,C0511,Australia,WhatsApp,Mini Hoops,Hoops,1,16,10
+#2157,2025-09-25,C0844,Germany,Pop-up stall,Pearl Studs,Studs,1,14,10
+#1483,2025-05-05,C0360,,Instagram,Ear Cuff,Cuffs,1,$13,10
+#2435,2025-10-28,C0834,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#1371,2025-04-07,C0280,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#2396,2025-10-24,C1008,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2096,2025-09-13,C0090,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2384,2025-10-23,C1003,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#1924,2025-08-13,C0672,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#2364,2025-10-20,C0987,Australia,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2907,2025-12-23,C1398,United States,Website,Mini Hoops,Hoops,1,16,10
+#2429,2025-10-27,C0697,Canada,Instagram,Everyday Set of 3,Sets,2,39,0
+#2062,2025-09-07,C0776,United States,Pop-up stall,Leaf Drops,Drops,1,22,0
+#1712,2025-07-03,C0513,Australia,Instagram,Twist Hoops,Hoops,1,20,15
+#2582,2025-11-14,C1153,Australia,Instagram,Chunky Hoops,Hoops,1,24,0
+#2896,2025-12-22,C1388,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#1159,2025-02-16,C0123,Australia,Website,Twist Hoops,Hoops,1,20,0
+#2591,2025-11-15,C1159,India,Website,Pearl Studs,Studs,2,14,15
+#1161,2025-02-16,C0097,Canada,Instagram,Star Studs,Studs,1,12,0
+#2879,2025-12-19,C0039,United States,Instagram,Star Studs,Studs,2,12,0
+#2829,2025-12-13,C1338,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2874,2025-12-19,C1370,Australia,WhatsApp,Everyday Set of 3,Sets,1,39,10
+#2324,2025-10-16,C0965,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#2489,2025-11-05,C1081,United States,Instagram,Twist Hoops,Hoops,1,20,15
+#2232,2025-10-05,C0900,India,Instagram,Chunky Hoops,Hoops,1,24,0
+#1949,2025-08-17,C0687,Canada,Instagram,Pearl Studs,Studs,1,14,15
+#1872,2025-08-05,C0608,Australia,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#2916,2025-12-25,C1405,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#2647,2025-11-21,C1206,United States,Website,Star Studs,Studs,1,12,15
+#2470,2025-11-02,C1063,United States,Website,Leaf Drops,Drops,2,22,10
+#2045,2025-09-03,C0763,United Kingdom,Pop-up stall,Pearl Studs,Studs,1,$14,0
+#2248,2025-10-06,C0910,United States,Website,Mini Hoops,Hoops,1,16,0
+#2806,2025-12-10,C1321,United States,WhatsApp,Bar Drops,Drops,1,19,0
+#2604,2025-11-16,C1170,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#2085,2025-09-12,C0790,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#2124,2025-09-17,C0366,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#1147,2025-02-13,C0084,United Kingdom,Website,Bar Drops,Drops,1,19,0
+#1719,2025-07-05,C0520,Canada,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#2780,2025-12-06,C0778,Canada,Instagram,Twist Hoops,Hoops,2,20,0
+#2271,2025-10-09,C0930,United States,Website,Everyday Set of 3,Sets,1,39,0
+#1923,2025-08-13,C0671,Canada,Instagram,Leaf Drops,Drops,1,22,15
+#2057,2025-09-05,C0538,Australia,Instagram,Mini Hoops,Hoops,1,$16,0
+#1733,2025-07-06,C0532,United States,Instagram,Leaf Drops,Drops,2,22,10
+#1492,2025-05-08,C0365,United States,Instagram,Mini Hoops,Hoops,1,$16,0
+#2552,2025-11-11,C1131,United States,Website,Chunky Hoops,Hoops,1,24,10
+#1778,2025-07-17,C0565,United States,Website,Knot Studs,Studs,1,15,15
+#2528,2025-11-08,C1113,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2871,2025-12-18,C1367,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1825,2025-07-25,C0594,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,15
+#1956,2025-08-18,C0691,United States,Website,Everyday Set of 3,Sets,1,$39,0
+#1818,2025-07-24,C0592,United States,Instagram,Twist Hoops,Hoops,1,20,15
+#2659,2025-11-22,C1217,India,Instagram,Leaf Drops,Drops,1,$22,0
+#1012,2025-01-06,C0011,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#2532,2025-11-09,C1115,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2402,2025-10-25,C1012,United States,Instagram,Mini Hoops,Hoops,2,16,10
+#1112,2025-02-06,C0058,United States,Instagram,Pearl Studs,Studs,1,14,10
+#2394,2025-10-24,C1007,United States,Pop-up stall,Leaf Drops,Drops,1,$22,0
+#2083,2025-09-12,C0788,United Kingdom,Website,Star Studs,Studs,1,12,0
+#2536,2025-11-09,C1119,India,Website,EAR CUFF,Cuffs,1,13,0
+#2169,2025-09-27,C0851,Australia,Instagram,Chunky Hoops,Hoops,1,24,10
+#1824,2025-07-25,C0593,United States,Instagram,Twist Hoops,Hoops,1,20,15
+#1217,2025-02-28,C0166,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,10
+#1466,2025-05-01,C0213,United States,Instagram,Star Studs,Studs,1,12,0
+#2100,2025-09-14,C0723,Australia,Instagram,Ear Cuff,Cuffs,1,13,0
+#2214,2025-10-03,C0594,United Kingdom,Pop-up stall,Pearl Studs,Studs,1,14,10
+#1992,2025-08-25,C0719,United States,Website,Mini Hoops,Hoops,1,16,10
+#1283,2025-03-17,C0213,United States,instagram ,Star Studs,Studs,1,12,0
+#1564,2025-05-26,C0418,United Kingdom,Website,Ear Cuff,Cuffs,1,13,0
+#2869,2025-12-18,C1366,United Kingdom,Instagram,Pearl Studs,Studs,1,$14,10
+#1438,2025-04-23,C0326,United States,Instagram,Knot Studs,Studs,1,15,0
+#1969,2025-08-21,C0701,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#1362,2025-04-06,C0263,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#1053,2025-01-18,C0044,Germany,Instagram,Leaf Drops,Drops,1,22,0
+#1523,2025-05-16,C0391,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2491,2025-11-05,C1083,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,10
+#1195,2025-02-23,C0147,Germany,Pop-up stall,Mini Hoops,Hoops,1,16,15
+#2841,2025-12-14,C1346,India,Instagram,Bar Drops,Drops,1,19,0
+#1608,2025-06-04,C0210,Canada,Instagram,Twist Hoops,Hoops,1,$20,0
+#1330,2025-03-28,C0250,Australia,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1622,2025-06-10,C0456,United States,Instagram,Knot Studs,Studs,1,15,0
+#1042,2025-01-15,C0031,Australia,WhatsApp,Leaf Drops,Drops,1,22,10
+#1422,2025-04-20,C0316,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2339,2025-10-17,C0365,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1604,2025-06-03,C0447,United States,Website,Twist Hoops,Hoops,1,20,0
+#1328,2025-03-28,C0248,Germany,Instagram,Chunky Hoops,Hoops,1,24,0
+#2821,2025-12-12,C1332,United Kingdom,Instagram,Star Studs,Studs,2,12,0
+#2052,2025-09-05,C0768,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#2717,2025-11-28,C0965,Canada,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1779,2025-07-17,C0566,Canada,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1610,2025-06-05,C0451,Canada,WhatsApp,Leaf Drops,Drops,1,22,0
+#1559,2025-05-24,C0415,Germany,WhatsApp,Pearl Studs,Studs,1,14,0
+#2883,2025-12-20,C1376,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#1907,2025-08-09,C0656,Australia,Website,Everyday Set of 3,Sets,1,39,15
+#2395,2025-10-24,C0950,Australia,Instagram,Everyday Set of 3,Sets,1,39,0
+#2092,2025-09-13,C0796,India,Website,Everyday Set of 3,Sets,1,39,15
+#2242,2025-10-06,C0905,Australia,Instagram,Chunky Hoops,Hoops,1,24,0
+#2763,2025-12-04,C1290,United States,Website,Knot Studs,Studs,1,15,0
+#1958,2025-08-18,C0586,Australia,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2608,2025-11-17,C0384,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2526,2025-11-08,C1111,,Website,Mini Hoops,Hoops,1,16,0
+#2174,2025-09-27,C0747,Australia,WhatsApp,Bar Drops,Drops,1,19,0
+#1538,2025-05-20,C0403,United Kingdom,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#1672,2025-06-22,C0490,Australia,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2030,2025-08-31,C0750,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#1462,2025-04-29,C0343,Canada,Website,Twist Hoops,Hoops,2,20,0
+#1521,2025-05-15,C0389,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#2843,2025-12-15,C1347,Canada,Instagram,BAR DROPS,Drops,1,19,0
+#1268,2025-03-12,C0201,United Kingdom,Instagram,Pearl Studs,Studs,1,14,10
+#1398,2025-04-13,C0232,United States,Instagram,Star Studs,Studs,1,12,0
+#1834,2025-07-28,C0203,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#2873,2025-12-19,C1369,United Kingdom,Website,Knot Studs,Studs,1,15,0
+#1673,2025-06-23,C0491,Australia,WhatsApp,Leaf Drops,Drops,1,22,0
+#1525,2025-05-16,C0393,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#2312,2025-10-14,C0955,United States,Instagram,Knot Studs,Studs,1,15,15
+#1164,2025-02-16,C0126,Australia,Instagram,Mini Hoops,Hoops,1,16,0
+#1468,2025-05-02,C0346,Australia,Instagram,Star Studs,Studs,1,12,0
+#1271,2025-03-13,C0203,Canada,Website,Mini Hoops,Hoops,1,16,10
+#2189,2025-09-30,C0867,Germany,Website,Star Studs,Studs,1,12,15
+#2539,2025-11-09,C1121,United Kingdom,Instagram,Leaf Drops,Drops,1,22,15
+#1049,2025-01-18,C0040,United Kingdom,WhatsApp,Leaf Drops,Drops,1,22,0
+#1761,2025-07-13,C0206,United States,Instagram,Knot Studs,Studs,1,15,0
+#2826,2025-12-13,C1336,India,Instagram,Leaf Drops,Drops,1,22,0
+#2438,2025-10-28,C1038,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1124,2025-02-09,C0096,United States,Website,Leaf Drops,Drops,1,22,15
+#2825,2025-12-12,C1335,Australia,pop-up stall ,Leaf Drops,Drops,1,22,15
+#1121,2025-02-08,C0093,Canada,WhatsApp,Star Studs,Studs,1,12,15
+#2062,2025-09-07,C0776,United States,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2262,2025-10-08,C0893,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#2905,2025-12-23,C0476,Australia,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1936,2025-08-14,C0677,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#1194,2025-02-23,C0146,India,Instagram,Ear Cuff,Cuffs,1,13,0
+#1845,2025-07-30,C0607,Australia,Website,Star Studs,Studs,1,12,0
+#1300,2025-03-20,C0226,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#1780,2025-07-17,C0567,United States,Instagram,Bar Drops,Drops,1,19,0
+#2618,2025-11-18,C1183,India,WhatsApp,Bar Drops,Drops,1,19,10
+#2222,2025-10-04,C0892,United Kingdom,Instagram,Mini Hoops,Hoops,1,$16,0
+#1141,2025-02-12,C0110,United Kingdom,Website,Pearl Studs,Studs,1,14,15
+#1745,2025-07-09,C0205,United States,Instagram,Leaf Drops,Drops,1,22,15
+#1038,2025-01-12,C0031,Australia,Website,Twist Hoops,Hoops,1,20,0
+#1789,2025-07-19,C0573,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#2461,2025-10-31,C1056,United States,Instagram,Star Studs,Studs,1,12,10
+#2511,2025-11-06,C1098,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#1459,2025-04-28,C0330,United States,Instagram,CHUNKY HOOPS,Hoops,1,24,0
+#2417,2025-10-26,C1024,India,Instagram,Everyday Set of 3,Sets,2,39,0
+#1027,2025-01-09,C0023,United States,Website,Pearl Studs,Studs,1,14,0
+#1217,2025-02-28,C0166,United Kingdom,Instagram,Twist Hoops,Hoops,2,20,10
+#2352,2025-10-18,C0985,Canada,Instagram,PEARL STUDS,Studs,1,14,0
+#1005,2025-01-02,C0005,United States,Instagram,Ear Cuff,Cuffs,1,13,10
+#1769,2025-07-15,C0557,United Kingdom,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1552,2025-05-23,C0411,United States,Website,Everyday Set of 3,Sets,1,39,15
+#1289,2025-03-18,C0041,Germany,Instagram,Leaf Drops,Drops,1,22,0
+#2336,2025-10-16,C0974,United States,Website,Pearl Studs,Studs,1,14,0
+#1551,2025-05-23,C0303,United Kingdom,Website,Twist Hoops,Hoops,1,20,0
+#1827,2025-07-26,C0596,Canada,Instagram,Twist Hoops,Hoops,1,20,10
+#1377,2025-04-09,C0132,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1413,2025-04-17,C0307,United Kingdom,Pop-up stall,Knot Studs,Studs,1,15,0
+#2562,2025-11-11,C1139,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2923,2025-12-26,C1411,Germany,Website,Chunky Hoops,Hoops,1,24,0
+#2676,2025-11-23,C1229,Germany,WhatsApp,Leaf Drops,Drops,1,22,0
+#1596,2025-06-01,C0442,United Kingdom,WhatsApp,Knot Studs,Studs,1,15,10
+#2223,2025-10-04,C0893,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2794,2025-12-08,C0714,Germany,Instagram,LEAF DROPS,Drops,1,22,0
+#2766,2025-12-04,C1293,United States,Instagram,Leaf Drops,Drops,2,22,0
+#1941,2025-08-16,C0681,India,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2427,2025-10-27,C1032,United States,Instagram,Bar Drops,Drops,1,19,0
+#1575,2025-05-28,C0286,Canada,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1224,2025-03-02,C0170,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2579,2025-11-14,C0837,Australia,WhatsApp,Pearl Studs,Studs,1,14,15
+#2825,2025-12-12,C1335,Australia,Pop-up stall,Bar Drops,Drops,2,19,15
+#1367,2025-04-06,C0277,,website ,Star Studs,Studs,1,12,0
+#2426,2025-10-27,C1031,Canada,website ,Knot Studs,Studs,1,15,0
+#1470,2025-05-02,C0348,India,Instagram,Mini Hoops,Hoops,1,16,15
+#2258,2025-10-08,C0918,United States,whatsapp ,Knot Studs,Studs,2,15,0
+#1376,2025-04-09,C0041,Germany,WhatsApp,Star Studs,Studs,1,12,10
+#2442,2025-10-29,C1041,Australia,WhatsApp,Mini Hoops,Hoops,2,16,0
+#2527,2025-11-08,C1112,Canada,Website,Star Studs,Studs,1,12,0
+#1193,2025-02-23,C0145,United States,Pop-up stall,Knot Studs,Studs,1,15,0
+#1387,2025-04-11,C0290,Australia,Instagram,Mini Hoops,Hoops,1,16,0
+#2181,2025-09-28,C0861,Australia,Pop-up stall,Knot Studs,Studs,1,15,0
+#2202,2025-10-01,C0877,Australia,Website,Star Studs,Studs,1,12,15
+#2035,2025-09-01,C0755,Germany,Website,Mini Hoops,Hoops,1,16,10
+#1678,2025-06-23,C0495,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2802,2025-12-10,C0371,Canada,Website,Bar Drops,Drops,1,$19,0
+#2811,2025-12-11,C1324,Australia,Instagram,Mini Hoops,Hoops,2,16,10
+#2770,2025-12-04,C0823,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#2897,2025-12-22,C1389,Canada,Instagram,Star Studs,Studs,2,12,0
+#1421,2025-04-20,C0315,United Kingdom,WhatsApp,Pearl Studs,Studs,1,14,0
+#2179,2025-09-28,C0859,United Kingdom,whatsapp ,Twist Hoops,Hoops,1,20,0
+#1629,2025-06-13,C0462,United States,Instagram,Ear Cuff,Cuffs,1,13,10
+#2705,2025-11-27,C0866,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2243,2025-10-06,C0906,Germany,Instagram,Ear Cuff,Cuffs,1,13,10
+#1403,2025-04-14,C0298,United States,WhatsApp,Pearl Studs,Studs,1,14,10
+#1050,2025-01-18,C0041,Germany,Instagram,Leaf Drops,Drops,1,22,10
+#1041,2025-01-13,C0033,United States,Instagram,Chunky Hoops,Hoops,2,24,0
+#1866,2025-08-04,C0623,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2093,2025-09-13,C0797,Canada,Instagram,Star Studs,Studs,1,12,0
+#2902,2025-12-23,C1394,United States,Instagram,Pearl Studs,Studs,1,$14,0
+#1874,2025-08-05,C0629,Canada,WhatsApp,Leaf Drops,Drops,1,$22,0
+#2367,2025-10-21,C0993,,Website,Star Studs,Studs,1,12,0
+#1571,2025-05-28,C0423,United States,WhatsApp,Star Studs,Studs,1,12,0
+#1173,2025-02-19,C0131,Canada,WhatsApp,Pearl Studs,Studs,1,14,10
+#1735,2025-07-07,C0534,Australia,pop-up stall ,Mini Hoops,Hoops,1,16,0
+#2594,2025-11-15,C1161,Canada,Instagram,Mini Hoops,Hoops,1,16,15
+#2661,2025-11-22,C1219,United States,WhatsApp,EVERYDAY SET OF 3,Sets,2,39,0
+#1865,2025-08-03,C0622,Australia,Instagram,Bar Drops,Drops,1,19,0
+#1074,2025-01-25,C0062,Germany,WhatsApp,Pearl Studs,Studs,1,14,0
+#1072,2025-01-25,C0061,United States,WhatsApp,Star Studs,Studs,1,12,15
+#1480,2025-05-04,C0357,United Kingdom,Website,Chunky Hoops,Hoops,1,24,10
+#1457,2025-04-28,C0339,Australia,Instagram,Twist Hoops,Hoops,1,20,0
+#1339,2025-03-30,C0099,Canada,WhatsApp,Knot Studs,Studs,1,15,0
+#1473,2025-05-03,C0351,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#1363,2025-04-06,C0175,India,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1094,2025-02-01,C0074,United States,Pop-up stall,Twist Hoops,Hoops,2,20,0
+#2371,2025-10-21,C0996,,Instagram,Everyday Set of 3,Sets,1,39,0
+#2144,2025-09-22,C0834,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1317,2025-03-24,C0238,Canada,Website,Everyday Set of 3,Sets,1,39,0
+#2725,2025-11-29,C0194,United States,Website,Leaf Drops,Drops,1,22,10
+#2072,2025-09-09,C0396,India,Website,Twist Hoops,Hoops,1,20,10
+#1608,2025-06-04,C0210,Canada,Instagram,Star Studs,Studs,1,12,0
+#2307,2025-10-13,C0159,Australia,Pop-up stall,Star Studs,Studs,1,12,0
+#2213,2025-10-03,C0884,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#2588,2025-11-14,C0360,Canada,Instagram,Everyday Set of 3,Sets,1,39,15
+#1420,2025-04-20,C0314,Australia,Pop-up stall,Leaf Drops,Drops,1,$22,0
+#1741,2025-07-08,C0540,Canada,WhatsApp,Mini Hoops,Hoops,2,16,0
+#1150,2025-02-14,C0118,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#1039,2025-01-12,C0024,Germany,Website,Ear Cuff,Cuffs,1,13,0
+#1002,2025-01-01,C0002,United Kingdom,Website,Knot Studs,Studs,1,15,15
+#1070,2025-01-25,C0020,Germany,Website,Twist Hoops,Hoops,1,20,0
+#2411,2025-10-26,C1019,Australia,Instagram,Chunky Hoops,Hoops,1,24,10
+#1417,2025-04-19,C0311,United States,Instagram,Pearl Studs,Studs,1,14,10
+#1936,2025-08-14,C0677,Germany,Instagram,Twist Hoops,Hoops,1,20,0
+#2569,2025-11-13,C1143,Australia,Instagram,Knot Studs,Studs,1,15,10
+#2025,2025-08-31,C0746,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2705,2025-11-27,C0866,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1058,2025-01-19,C0049,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2893,2025-12-21,C1385,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#2704,2025-11-27,C1248,Australia,Instagram,Ear Cuff,Cuffs,1,13,0
+#1543,2025-05-21,C0405,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#1947,2025-08-17,C0686,United Kingdom,Website,Leaf Drops,Drops,2,22,0
+#2550,2025-11-10,C1129,United States,Website,Bar Drops,Drops,1,19,0
+#2076,2025-09-10,C0786,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#1868,2025-08-04,C0625,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2874,2025-12-19,C1370,Australia,WhatsApp,Pearl Studs,Studs,1,14,10
+#1504,2025-05-12,C0374,Germany,Instagram,Ear Cuff,Cuffs,1,13,0
+#1774,2025-07-16,C0562,Canada,Instagram,Ear Cuff,Cuffs,1,13,0
+#2860,2025-12-17,C0585,United States,Instagram,Chunky Hoops,Hoops,1,$24,10
+#2564,2025-11-11,C0508,United Kingdom,Website,Knot Studs,Studs,1,15,0
+#1555,2025-05-24,C0018,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1306,2025-03-22,C0231,United States,Website,Twist Hoops,Hoops,1,20,0
+#1380,2025-04-09,C0197,Australia,Website,Bar Drops,Drops,2,19,0
+#2310,2025-10-13,C0433,Germany,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1481,2025-05-05,C0358,Germany,Instagram,Mini Hoops,Hoops,1,16,15
+#2515,2025-11-07,C1101,United Kingdom,Website,Pearl Studs,Studs,1,14,0
+#2727,2025-11-29,C1264,Germany,Instagram,Everyday Set of 3,Sets,1,39,10
+#2587,2025-11-14,C1156,Germany,Pop-up stall,Mini Hoops,Hoops,1,$16,0
+#1298,2025-03-19,C0134,United States,Pop-up stall,Ear Cuff,Cuffs,2,13,0
+#2023,2025-08-30,C0744,United States,Pop-up stall,Star Studs,Studs,1,12,15
+#2040,2025-09-03,C0759,United States,Website,Star Studs,Studs,1,12,0
+#1353,2025-04-02,C0069,Canada,instagram ,Pearl Studs,Studs,1,14,0
+#2116,2025-09-15,C0812,Canada,Pop-up stall,Leaf Drops,Drops,1,$22,0
+#1750,2025-07-11,C0546,United States,Website,Bar Drops,Drops,1,19,10
+#2812,2025-12-11,C1325,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2884,2025-12-20,C1377,Germany,WhatsApp,Pearl Studs,Studs,1,14,0
+#2720,2025-11-28,C1258,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#1598,2025-06-01,C0443,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#1702,2025-07-01,C0508,United Kingdom,Instagram,Leaf Drops,Drops,1,22,10
+#2407,2025-10-25,C1016,Canada,WhatsApp,Pearl Studs,Studs,1,14,0
+#2290,2025-10-11,C0943,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,10
+#2231,2025-10-05,C0510,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2355,2025-10-19,C0163,United Kingdom,Website,Pearl Studs,Studs,1,14,0
+#2545,2025-11-10,C0108,United States,Pop-up stall,Mini Hoops,Hoops,2,16,0
+#2117,2025-09-16,C0813,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#1312,2025-03-22,C0236,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1916,2025-08-11,C0664,United States,Website,Leaf Drops,Drops,1,22,15
+#1889,2025-08-07,C0642,United States,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2133,2025-09-19,C0826,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2036,2025-09-02,C0345,Germany,Instagram,STAR STUDS,Studs,1,12,0
+#2251,2025-10-07,C0026,Germany,Website,Knot Studs,Studs,1,15,0
+#2150,2025-09-24,C0839,United Kingdom,website ,Mini Hoops,Hoops,1,16,15
+#1701,2025-07-01,C0445,India,Pop-up stall,Twist Hoops,Hoops,1,20,10
+#1888,2025-08-07,C0641,Canada,Instagram,Everyday Set of 3,Sets,1,39,15
+#1723,2025-07-05,C0524,Australia,Website,Chunky Hoops,Hoops,1,24,0
+#2280,2025-10-10,C0145,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2584,2025-11-14,C0582,,Instagram,Twist Hoops,Hoops,1,20,0
+#2886,2025-12-20,C1379,Germany,WhatsApp,KNOT STUDS,Studs,2,15,0
+#2292,2025-10-11,C0429,United States,Instagram,PEARL STUDS,Studs,1,14,0
+#2856,2025-12-16,C1357,United States,Website,Bar Drops,Drops,1,19,0
+#1216,2025-02-28,C0165,United Kingdom,Pop-up stall,Leaf Drops,Drops,1,22,0
+#2720,2025-11-28,C1258,Canada,Instagram,Chunky Hoops,Hoops,1,24,0
+#2510,2025-11-06,C1097,,Instagram,Knot Studs,Studs,1,15,0
+#1765,2025-07-13,C0554,United Kingdom,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#2006,2025-08-28,C0730,Germany,WhatsApp,Leaf Drops,Drops,1,22,0
+#2082,2025-09-12,C0386,United States,Instagram,Everyday Set of 3,Sets,2,39,0
+#1237,2025-03-05,C0179,United Kingdom,Website,Knot Studs,Studs,1,15,0
+#1696,2025-06-29,C0348,India,WhatsApp,Bar Drops,Drops,1,19,0
+#1402,2025-04-14,C0297,Australia,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2127,2025-09-17,C0325,United Kingdom,Website,Chunky Hoops,Hoops,1,24,15
+#1059,2025-01-19,C0050,Australia,Instagram,Pearl Studs,Studs,1,14,0
+#1614,2025-06-06,C0043,United Kingdom,WhatsApp,Leaf Drops,Drops,1,22,0
+#2714,2025-11-28,C1255,United States,Instagram,STAR STUDS,Studs,1,12,15
+#1383,2025-04-10,C0287,Canada,Instagram,Pearl Studs,Studs,2,14,0
+#1863,2025-08-03,C0620,United Kingdom,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2349,2025-10-18,C0966,United Kingdom,Website,Ear Cuff,Cuffs,1,13,0
+#2710,2025-11-27,C1252,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#1506,2025-05-13,C0376,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1746,2025-07-10,C0544,United States,Website,Ear Cuff,Cuffs,1,13,0
+#2328,2025-10-16,C0969,Germany,Instagram,Twist Hoops,Hoops,1,$20,0
+#1831,2025-07-27,C0599,Germany,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2890,2025-12-21,C1382,United States,Pop-up stall,Knot Studs,Studs,1,15,0
+#2625,2025-11-19,C1189,Australia,website ,Everyday Set of 3,Sets,1,39,0
+#1226,2025-03-02,C0171,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#1369,2025-04-07,C0020,Germany,Instagram,Chunky Hoops,Hoops,1,24,0
+#2523,2025-11-08,C1108,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1617,2025-06-07,C0332,United States,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1582,2025-05-30,C0431,United States,Instagram,Leaf Drops,Drops,1,22,15
+#1896,2025-08-08,C0091,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2674,2025-11-23,C1227,Canada,whatsapp ,Mini Hoops,Hoops,1,16,10
+#2760,2025-12-03,C1288,India,Website,Mini Hoops,Hoops,1,16,0
+#1100,2025-02-03,C0079,India,WhatsApp,MINI HOOPS,Hoops,1,16,0
+#1117,2025-02-08,C0091,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2129,2025-09-18,C0822,Canada,Website,Knot Studs,Studs,1,15,0
+#2848,2025-12-15,C1350,United States,Website,Chunky Hoops,Hoops,1,24,10
+#2256,2025-10-07,C0916,Australia,Instagram,Knot Studs,Studs,1,15,0
+#1732,2025-07-06,C0531,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#1676,2025-06-23,C0494,Australia,instagram ,Chunky Hoops,Hoops,1,24,0
+#2225,2025-10-04,C0494,Australia,Website,Mini Hoops,Hoops,1,16,0
+#2675,2025-11-23,C1228,,Instagram,Pearl Studs,Studs,2,14,0
+#2484,2025-11-04,C1076,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2054,2025-09-05,C0770,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#2515,2025-11-07,C1101,United Kingdom,Website,Twist Hoops,Hoops,1,20,0
+#2936,2025-12-28,C1420,Australia,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#1741,2025-07-08,C0540,Canada,WhatsApp,Bar Drops,Drops,1,19,0
+#2778,2025-12-06,C1301,Australia,Website,Twist Hoops,Hoops,1,20,0
+#1466,2025-05-01,C0213,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2455,2025-10-30,C1051,Germany,WhatsApp,Mini Hoops,Hoops,1,16,10
+#2519,2025-11-07,C1105,Australia,Instagram,Chunky Hoops,Hoops,1,24,0
+#1099,2025-02-02,C0053,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#2544,2025-11-10,C1125,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#2392,2025-10-24,C0878,United Kingdom,WhatsApp,Ear Cuff,Cuffs,2,13,10
+#2106,2025-09-14,C0643,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#1496,2025-05-09,C0368,United States,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1764,2025-07-13,C0553,Canada,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#2487,2025-11-05,C1079,United States,Website,Chunky Hoops,Hoops,1,24,0
+#2709,2025-11-27,C1251,United States,Instagram,Pearl Studs,Studs,1,14,10
+#1972,2025-08-22,C0703,Germany,Instagram,Ear Cuff,Cuffs,1,13,10
+#2912,2025-12-24,C1401,Germany,Instagram,Star Studs,Studs,1,12,0
+#1878,2025-08-05,C0633,United States,Instagram,Bar Drops,Drops,1,19,15
+#1098,2025-02-02,C0078,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1815,2025-07-23,C0103,India,Website,Knot Studs,Studs,1,15,0
+#2053,2025-09-05,C0769,Germany,Instagram,Leaf Drops,Drops,1,22,10
+#1951,2025-08-17,C0051,Canada,Website,Pearl Studs,Studs,1,14,0
+#2571,2025-11-13,C1144,United Kingdom,WhatsApp,Everyday Set of 3,Sets,1,39,10
+#1106,2025-02-05,C0042,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1215,2025-02-28,C0164,Germany,Instagram,Pearl Studs,Studs,1,14,10
+#1713,2025-07-03,C0514,Canada,Website,Twist Hoops,Hoops,1,20,15
+#2355,2025-10-19,C0163,United Kingdom,Website,Star Studs,Studs,1,12,0
+#1737,2025-07-07,C0536,India,Website,Ear Cuff,Cuffs,1,13,0
+#2938,2025-12-28,C1017,United States,WhatsApp,Leaf Drops,Drops,1,22,0
+#2670,2025-11-23,C0054,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2344,2025-10-18,C0978,Canada,Instagram,Star Studs,Studs,1,12,10
+#1143,2025-02-13,C0112,India,Instagram,Bar Drops,Drops,1,19,15
+#2237,2025-10-05,C0456,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1287,2025-03-17,C0217,United States,Website,Everyday Set of 3,Sets,1,39,0
+#2737,2025-12-01,C1272,United States,website ,Pearl Studs,Studs,1,14,0
+#1342,2025-03-30,C0261,United States,WhatsApp,Pearl Studs,Studs,2,14,0
+#1823,2025-07-25,C0545,Australia,Website,Pearl Studs,Studs,1,14,0
+#1933,2025-08-14,C0675,United States,WhatsApp,Twist Hoops,Hoops,1,20,10
+#1890,2025-08-08,C0643,United States,Pop-up stall,Knot Studs,Studs,2,15,0
+#1722,2025-07-05,C0523,United States,Instagram,Leaf Drops,Drops,1,22,0
+#1560,2025-05-24,C0416,Canada,WhatsApp,Chunky Hoops,Hoops,1,$24,10
+#1565,2025-05-26,C0419,United Kingdom,Website,TWIST HOOPS,Hoops,1,20,10
+#1834,2025-07-28,C0203,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#1301,2025-03-20,C0034,United States,Website,Knot Studs,Studs,1,15,0
+#2948,2025-12-31,C0472,Canada,Instagram,Knot Studs,Studs,1,15,0
+#2330,2025-10-16,C0409,India,Instagram,Mini Hoops,Hoops,2,$16,15
+#2932,2025-12-28,C0119,Australia,Instagram,Bar Drops,Drops,1,19,0
+#2036,2025-09-02,C0345,Germany,Instagram,Leaf Drops,Drops,2,22,0
+#2356,2025-10-19,C0405,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#2642,2025-11-20,C1203,India,Instagram,Mini Hoops,Hoops,1,16,0
+#2069,2025-09-08,C0781,United States,Website,Pearl Studs,Studs,2,14,15
+#1635,2025-06-13,C0467,Germany,Instagram,Ear Cuff,Cuffs,1,13,0
+#1486,2025-05-07,C0191,Australia,Instagram,Pearl Studs,Studs,1,14,10
+#2085,2025-09-12,C0790,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#1114,2025-02-07,C0088,Germany,Website,Everyday Set of 3,Sets,1,39,0
+#1699,2025-06-30,C0507,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2597,2025-11-15,C1164,United Kingdom,Instagram,EVERYDAY SET OF 3,Sets,1,39,0
+#2845,2025-12-15,C1348,India,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1079,2025-01-26,C0064,United States,WhatsApp,Twist Hoops,Hoops,1,20,15
+#2863,2025-12-17,C1361,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#2010,2025-08-29,C0733,India,Instagram,Star Studs,Studs,1,12,0
+#2374,2025-10-21,C0302,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#1648,2025-06-15,C0360,Canada,website ,Ear Cuff,Cuffs,1,13,0
+#2134,2025-09-19,C0827,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#2686,2025-11-24,C1234,Germany,Instagram,Everyday Set of 3,Sets,1,39,0
+#1919,2025-08-11,C0667,Germany,Instagram,Star Studs,Studs,1,12,0
+#2161,2025-09-26,C0846,United Kingdom,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1576,2025-05-28,C0319,Germany,Instagram,EVERYDAY SET OF 3,Sets,1,39,0
+#2032,2025-09-01,C0752,United States,instagram ,Twist Hoops,Hoops,1,$20,0
+#2241,2025-10-05,C0419,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#1483,2025-05-05,C0360,Canada,Instagram,Chunky Hoops,Hoops,1,24,10
+#2668,2025-11-22,C0905,Australia,Website,Pearl Studs,Studs,1,14,0
+#1760,2025-07-13,C0240,United States,Instagram,Star Studs,Studs,1,$12,0
+#1054,2025-01-18,C0045,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#2373,2025-10-21,C0998,India,Website,Bar Drops,Drops,1,19,15
+#1861,2025-08-03,C0618,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#1233,2025-03-04,C0176,Australia,Instagram,Mini Hoops,Hoops,1,16,10
+#1171,2025-02-19,C0130,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#1456,2025-04-27,C0338,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1495,2025-05-08,C0367,United States,Instagram,Chunky Hoops,Hoops,2,24,15
+#1533,2025-05-19,C0399,United States,Pop-up stall,Leaf Drops,Drops,1,22,0
+#1311,2025-03-22,C0235,Germany,Website,TWIST HOOPS,Hoops,1,20,0
+#2094,2025-09-13,C0011,Canada,Instagram,Ear Cuff,Cuffs,1,13,10
+#2361,2025-10-20,C0644,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#2807,2025-12-10,C1127,United States,WhatsApp,Everyday Set of 3,Sets,1,39,15
+#2196,2025-10-01,C0871,United States,Instagram,Chunky Hoops,Hoops,1,24,15
+#1390,2025-04-12,C0292,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2702,2025-11-27,C1247,United States,Website,Bar Drops,Drops,1,19,10
+#1424,2025-04-20,C0271,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2382,2025-10-23,C0848,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1709,2025-07-02,C0072,United States,Instagram,Bar Drops,Drops,1,19,0
+#2756,2025-12-03,C1285,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1998,2025-08-26,C0573,Germany,Instagram,Everyday Set of 3,Sets,2,39,0
+#2418,2025-10-26,C1025,Canada,Website,Ear Cuff,Cuffs,1,13,0
+#1967,2025-08-20,C0699,United States,Website,Mini Hoops,Hoops,1,16,0
+#1898,2025-08-08,C0650,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#1333,2025-03-29,C0253,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#2051,2025-09-05,C0494,Australia,Instagram,Ear Cuff,Cuffs,2,13,0
+#2678,2025-11-23,C1231,Australia,Instagram,Leaf Drops,Drops,1,22,10
+#2922,2025-12-26,C1410,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#1198,2025-02-25,C0149,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1747,2025-07-10,C0545,Australia,Website,Mini Hoops,Hoops,1,16,0
+#2083,2025-09-12,C0788,United Kingdom,Website,Ear Cuff,Cuffs,1,13,0
+#1717,2025-07-04,C0518,United Kingdom,Website,Pearl Studs,Studs,1,14,0
+#2026,2025-08-31,C0505,United States,Instagram,STAR STUDS,Studs,1,12,0
+#1663,2025-06-20,C0134,United States,instagram ,Leaf Drops,Drops,1,22,0
+#2027,2025-08-31,C0747,Australia,Instagram,Mini Hoops,Hoops,1,16,10
+#1921,2025-08-12,C0669,India,Pop-up stall,Pearl Studs,Studs,1,14,10
+#1978,2025-08-23,C0708,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#2618,2025-11-18,C1183,India,whatsapp ,Ear Cuff,Cuffs,1,13,10
+#2012,2025-08-29,C0735,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1637,2025-06-14,C0469,Canada,Website,Mini Hoops,Hoops,1,16,0
+#2750,2025-12-02,C1280,Australia,Instagram,Mini Hoops,Hoops,1,16,15
+#2337,2025-10-17,C0975,United States,Website,Ear Cuff,Cuffs,1,13,0
+#1274,2025-03-13,C0205,United States,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2459,2025-10-31,C1054,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#2543,2025-11-09,C0300,United States,Instagram,Leaf Drops,Drops,1,22,10
+#2536,2025-11-09,C1119,India,Website,Mini Hoops,Hoops,1,16,0
+#1619,2025-06-08,C0455,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#2786,2025-12-08,C1308,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1035,2025-01-12,C0001,Germany,Pop-up stall,Bar Drops,Drops,1,19,0
+#2332,2025-10-16,C0971,Australia,whatsapp ,Leaf Drops,Drops,1,22,0
+#2188,2025-09-29,C0866,United States,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1096,2025-02-01,C0076,United States,Instagram,Star Studs,Studs,1,12,0
+#1770,2025-07-15,C0558,India,Website,Everyday Set of 3,Sets,1,39,15
+#1499,2025-05-09,C0026,Germany,Website,TWIST HOOPS,Hoops,1,20,0
+#1341,2025-03-30,C0260,United States,Website,BAR DROPS,Drops,1,19,0
+#1800,2025-07-21,C0581,United Kingdom,Website,Pearl Studs,Studs,1,14,10
+#2436,2025-10-28,C0063,Australia,Instagram,Mini Hoops,Hoops,1,16,0
+#1044,2025-01-16,C0035,United States,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2721,2025-11-28,C1259,Germany,Instagram,Pearl Studs,Studs,1,14,15
+#1637,2025-06-14,C0469,Canada,Website,Chunky Hoops,Hoops,1,24,0
+#1022,2025-01-08,C0003,United States,Instagram,Bar Drops,Drops,1,19,0
+#2854,2025-12-16,C1355,Germany,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#1008,2025-01-04,C0007,United States,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#1043,2025-01-15,C0034,United States,WhatsApp,Star Studs,Studs,2,12,0
+#1547,2025-05-22,C0407,United States,Website,Knot Studs,Studs,2,15,10
+#1052,2025-01-18,C0043,United Kingdom,pop-up stall ,Pearl Studs,Studs,1,14,0
+#1349,2025-04-01,C0243,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#2494,2025-11-05,C0051,Canada,website ,Twist Hoops,Hoops,1,20,0
+#2804,2025-12-10,C1320,Germany,Instagram,Twist Hoops,Hoops,2,20,10
+#1419,2025-04-19,C0313,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1893,2025-08-08,C0646,Canada,Instagram,Pearl Studs,Studs,1,14,10
+#2640,2025-11-20,C1201,India,Website,Mini Hoops,Hoops,1,16,0
+#1513,2025-05-14,C0383,United States,Website,Leaf Drops,Drops,1,$22,0
+#1843,2025-07-30,C0483,India,Website,Star Studs,Studs,1,12,15
+#2681,2025-11-23,C1232,Germany,Website,Twist Hoops,Hoops,1,20,0
+#2143,2025-09-21,C0833,United States,Instagram,Knot Studs,Studs,1,15,15
+#2868,2025-12-18,C1365,Canada,Instagram,Mini Hoops,Hoops,1,16,10
+#2920,2025-12-26,C1408,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1688,2025-06-27,C0503,India,Website,Chunky Hoops,Hoops,1,24,0
+#1502,2025-05-11,C0372,United States,Instagram,Mini Hoops,Hoops,2,16,0
+#2177,2025-09-28,C0857,United Kingdom,Instagram,Twist Hoops,Hoops,2,20,15
+#2709,2025-11-27,C1251,United States,Instagram,Chunky Hoops,Hoops,1,24,10
+#1195,2025-02-23,C0147,Germany,Pop-up stall,Twist Hoops,Hoops,1,20,15
+#2193,2025-09-30,C0869,Canada,Instagram,Knot Studs,Studs,1,15,0
+#2787,2025-12-08,C1309,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1677,2025-06-23,C0324,United Kingdom,Instagram,EAR CUFF,Cuffs,1,13,15
+#2636,2025-11-20,C1197,Australia,Website,Bar Drops,Drops,2,19,0
+#2867,2025-12-17,C0472,Canada,website ,Mini Hoops,Hoops,2,16,0
+#2945,2025-12-30,C1427,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#2737,2025-12-01,C1272,United States,Website,Chunky Hoops,Hoops,2,24,0
+#2665,2025-11-22,C1223,United States,Instagram,Chunky Hoops,Hoops,1,24,15
+#2015,2025-08-29,C0738,Australia,WhatsApp,Leaf Drops,Drops,1,22,0
+#1107,2025-02-05,C0083,United Kingdom,Website,Twist Hoops,Hoops,2,20,0
+#2230,2025-10-05,C0899,India,Instagram,Bar Drops,Drops,1,19,0
+#1157,2025-02-15,C0122,Australia,WhatsApp,Star Studs,Studs,1,12,0
+#1169,2025-02-18,C0124,India,WhatsApp,Bar Drops,Drops,1,19,0
+#1793,2025-07-20,C0577,Canada,Website,Star Studs,Studs,1,12,0
+#2766,2025-12-04,C1293,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2583,2025-11-14,C1154,United Kingdom,Instagram,Knot Studs,Studs,1,15,15
+#1870,2025-08-05,C0602,United Kingdom,Instagram,Star Studs,Studs,2,12,0
+#1738,2025-07-07,C0537,India,Instagram,PEARL STUDS,Studs,1,14,0
+#2164,2025-09-26,C0847,Canada,Website,Pearl Studs,Studs,1,14,15
+#2660,2025-11-22,C1218,United Kingdom,Pop-up stall,Pearl Studs,Studs,1,14,15
+#2946,2025-12-31,C1428,Canada,Instagram,Knot Studs,Studs,1,15,10
+#1946,2025-08-17,C0685,United States,Pop-up stall,KNOT STUDS,Studs,2,15,15
+#1546,2025-05-22,C0270,Australia,WhatsApp,Pearl Studs,Studs,1,14,15
+#2710,2025-11-27,C1252,United Kingdom,Instagram,Ear Cuff,Cuffs,1,$13,0
+#1592,2025-05-31,C0020,Germany,Pop-up stall,Mini Hoops,Hoops,2,16,0
+#1445,2025-04-25,C0332,United States,Instagram,Star Studs,Studs,1,12,0
+#1230,2025-03-03,C0174,Australia,Website,Mini Hoops,Hoops,1,16,0
+#2926,2025-12-27,C1313,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2315,2025-10-14,C0958,Australia,Instagram,Chunky Hoops,Hoops,1,24,15
+#1809,2025-07-22,C0587,Germany,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1752,2025-07-11,C0547,Australia,Instagram,Star Studs,Studs,2,12,10
+#1313,2025-03-23,C0141,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#1085,2025-01-28,C0068,Australia,Instagram,Ear Cuff,Cuffs,1,13,0
+#2855,2025-12-16,C1356,United States,Instagram,Chunky Hoops,Hoops,1,24,10
+#2614,2025-11-17,C1179,United States,Website,Twist Hoops,Hoops,2,20,0
+#2272,2025-10-09,C0546,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2294,2025-10-12,C0787,Canada,Website,Twist Hoops,Hoops,1,20,0
+#1718,2025-07-05,C0519,United Kingdom,WhatsApp,Knot Studs,Studs,1,15,0
+#1051,2025-01-18,C0042,Canada,Website,PEARL STUDS,Studs,1,14,0
+#1634,2025-06-13,C0466,United States,Website,Everyday Set of 3,Sets,1,39,0
+#1264,2025-03-10,C0198,Australia,Instagram,Leaf Drops,Drops,1,22,0
+#1837,2025-07-28,C0157,United Kingdom,Website,Leaf Drops,Drops,1,22,0
+#2662,2025-11-22,C1220,United States,Website,Twist Hoops,Hoops,1,20,0
+#1664,2025-06-20,C0485,United States,Instagram,Leaf Drops,Drops,1,22,0
+#1390,2025-04-12,C0292,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#1289,2025-03-18,C0041,Germany,Instagram,Knot Studs,Studs,2,15,0
+#2497,2025-11-05,C1087,United States,Website,PEARL STUDS,Studs,2,14,10
+#2126,2025-09-17,C0820,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1680,2025-06-24,C0497,United States,Instagram,Leaf Drops,Drops,2,22,0
+#2221,2025-10-04,C0891,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1489,2025-05-07,C0223,India,WhatsApp,Mini Hoops,Hoops,1,16,10
+#2215,2025-10-03,C0885,Australia,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#1168,2025-02-17,C0129,Canada,Instagram,Ear Cuff,Cuffs,1,13,0
+#2879,2025-12-19,C0039,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2399,2025-10-25,C0574,Canada,Website,Pearl Studs,Studs,1,14,0
+#2397,2025-10-24,C1009,Canada,Instagram,TWIST HOOPS,Hoops,1,20,0
+#1355,2025-04-02,C0269,United States,Website,Knot Studs,Studs,1,15,15
+#1581,2025-05-29,C0430,United States,website ,Mini Hoops,Hoops,1,16,10
+#1562,2025-05-25,C0088,Germany,WhatsApp,Pearl Studs,Studs,2,14,0
+#1693,2025-06-28,C0434,United States,Website,Chunky Hoops,Hoops,1,24,0
+#1400,2025-04-13,C0295,,Instagram,Chunky Hoops,Hoops,1,24,10
+#1276,2025-03-15,C0207,India,Website,Star Studs,Studs,1,12,15
+#1527,2025-05-17,C0395,United States,Instagram,Twist Hoops,Hoops,2,20,10
+#1846,2025-07-31,C0059,Australia,Website,Leaf Drops,Drops,1,22,15
+#1167,2025-02-17,C0128,Australia,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#2813,2025-12-11,C1326,United Kingdom,Pop-up stall,Leaf Drops,Drops,2,22,10
+#1341,2025-03-30,C0260,United States,Website,Mini Hoops,Hoops,1,16,0
+#2440,2025-10-28,C1040,Australia,Website,Pearl Studs,Studs,1,14,15
+#2170,2025-09-27,C0852,United Kingdom,Website,Ear Cuff,Cuffs,1,13,10
+#2889,2025-12-21,C1381,Canada,Instagram,Knot Studs,Studs,1,15,0
+#2899,2025-12-22,C1391,United States,website ,Chunky Hoops,Hoops,1,24,10
+#2695,2025-11-26,C1241,Australia,Website,Mini Hoops,Hoops,2,16,10
+#2801,2025-12-10,C1319,United States,Website,Leaf Drops,Drops,1,22,0
+#1086,2025-01-29,C0069,Canada,Pop-up stall,Pearl Studs,Studs,2,14,0
+#1883,2025-08-06,C0526,United States,Website,Knot Studs,Studs,2,15,0
+#1652,2025-06-16,C0478,Canada,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2114,2025-09-15,C0810,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#1160,2025-02-16,C0124,India,instagram ,Everyday Set of 3,Sets,1,39,0
+#1541,2025-05-20,C0187,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#1435,2025-04-23,C0150,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1864,2025-08-03,C0621,United States,Website,Mini Hoops,Hoops,2,16,0
+#2077,2025-09-10,C0268,United States,Website,Everyday Set of 3,Sets,1,$39,0
+#1036,2025-01-12,C0029,United States,Instagram,Leaf Drops,Drops,1,22,0
+#1374,2025-04-08,C0119,Australia,Website,Star Studs,Studs,1,12,15
+#2340,2025-10-17,C0976,Canada,WhatsApp,Knot Studs,Studs,1,15,0
+#2927,2025-12-27,C1414,United States,Website,Knot Studs,Studs,1,15,10
+#1578,2025-05-28,C0427,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#1112,2025-02-06,C0058,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#2891,2025-12-21,C1383,United States,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#1175,2025-02-19,C0133,India,Pop-up stall,Twist Hoops,Hoops,1,20,15
+#1538,2025-05-20,C0403,United Kingdom,pop-up stall ,Pearl Studs,Studs,1,14,0
+#2336,2025-10-16,C0974,United States,website ,Chunky Hoops,Hoops,1,24,0
+#2431,2025-10-27,C1035,Germany,Instagram,Everyday Set of 3,Sets,1,39,0
+#1792,2025-07-20,C0576,Germany,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#1382,2025-04-10,C0027,Australia,Pop-up stall,Mini Hoops,Hoops,2,16,10
+#1562,2025-05-25,C0088,Germany,WhatsApp,TWIST HOOPS,Hoops,1,20,0
+#2205,2025-10-02,C0879,Canada,WhatsApp,Pearl Studs,Studs,1,14,0
+#1446,2025-04-25,C0333,United States,Instagram,Leaf Drops,Drops,1,22,0
+#2554,2025-11-11,C1133,United Kingdom,Website,Ear Cuff,Cuffs,1,13,15
+#2773,2025-12-05,C1298,Germany,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#2871,2025-12-18,C1367,United Kingdom,WhatsApp,Leaf Drops,Drops,1,22,0
+#1955,2025-08-18,C0177,India,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#2131,2025-09-19,C0824,Canada,Website,Chunky Hoops,Hoops,1,24,10
+#2830,2025-12-13,C1339,Australia,Instagram,Ear Cuff,Cuffs,2,13,0
+#1748,2025-07-10,C0054,United States,WhatsApp,Leaf Drops,Drops,1,22,0
+#1391,2025-04-12,C0108,United States,Instagram,Twist Hoops,Hoops,1,20,15
+#2285,2025-10-11,C0939,United States,Instagram,Star Studs,Studs,1,12,10
+#1583,2025-05-30,C0432,India,Instagram,Mini Hoops,Hoops,2,16,0
+#2709,2025-11-27,C1251,United States,Instagram,Chunky Hoops,Hoops,1,24,10
+#2398,2025-10-24,C1010,United States,Website,Chunky Hoops,Hoops,2,24,15
+#2293,2025-10-12,C0032,United States,Website,Bar Drops,Drops,1,19,0
+#1378,2025-04-09,C0284,United States,Website,Everyday Set of 3,Sets,2,39,0
+#2907,2025-12-23,C1398,United States,Website,Pearl Studs,Studs,1,14,10
+#1111,2025-02-06,C0086,Germany,Website,STAR STUDS,Studs,1,12,0
+#2694,2025-11-26,C0481,Australia,instagram ,Star Studs,Studs,1,12,0
+#2847,2025-12-15,C1349,United States,Instagram,Pearl Studs,Studs,1,$14,15
+#1229,2025-03-03,C0084,United Kingdom,Website,Leaf Drops,Drops,1,22,0
+#2194,2025-10-01,C0870,Australia,Website,Star Studs,Studs,1,12,10
+#1011,2025-01-05,C0010,United Kingdom,Website,Pearl Studs,Studs,1,$14,0
+#2262,2025-10-08,C0893,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2850,2025-12-15,C1351,United States,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#1055,2025-01-18,C0046,United Kingdom,Instagram,Bar Drops,Drops,1,19,0
+#2368,2025-10-21,C0994,Australia,Website,Pearl Studs,Studs,1,14,0
+#2400,2025-10-25,C1011,Germany,Instagram,Mini Hoops,Hoops,1,$16,0
+#1965,2025-08-20,C0448,Germany,Instagram,Everyday Set of 3,Sets,1,39,0
+#2102,2025-09-14,C0801,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2449,2025-10-30,C0138,Canada,Instagram,Bar Drops,Drops,1,19,0
+#2894,2025-12-21,C1386,Australia,Instagram,Leaf Drops,Drops,1,22,0
+#2047,2025-09-04,C0765,United States,Website,Chunky Hoops,Hoops,1,24,0
+#1586,2025-05-31,C0435,Germany,Website,Twist Hoops,Hoops,1,20,0
+#2468,2025-11-01,C1016,Canada,Website,Chunky Hoops,Hoops,1,24,0
+#1818,2025-07-24,C0592,United States,Instagram,Leaf Drops,Drops,1,22,15
+#1294,2025-03-18,C0223,India,Website,Twist Hoops,Hoops,1,20,0
+#2275,2025-10-10,C0932,United States,Instagram,Star Studs,Studs,1,12,0
+#1118,2025-02-08,C0076,United States,Website,Twist Hoops,Hoops,1,20,0
+#2693,2025-11-26,C1240,United States,WhatsApp,Star Studs,Studs,1,12,0
+#2921,2025-12-26,C1409,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1436,2025-04-23,C0256,United Kingdom,Website,Ear Cuff,Cuffs,1,13,0
+#1710,2025-07-02,C0511,Australia,website ,Mini Hoops,Hoops,1,16,15
+#2511,2025-11-06,C1098,Germany,Instagram,Leaf Drops,Drops,1,22,0
+#2803,2025-12-10,C0359,United Kingdom,Website,Mini Hoops,Hoops,2,16,0
+#1859,2025-08-03,C0616,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#2540,2025-11-09,C1122,United Kingdom,Instagram,Ear Cuff,Cuffs,2,13,0
+#1391,2025-04-12,C0108,United States,Instagram,Pearl Studs,Studs,1,14,15
+#2671,2025-11-23,C1225,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2843,2025-12-15,C1347,Canada,Instagram,Star Studs,Studs,1,12,0
+#1843,2025-07-30,C0483,India,Website,Everyday Set of 3,Sets,1,39,15
+#2829,2025-12-13,C1338,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1451,2025-04-27,C0293,United States,WhatsApp,Star Studs,Studs,1,12,0
+#1738,2025-07-07,C0537,India,Instagram,Star Studs,Studs,1,12,0
+#2654,2025-11-21,C1213,United States,Website,Leaf Drops,Drops,1,22,10
+#2192,2025-09-30,C0276,United States,Instagram,Pearl Studs,Studs,2,14,0
+#1563,2025-05-25,C0269,United States,Instagram,Knot Studs,Studs,1,15,0
+#2816,2025-12-11,C1328,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,15
+#1126,2025-02-10,C0044,Germany,WhatsApp,LEAF DROPS,Drops,1,$22,0
+#1173,2025-02-19,C0131,Canada,whatsapp ,Ear Cuff,Cuffs,1,13,10
+#1753,2025-07-11,C0410,United States,Website,Leaf Drops,Drops,1,22,15
+#2155,2025-09-25,C0210,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#2946,2025-12-31,C1428,Canada,Instagram,Chunky Hoops,Hoops,1,24,10
+#1104,2025-02-05,C0054,United States,Website,Mini Hoops,Hoops,1,16,0
+#1104,2025-02-05,C0054,United States,Website,Pearl Studs,Studs,1,14,0
+#1061,2025-01-21,C0052,United States,Website,Bar Drops,Drops,1,19,0
+#1485,2025-05-06,C0362,United States,Pop-up stall,Bar Drops,Drops,1,19,10
+#1220,2025-03-01,C0168,Canada,Website,Ear Cuff,Cuffs,1,13,10
+#1063,2025-01-22,C0054,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2735,2025-11-30,C0591,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#2377,2025-10-22,C1000,United Kingdom,WhatsApp,Pearl Studs,Studs,1,14,0
+#1650,2025-06-15,C0359,United Kingdom,Website,Mini Hoops,Hoops,1,16,0
+#2347,2025-10-18,C0981,United States,Instagram,Knot Studs,Studs,2,15,10
+#1725,2025-07-06,C0525,India,Instagram,Knot Studs,Studs,2,15,0
+#1978,2025-08-23,C0708,United States,Instagram,Everyday Set of 3,Sets,2,39,0
+#2619,2025-11-18,C1184,Australia,Website,Twist Hoops,Hoops,2,20,0
+#2052,2025-09-05,C0768,United States,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2597,2025-11-15,C1164,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,0
+#2029,2025-08-31,C0749,United States,WhatsApp,Mini Hoops,Hoops,1,16,0
+#1699,2025-06-30,C0507,United States,WhatsApp,Knot Studs,Studs,1,15,0
+#1600,2025-06-02,C0444,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2558,2025-11-11,C0789,,Instagram,Leaf Drops,Drops,2,22,0
+#1799,2025-07-20,C0580,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#1800,2025-07-21,C0581,United Kingdom,Website,Ear Cuff,Cuffs,1,13,10
+#2607,2025-11-16,C1173,India,Instagram,Star Studs,Studs,1,12,0
+#2443,2025-10-29,C0250,Australia,Instagram,Chunky Hoops,Hoops,1,24,10
+#1285,2025-03-17,C0215,United States,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1769,2025-07-15,C0557,United Kingdom,WhatsApp,Pearl Studs,Studs,1,14,0
+#1056,2025-01-18,C0047,United States,Website,Pearl Studs,Studs,1,14,0
+#2563,2025-11-11,C0781,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#2897,2025-12-22,C1389,Canada,instagram ,Mini Hoops,Hoops,1,16,0
+#1081,2025-01-26,C0038,India,Instagram,Leaf Drops,Drops,1,22,0
+#2711,2025-11-27,C0436,Australia,Instagram,Knot Studs,Studs,1,15,0
+#2108,2025-09-14,C0805,Canada,website ,Pearl Studs,Studs,1,14,0
+#2098,2025-09-14,C0799,United Kingdom,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2052,2025-09-05,C0768,United States,WhatsApp,Star Studs,Studs,1,12,0
+#2159,2025-09-26,C0138,Canada,Instagram,Ear Cuff,Cuffs,1,13,10
+#2089,2025-09-12,C0794,United Kingdom,Website,Twist Hoops,Hoops,2,20,0
+#2414,2025-10-26,C0377,Canada,Instagram,Pearl Studs,Studs,1,14,10
+#1444,2025-04-25,C0331,Germany,Pop-up stall,Knot Studs,Studs,1,15,0
+#2330,2025-10-16,C0409,India,Instagram,Everyday Set of 3,Sets,2,39,15
+#2314,2025-10-14,C0957,Canada,website ,Mini Hoops,Hoops,1,16,10
+#1670,2025-06-22,C0488,India,Website,Bar Drops,Drops,1,19,0
+#2628,2025-11-19,C1192,India,Website,Ear Cuff,Cuffs,1,13,0
+#1443,2025-04-25,C0330,United States,instagram ,Chunky Hoops,Hoops,1,24,0
+#1166,2025-02-17,C0127,Canada,Website,Twist Hoops,Hoops,1,20,10
+#2541,2025-11-09,C1123,Canada,Website,Twist Hoops,Hoops,1,20,0
+#2434,2025-10-28,C0822,Canada,Instagram,Bar Drops,Drops,1,$19,0
+#2283,2025-10-10,C0691,United States,Instagram,Star Studs,Studs,1,12,10
+#2865,2025-12-17,C1363,United States,website ,Twist Hoops,Hoops,1,20,10
+#1914,2025-08-10,C0662,India,Instagram,Pearl Studs,Studs,2,14,15
+#2067,2025-09-07,C0779,United States,whatsapp ,Knot Studs,Studs,1,15,0
+#2094,2025-09-13,C0011,,Instagram,Twist Hoops,Hoops,1,20,10
+#2225,2025-10-04,C0494,Australia,Website,Knot Studs,Studs,1,15,0
+#2121,2025-09-16,C0507,,WhatsApp,Star Studs,Studs,1,12,0
+#1243,2025-03-06,C0045,United Kingdom,WhatsApp,Star Studs,Studs,1,12,0
+#2654,2025-11-21,C1213,United States,Website,Pearl Studs,Studs,1,14,10
+#2703,2025-11-27,C1064,Germany,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2575,2025-11-13,C1148,India,Instagram,Star Studs,Studs,1,12,15
+#1697,2025-06-29,C0002,United Kingdom,Instagram,Everyday Set of 3,Sets,1,39,0
+#2453,2025-10-30,C1050,Australia,WhatsApp,Twist Hoops,Hoops,1,20,10
+#1775,2025-07-16,C0152,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#2565,2025-11-12,C1140,Germany,instagram ,Everyday Set of 3,Sets,1,39,10
+#1948,2025-08-17,C0252,United States,instagram ,Twist Hoops,Hoops,2,20,0
+#2488,2025-11-05,C1080,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#1504,2025-05-12,C0374,Germany,Instagram,Twist Hoops,Hoops,1,20,0
+#2326,2025-10-16,C0967,Australia,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1963,2025-08-19,C0696,Canada,Instagram,Ear Cuff,Cuffs,1,13,10
+#1303,2025-03-22,C0228,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#1207,2025-02-26,C0157,United Kingdom,Website,Mini Hoops,Hoops,1,16,10
+#1744,2025-07-09,C0543,United States,Pop-up stall,Knot Studs,Studs,1,15,0
+#2678,2025-11-23,C1231,Australia,Instagram,Everyday Set of 3,Sets,1,39,10
+#2143,2025-09-21,C0833,United States,Instagram,Bar Drops,Drops,1,19,15
+#1709,2025-07-02,C0072,United States,Instagram,STAR STUDS,Studs,2,12,0
+#2503,2025-11-06,C0502,India,website ,Twist Hoops,Hoops,1,20,0
+#2201,2025-10-01,C0876,United States,Instagram,Everyday Set of 3,Sets,1,39,10
+#1662,2025-06-19,C0484,Canada,Instagram,Star Studs,Studs,1,12,0
+#1589,2025-05-31,C0437,Australia,Instagram,Chunky Hoops,Hoops,1,24,10
+#1180,2025-02-20,C0137,United States,Website,Mini Hoops,Hoops,1,16,0
+#2038,2025-09-02,C0757,Australia,Instagram,Ear Cuff,Cuffs,1,13,0
+#2951,2025-12-31,C1105,Australia,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#1983,2025-08-24,C0592,United States,Website,Chunky Hoops,Hoops,1,24,0
+#2908,2025-12-24,C1152,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,0
+#2542,2025-11-09,C1124,United Kingdom,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1512,2025-05-14,C0382,Canada,Pop-up stall,Ear Cuff,Cuffs,2,13,0
+#1680,2025-06-24,C0497,United States,Instagram,CHUNKY HOOPS,Hoops,1,24,0
+#1352,2025-04-01,C0267,Germany,Instagram,Chunky Hoops,Hoops,1,24,0
+#1668,2025-06-21,C0020,Germany,Website,Twist Hoops,Hoops,1,20,15
+#1567,2025-05-26,C0421,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2286,2025-10-11,C0846,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#2538,2025-11-09,C0939,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2216,2025-10-03,C0886,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#1239,2025-03-05,C0181,United Kingdom,Pop-up stall,Chunky Hoops,Hoops,1,24,0
+#1518,2025-05-15,C0387,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#1431,2025-04-22,C0323,United States,Website,Mini Hoops,Hoops,1,16,0
+#1802,2025-07-21,C0582,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#2585,2025-11-14,C1155,Germany,Instagram,Knot Studs,Studs,1,15,10
+#2197,2025-10-01,C0872,United States,WhatsApp,Ear Cuff,Cuffs,1,13,15
+#2356,2025-10-19,C0405,United Kingdom,Instagram,Ear Cuff,Cuffs,2,13,0
+#1638,2025-06-14,C0104,Germany,Instagram,Leaf Drops,Drops,1,22,0
+#2523,2025-11-08,C1108,United States,instagram ,Knot Studs,Studs,1,15,0
+#2416,2025-10-26,C1023,Australia,Website,Mini Hoops,Hoops,1,16,0
+#2271,2025-10-09,C0930,United States,Website,Chunky Hoops,Hoops,1,24,0
+#2405,2025-10-25,C1015,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1510,2025-05-14,C0380,,WhatsApp,Twist Hoops,Hoops,2,20,0
+#2098,2025-09-14,C0799,United Kingdom,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2607,2025-11-16,C1173,India,Instagram,Leaf Drops,Drops,1,22,0
+#1310,2025-03-22,C0234,Germany,Pop-up stall,Leaf Drops,Drops,1,22,0
+#1901,2025-08-09,C0652,India,Website,Mini Hoops,Hoops,1,16,0
+#2537,2025-11-09,C1120,United States,Website,Leaf Drops,Drops,1,22,0
+#1288,2025-03-18,C0218,Canada,Instagram,Twist Hoops,Hoops,1,20,0
+#1580,2025-05-29,C0429,United States,Instagram,Star Studs,Studs,1,12,15
+#2255,2025-10-07,C0915,Canada,Instagram,Chunky Hoops,Hoops,1,24,15
+#2661,2025-11-22,C1219,United States,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2632,2025-11-19,C0810,Canada,whatsapp ,Mini Hoops,Hoops,1,16,0
+#2308,2025-10-13,C0952,Canada,Website,Leaf Drops,Drops,1,22,10
+#2090,2025-09-12,C0769,Germany,Instagram,Pearl Studs,Studs,1,14,0
+#1384,2025-04-10,C0288,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,0
+#1153,2025-02-15,C0120,Canada,Instagram,Everyday Set of 3,Sets,1,39,0
+#1631,2025-06-13,C0427,United States,Pop-up stall,Pearl Studs,Studs,1,14,15
+#2366,2025-10-20,C0992,Germany,Website,Chunky Hoops,Hoops,1,24,10
+#2335,2025-10-16,C0973,United States,Instagram,Everyday Set of 3,Sets,1,$39,0
+#1643,2025-06-14,C0402,Australia,Instagram,Star Studs,Studs,1,12,0
+#1895,2025-08-08,C0648,United Kingdom,Instagram,Chunky Hoops,Hoops,1,24,0
+#1575,2025-05-28,C0286,Canada,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#1878,2025-08-05,C0633,United States,Instagram,Twist Hoops,Hoops,1,20,15
+#1243,2025-03-06,C0045,United Kingdom,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1985,2025-08-24,C0714,Germany,Website,Pearl Studs,Studs,1,$14,0
+#1844,2025-07-30,C0606,United States,Website,TWIST HOOPS,Hoops,2,20,0
+#1679,2025-06-24,C0496,Australia,Instagram,Everyday Set of 3,Sets,1,39,10
+#1854,2025-08-02,C0468,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2656,2025-11-21,C0713,United States,Instagram,Star Studs,Studs,1,12,0
+#1494,2025-05-08,C0024,Germany,Website,Chunky Hoops,Hoops,1,24,0
+#2499,2025-11-06,C1089,Australia,Instagram,Twist Hoops,Hoops,1,20,10
+#1428,2025-04-21,C0321,India,Instagram,Star Studs,Studs,1,12,0
+#1071,2025-01-25,C0060,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1459,2025-04-28,C0330,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#1982,2025-08-23,C0712,Australia,Instagram,Bar Drops,Drops,1,19,0
+#1351,2025-04-01,C0167,India,WhatsApp,Leaf Drops,Drops,1,22,0
+#2757,2025-12-03,C1286,Germany,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1714,2025-07-03,C0515,United States,Instagram,Pearl Studs,Studs,1,14,10
+#1062,2025-01-22,C0053,Germany,Website,Star Studs,Studs,1,12,0
+#1776,2025-07-16,C0563,Canada,WhatsApp,Knot Studs,Studs,1,15,15
+#1638,2025-06-14,C0104,Germany,Instagram,Chunky Hoops,Hoops,1,24,0
+#2032,2025-09-01,C0752,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2218,2025-10-04,C0888,Canada,Instagram,Knot Studs,Studs,1,15,0
+#2522,2025-11-08,C1107,Australia,Instagram,Pearl Studs,Studs,1,14,0
+#1169,2025-02-18,C0124,India,WhatsApp,Pearl Studs,Studs,1,14,0
+#1664,2025-06-20,C0485,United States,Instagram,Star Studs,Studs,1,12,0
+#1881,2025-08-06,C0635,Australia,Website,Chunky Hoops,Hoops,1,24,10
+#1662,2025-06-19,C0484,Canada,Instagram,Leaf Drops,Drops,2,22,0
+#1997,2025-08-26,C0723,Australia,WhatsApp,Pearl Studs,Studs,1,14,10
+#2312,2025-10-14,C0955,United States,Instagram,Leaf Drops,Drops,1,22,15
+#2164,2025-09-26,C0847,Canada,Website,Everyday Set of 3,Sets,1,39,15
+#1004,2025-01-01,C0004,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#1175,2025-02-19,C0133,India,Pop-up stall,Knot Studs,Studs,1,15,15
+#1013,2025-01-06,C0012,Germany,Instagram,Knot Studs,Studs,1,15,0
+#2534,2025-11-09,C1117,United Kingdom,Website,Everyday Set of 3,Sets,1,39,0
+#2387,2025-10-23,C0055,India,Instagram,Ear Cuff,Cuffs,1,13,0
+#2579,2025-11-14,C0837,Australia,WhatsApp,Bar Drops,Drops,1,19,15
+#2639,2025-11-20,C1200,United States,Instagram,Pearl Studs,Studs,1,14,15
+#2752,2025-12-02,C1282,United States,Website,Chunky Hoops,Hoops,1,24,0
+#1573,2025-05-28,C0424,United States,instagram ,Everyday Set of 3,Sets,2,39,0
+#1902,2025-08-09,C0653,United States,WhatsApp,Leaf Drops,Drops,1,22,0
+#1930,2025-08-14,C0673,United States,WhatsApp,Everyday Set of 3,Sets,1,39,15
+#2902,2025-12-23,C1394,United States,Instagram,Pearl Studs,Studs,1,$14,0
+#1184,2025-02-21,C0037,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#2266,2025-10-09,C0925,United Kingdom,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#2099,2025-09-14,C0747,Australia,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2577,2025-11-14,C0838,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1133,2025-02-11,C0103,India,Instagram,Leaf Drops,Drops,1,22,0
+#2734,2025-11-30,C1270,United Kingdom,Instagram,Leaf Drops,Drops,1,22,15
+#2218,2025-10-04,C0888,Canada,Instagram,Pearl Studs,Studs,1,14,0
+#2138,2025-09-20,C0829,Canada,WhatsApp,TWIST HOOPS,Hoops,2,20,15
+#2200,2025-10-01,C0875,Canada,Website,Pearl Studs,Studs,1,14,0
+#1369,2025-04-07,C0020,Germany,Instagram,Twist Hoops,Hoops,1,20,0
+#2713,2025-11-28,C1254,United States,WhatsApp,Twist Hoops,Hoops,1,20,15
+#2421,2025-10-27,C1027,United States,WhatsApp,Pearl Studs,Studs,1,14,0
+#2159,2025-09-26,C0138,Canada,Instagram,Leaf Drops,Drops,1,22,10
+#2126,2025-09-17,C0820,United States,Instagram,Bar Drops,Drops,1,19,0
+#2749,2025-12-02,C1279,United States,Website,Star Studs,Studs,2,12,10
+#2502,2025-11-06,C1092,Australia,Website,Mini Hoops,Hoops,1,16,0
+#1171,2025-02-19,C0130,Germany,Instagram,Star Studs,Studs,1,12,0
+#1430,2025-04-21,C0227,United States,Instagram,Bar Drops,Drops,1,19,0
+#1163,2025-02-16,C0125,United States,Website,Star Studs,Studs,1,12,0
+#1234,2025-03-04,C0177,India,Website,MINI HOOPS,Hoops,1,16,0
+#2006,2025-08-28,C0730,Germany,WhatsApp,Everyday Set of 3,Sets,2,39,0
+#2356,2025-10-19,C0405,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#1759,2025-07-12,C0550,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1768,2025-07-14,C0556,Canada,Instagram,Star Studs,Studs,1,12,0
+#1791,2025-07-19,C0575,Canada,Instagram,Mini Hoops,Hoops,1,16,10
+#1330,2025-03-28,C0250,Australia,Pop-up stall,Star Studs,Studs,1,12,0
+#1675,2025-06-23,C0493,United States,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2161,2025-09-26,C0846,United Kingdom,Pop-up stall,Leaf Drops,Drops,1,22,0
+#1395,2025-04-12,C0293,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#2842,2025-12-14,C1068,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2063,2025-09-07,C0777,United States,website ,Twist Hoops,Hoops,1,20,0
+#2514,2025-11-07,C1100,United Kingdom,Website,Star Studs,Studs,1,12,0
+#2902,2025-12-23,C1394,United States,instagram ,MINI HOOPS,Hoops,1,16,0
+#2433,2025-10-28,C1036,United States,Website,Twist Hoops,Hoops,1,20,15
+#2754,2025-12-02,C0031,Australia,Website,Twist Hoops,Hoops,1,20,0
+#2791,2025-12-08,C1312,Canada,Website,Pearl Studs,Studs,1,14,15
+#1565,2025-05-26,C0419,United Kingdom,Website,Mini Hoops,Hoops,1,16,10
+#2480,2025-11-03,C1072,United States,Website,Twist Hoops,Hoops,1,20,0
+#2877,2025-12-19,C1373,Canada,Instagram,Ear Cuff,Cuffs,1,13,0
+#1046,2025-01-16,C0037,United States,Pop-up stall,Leaf Drops,Drops,1,22,0
+#2101,2025-09-14,C0800,United States,Instagram,Twist Hoops,Hoops,2,20,10
+#1570,2025-05-27,C0019,Germany,Instagram,Star Studs,Studs,1,12,0
+#1009,2025-01-04,C0008,India,Pop-up stall,Twist Hoops,Hoops,2,20,0
+#2428,2025-10-27,C1033,United Kingdom,Pop-up stall,Everyday Set of 3,Sets,1,39,10
+#2548,2025-11-10,C0436,Australia,Website,Mini Hoops,Hoops,1,16,10
+#1644,2025-06-15,C0472,Canada,Website,Leaf Drops,Drops,1,22,0
+#2014,2025-08-29,C0737,Australia,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1128,2025-02-10,C0099,Canada,Website,Pearl Studs,Studs,1,14,15
+#1696,2025-06-29,C0348,,WhatsApp,Star Studs,Studs,1,12,0
+#2757,2025-12-03,C1286,Germany,WhatsApp,Leaf Drops,Drops,1,22,0
+#2817,2025-12-11,C1329,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#1871,2025-08-05,C0627,United States,Website,Pearl Studs,Studs,1,14,0
+#2162,2025-09-26,C0033,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#2547,2025-11-10,C1127,United States,Instagram,Leaf Drops,Drops,2,22,15
+#2815,2025-12-11,C1327,United States,Instagram,Twist Hoops,Hoops,2,20,0
+#2008,2025-08-29,C0689,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#2256,2025-10-07,C0916,Australia,Instagram,Mini Hoops,Hoops,1,16,0
+#2749,2025-12-02,C1279,United States,Website,Everyday Set of 3,Sets,2,39,10
+#1112,2025-02-06,C0058,United States,Instagram,Twist Hoops,Hoops,1,20,10
+#2827,2025-12-13,C0805,Canada,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2022,2025-08-30,C0148,United States,Website,Leaf Drops,Drops,1,22,0
+#2442,2025-10-29,C1041,Australia,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#2304,2025-10-13,C0950,Australia,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#2772,2025-12-05,C1297,Germany,Instagram,Mini Hoops,Hoops,1,16,0
+#2627,2025-11-19,C1191,United States,Website,Mini Hoops,Hoops,1,16,10
+#2412,2025-10-26,C1020,United States,Website,Mini Hoops,Hoops,1,16,0
+#1824,2025-07-25,C0593,United States,Instagram,Chunky Hoops,Hoops,1,24,15
+#1704,2025-07-01,C0290,Australia,whatsapp ,Everyday Set of 3,Sets,1,39,0
+#1396,2025-04-13,C0157,United Kingdom,Instagram,Knot Studs,Studs,2,15,0
+#2594,2025-11-15,C1161,Canada,instagram ,Ear Cuff,Cuffs,1,13,15
+#1639,2025-06-14,C0203,Canada,Website,Twist Hoops,Hoops,1,20,0
+#1911,2025-08-10,C0660,Canada,Website,Knot Studs,Studs,1,15,10
+#2444,2025-10-29,C1042,United States,Instagram,Pearl Studs,Studs,1,14,15
+#1192,2025-02-23,C0144,United States,Instagram,Everyday Set of 3,Sets,1,39,0
+#2404,2025-10-25,C1014,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,0
+#1189,2025-02-22,C0141,United States,WhatsApp,Twist Hoops,Hoops,1,20,0
+#1641,2025-06-14,C0470,Australia,Website,Leaf Drops,Drops,1,22,0
+#2609,2025-11-17,C1174,United States,Instagram,Chunky Hoops,Hoops,1,24,0
+#2579,2025-11-14,C0837,Australia,WhatsApp,Everyday Set of 3,Sets,1,39,15
+#2172,2025-09-27,C0854,India,Website,Pearl Studs,Studs,1,14,15
+#1613,2025-06-06,C0453,Australia,Website,Twist Hoops,Hoops,1,20,0
+#2477,2025-11-03,C1069,United States,Website,Ear Cuff,Cuffs,1,13,0
+#2728,2025-11-30,C1265,United States,Website,Twist Hoops,Hoops,1,20,0
+#1339,2025-03-30,C0099,Canada,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#2153,2025-09-25,C0842,United States,Instagram,Ear Cuff,Cuffs,1,13,10
+#2379,2025-10-22,C0795,Canada,Instagram,Star Studs,Studs,1,$12,0
+#1032,2025-01-11,C0008,India,Instagram,Mini Hoops,Hoops,1,16,0
+#1116,2025-02-07,C0090,United States,Instagram,Star Studs,Studs,1,12,10
+#1204,2025-02-25,C0154,Australia,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#2949,2025-12-31,C1429,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#2372,2025-10-21,C0997,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#1406,2025-04-15,C0301,United Kingdom,Instagram,TWIST HOOPS,Hoops,1,20,0
+#1598,2025-06-01,C0443,Canada,Instagram,Mini Hoops,Hoops,1,16,0
+#1639,2025-06-14,C0203,Canada,website ,Leaf Drops,Drops,1,22,0
+#1871,2025-08-05,C0627,United States,Website,Mini Hoops,Hoops,1,16,0
+#2289,2025-10-11,C0942,United States,Website,PEARL STUDS,Studs,1,$14,0
+#2204,2025-10-02,C0519,United Kingdom,Instagram,Twist Hoops,Hoops,1,$20,0
+#2508,2025-11-06,C0038,India,WhatsApp,Everyday Set of 3,Sets,1,39,10
+#2213,2025-10-03,C0884,Canada,Instagram,LEAF DROPS,Drops,1,22,0
+#1658,2025-06-18,C0482,Australia,instagram ,Pearl Studs,Studs,1,14,0
+#1767,2025-07-14,C0555,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1839,2025-07-29,C0604,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#2621,2025-11-18,C1105,Australia,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#2298,2025-10-12,C0945,Australia,Website,Twist Hoops,Hoops,1,20,0
+#2302,2025-10-12,C0949,Germany,Instagram,Bar Drops,Drops,1,19,0
+#2781,2025-12-06,C1303,Canada,Website,Mini Hoops,Hoops,1,16,0
+#2182,2025-09-28,C0862,United Kingdom,Instagram,Leaf Drops,Drops,2,22,10
+#1057,2025-01-19,C0048,United States,Instagram,Pearl Studs,Studs,1,14,0
+#1335,2025-03-30,C0255,United States,Instagram,Knot Studs,Studs,1,15,0
+#2606,2025-11-16,C1172,,Instagram,Pearl Studs,Studs,1,14,0
+#2679,2025-11-23,C0015,Germany,Website,Knot Studs,Studs,1,15,0
+#1165,2025-02-16,C0055,India,WhatsApp,Pearl Studs,Studs,1,14,10
+#2861,2025-12-17,C0744,United States,Instagram,Star Studs,Studs,1,12,0
+#2781,2025-12-06,C1303,Canada,Website,Everyday Set of 3,Sets,1,39,0
+#2940,2025-12-29,C1423,United States,Website,Mini Hoops,Hoops,1,16,10
+#2869,2025-12-18,C1366,United Kingdom,Instagram,Star Studs,Studs,1,12,10
+#2744,2025-12-01,C1276,United States,whatsapp ,Twist Hoops,Hoops,1,20,0
+#2195,2025-10-01,C0096,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1131,2025-02-11,C0101,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1692,2025-06-28,C0505,United States,Instagram,Twist Hoops,Hoops,2,20,0
+#1700,2025-06-30,C0121,,Website,Twist Hoops,Hoops,1,20,0
+#2145,2025-09-22,C0835,Canada,Website,Pearl Studs,Studs,2,14,10
+#1945,2025-08-17,C0684,Australia,WhatsApp,EAR CUFF,Cuffs,1,13,10
+#2024,2025-08-31,C0745,India,WhatsApp,Mini Hoops,Hoops,2,16,0
+#1034,2025-01-12,C0028,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,0
+#2822,2025-12-12,C1333,United States,Pop-up stall,Knot Studs,Studs,1,15,0
+#1873,2025-08-05,C0628,Australia,Instagram,Ear Cuff,Cuffs,1,13,0
+#1344,2025-03-31,C0101,United States,Instagram,Mini Hoops,Hoops,1,16,15
+#2947,2025-12-31,C1273,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,15
+#2796,2025-12-09,C1315,United States,Instagram,Everyday Set of 3,Sets,1,39,15
+#2347,2025-10-18,C0981,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#1073,2025-01-25,C0059,Australia,Instagram,BAR DROPS,Drops,1,19,10
+#1316,2025-03-24,C0091,United States,Website,Star Studs,Studs,1,12,15
+#2375,2025-10-22,C0999,United States,WhatsApp,PEARL STUDS,Studs,1,14,0
+#1460,2025-04-29,C0341,Australia,Instagram,Pearl Studs,Studs,1,14,0
+#2233,2025-10-05,C0901,United States,Website,Twist Hoops,Hoops,1,20,10
+#1515,2025-05-15,C0385,Canada,WhatsApp,Mini Hoops,Hoops,1,16,10
+#2582,2025-11-14,C1153,Australia,Instagram,Bar Drops,Drops,1,19,0
+#2307,2025-10-13,C0159,Australia,Pop-up stall,TWIST HOOPS,Hoops,1,20,0
+#2645,2025-11-20,C1205,United Kingdom,Website,Pearl Studs,Studs,1,14,10
+#1021,2025-01-08,C0016,India,instagram ,Mini Hoops,Hoops,1,16,0
+#1122,2025-02-08,C0094,India,Instagram,Chunky Hoops,Hoops,1,24,10
+#1700,2025-06-30,C0121,United States,Website,Ear Cuff,Cuffs,1,13,0
+#2520,2025-11-07,C0532,United States,WhatsApp,Twist Hoops,Hoops,1,20,10
+#1142,2025-02-12,C0111,United Kingdom,Instagram,Pearl Studs,Studs,1,14,0
+#1352,2025-04-01,C0267,Germany,Instagram,Twist Hoops,Hoops,1,20,0
+#2429,2025-10-27,C0697,Canada,Instagram,Chunky Hoops,Hoops,1,24,0
+#1461,2025-04-29,C0342,Australia,WhatsApp,Knot Studs,Studs,1,15,0
+#1032,2025-01-11,C0008,India,Instagram,Ear Cuff,Cuffs,1,13,0
+#1265,2025-03-10,C0168,Canada,Instagram,Twist Hoops,Hoops,1,20,10
+#1483,2025-05-05,C0360,Canada,instagram ,Mini Hoops,Hoops,1,16,10
+#1399,2025-04-13,C0178,Germany,Website,Chunky Hoops,Hoops,1,24,10
+#1330,2025-03-28,C0250,Australia,Pop-up stall,Twist Hoops,Hoops,1,20,0
+#2359,2025-10-20,C0988,India,Instagram,Star Studs,Studs,1,12,10
+#1806,2025-07-22,C0032,United States,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1028,2025-01-09,C0024,Germany,Instagram,Twist Hoops,Hoops,1,20,0
+#2753,2025-12-02,C1283,United Kingdom,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#1683,2025-06-25,C0254,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#2252,2025-10-07,C0035,United States,Instagram,Pearl Studs,Studs,1,14,0
+#2050,2025-09-05,C0767,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#2768,2025-12-04,C1294,United Kingdom,Website,Ear Cuff,Cuffs,1,13,0
+#2291,2025-10-11,C0189,United States,Website,Bar Drops,Drops,1,19,0
+#2629,2025-11-19,C1193,Australia,Instagram,Leaf Drops,Drops,1,22,10
+#2295,2025-10-12,C0423,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#2470,2025-11-02,C1063,United States,Website,Bar Drops,Drops,1,19,10
+#1584,2025-05-30,C0433,Germany,Instagram,Ear Cuff,Cuffs,1,13,15
+#2362,2025-10-20,C0990,United States,Instagram,Star Studs,Studs,1,12,0
+#2441,2025-10-28,C0059,Australia,Pop-up stall,Ear Cuff,Cuffs,1,13,0
+#1219,2025-03-01,C0167,,WhatsApp,Bar Drops,Drops,1,19,0
+#1197,2025-02-25,C0030,United States,Website,Chunky Hoops,Hoops,2,24,0
+#1453,2025-04-27,C0335,United States,Website,Ear Cuff,Cuffs,2,13,0
+#1465,2025-05-01,C0276,United States,Instagram,Twist Hoops,Hoops,1,20,0
+#1441,2025-04-25,C0181,United Kingdom,Instagram,Star Studs,Studs,1,12,10
+#2309,2025-10-13,C0953,United Kingdom,Instagram,Knot Studs,Studs,1,15,0
+#1594,2025-06-01,C0406,Germany,Instagram,Ear Cuff,Cuffs,1,13,0
+#1278,2025-03-15,C0208,Germany,Website,Twist Hoops,Hoops,1,20,0
+#2525,2025-11-08,C1110,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#1248,2025-03-07,C0187,United Kingdom,Instagram,Twist Hoops,Hoops,2,20,0
+#2819,2025-12-12,C1331,United Kingdom,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#1554,2025-05-24,C0169,Australia,Instagram,Ear Cuff,Cuffs,2,13,0
+#1033,2025-01-11,C0027,Australia,Pop-up stall,Pearl Studs,Studs,1,14,15
+#2394,2025-10-24,C1007,United States,Pop-up stall,Pearl Studs,Studs,1,14,0
+#2590,2025-11-15,C1158,Australia,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2156,2025-09-25,C0307,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,0
+#2459,2025-10-31,C1054,United Kingdom,Instagram,Ear Cuff,Cuffs,1,13,0
+#1286,2025-03-17,C0216,Canada,Instagram,Leaf Drops,Drops,1,22,0
+#1772,2025-07-16,C0560,United States,Instagram,Mini Hoops,Hoops,1,16,10
+#1806,2025-07-22,C0032,United States,WhatsApp,Bar Drops,Drops,1,19,0
+#2006,2025-08-28,C0730,Germany,WhatsApp,Mini Hoops,Hoops,2,16,0
+#1531,2025-05-18,C0397,United Kingdom,Website,Ear Cuff,Cuffs,1,13,0
+#2409,2025-10-26,C0837,Australia,WhatsApp,Everyday Set of 3,Sets,1,39,0
+#1693,2025-06-28,C0434,United States,Website,Twist Hoops,Hoops,1,20,0
+#2313,2025-10-14,C0956,Australia,Website,Mini Hoops,Hoops,1,16,10
+#1910,2025-08-10,C0659,Canada,Pop-up stall,Knot Studs,Studs,1,15,0
+#1023,2025-01-08,C0013,United States,WhatsApp,Mini Hoops,Hoops,1,16,15
+#1557,2025-05-24,C0413,Canada,Website,Leaf Drops,Drops,1,22,10
+#1730,2025-07-06,C0529,Germany,Instagram,Knot Studs,Studs,1,15,0
+#1341,2025-03-30,C0260,United States,Website,Everyday Set of 3,Sets,1,39,0
+#1864,2025-08-03,C0621,United States,Website,Bar Drops,Drops,1,19,0
+#2854,2025-12-16,C1355,Germany,Pop-up stall,Bar Drops,Drops,2,19,0
+#2784,2025-12-07,C1306,United Kingdom,Instagram,Leaf Drops,Drops,1,22,0
+#1657,2025-06-17,C0096,United States,Website,Mini Hoops,Hoops,1,16,0
+#2698,2025-11-26,C0218,Canada,Website,Everyday Set of 3,Sets,1,39,10
+#2175,2025-09-28,C0855,United Kingdom,Instagram,Mini Hoops,Hoops,1,16,10
+#1867,2025-08-04,C0624,Germany,Pop-up stall,MINI HOOPS,Hoops,1,16,0
+#1537,2025-05-19,C0085,United Kingdom,Instagram,Twist Hoops,Hoops,1,20,15
+#1062,2025-01-22,C0053,Germany,Website,Bar Drops,Drops,2,19,0
+#1819,2025-07-24,C0326,United States,Website,Everyday Set of 3,Sets,1,39,0
+#1988,2025-08-24,C0716,United States,WhatsApp,Star Studs,Studs,1,12,0
+#1935,2025-08-14,C0676,United States,whatsapp ,Knot Studs,Studs,2,15,10
+#2031,2025-08-31,C0751,India,instagram ,EAR CUFF,Cuffs,2,13,0
+#2643,2025-11-20,C0204,United Kingdom,Instagram,Star Studs,Studs,1,12,0
+#2122,2025-09-16,C0817,United Kingdom,instagram ,Bar Drops,Drops,1,19,0
+#1540,2025-05-20,C0404,United States,Pop-up stall,Everyday Set of 3,Sets,1,39,0
+#2872,2025-12-18,C1368,United States,WhatsApp,Mini Hoops,Hoops,1,16,10
+#1958,2025-08-18,C0586,Australia,WhatsApp,Everyday Set of 3,Sets,2,39,0
+#2373,2025-10-21,C0998,India,Website,Pearl Studs,Studs,1,14,15
+#2730,2025-11-30,C1267,India,Instagram,Everyday Set of 3,Sets,1,39,0
+#2207,2025-10-02,C0880,United States,WhatsApp,Star Studs,Studs,1,12,0
+#1182,2025-02-20,C0136,United States,Website,Chunky Hoops,Hoops,1,24,0
+#1666,2025-06-20,C0025,Canada,Instagram,Knot Studs,Studs,1,15,0
+#1847,2025-07-31,C0608,Australia,Website,Mini Hoops,Hoops,1,$16,10
+#1810,2025-07-22,C0253,United Kingdom,WhatsApp,Mini Hoops,Hoops,1,16,0
+#2793,2025-12-08,C0087,,Instagram,Twist Hoops,Hoops,1,$20,10
+#1544,2025-05-21,C0348,India,instagram ,CHUNKY HOOPS,Hoops,1,24,0
+#2835,2025-12-14,C1342,India,WhatsApp,Twist Hoops,Hoops,1,20,0
+#2042,2025-09-03,C0271,United States,Pop-up stall,Mini Hoops,Hoops,1,16,0
+#2589,2025-11-15,C1157,Germany,Instagram,Knot Studs,Studs,2,15,0
+#1222,2025-03-01,C0169,Australia,Instagram,Mini Hoops,Hoops,1,16,0
+#1205,2025-02-25,C0155,Germany,Instagram,Ear Cuff,Cuffs,1,13,10
+#1539,2025-05-20,C0297,Australia,Instagram,Star Studs,Studs,1,12,10
+#1132,2025-02-11,C0102,United States,Website,Twist Hoops,Hoops,1,20,15
+#1820,2025-07-24,C0198,Australia,WhatsApp,Chunky Hoops,Hoops,1,24,0
+#1939,2025-08-15,C0679,Australia,Instagram,Pearl Studs,Studs,1,14,0
+#2624,2025-11-19,C1188,United States,WhatsApp,Everyday Set of 3,Sets,1,39,10
+#1766,2025-07-13,C0080,India,Website,Star Studs,Studs,1,12,0
+#1276,2025-03-15,C0207,India,Website,Pearl Studs,Studs,1,14,15
+#2353,2025-10-18,C0822,Canada,instagram ,Twist Hoops,Hoops,1,20,0
+#2019,2025-08-30,C0741,Germany,Instagram,Bar Drops,Drops,1,19,0
+#1759,2025-07-12,C0550,United States,Instagram,Ear Cuff,Cuffs,1,13,0
+#2425,2025-10-27,C1030,Australia,WhatsApp,Twist Hoops,Hoops,1,$20,0
+#1636,2025-06-13,C0468,United States,Instagram,Mini Hoops,Hoops,1,16,0
+#1633,2025-06-13,C0465,India,Website,Mini Hoops,Hoops,1,16,0
+#2838,2025-12-14,C1343,United Kingdom,WhatsApp,Knot Studs,Studs,1,15,15
+#1261,2025-03-10,C0197,Australia,WhatsApp,Knot Studs,Studs,1,15,0
+#1245,2025-03-06,C0185,United States,Instagram,Bar Drops,Drops,1,19,0
+#2825,2025-12-12,C1335,Australia,Pop-up stall,Pearl Studs,Studs,1,14,15
+#1958,2025-08-18,C0586,Australia,WhatsApp,Ear Cuff,Cuffs,1,13,0
+#2144,2025-09-22,C0834,United States,Instagram,Ear Cuff,Cuffs,2,13,0
+#1645,2025-06-15,C0473,United Kingdom,Website,Star Studs,Studs,1,12,0
+#1152,2025-02-15,C0119,Australia,Instagram,Knot Studs,Studs,2,15,0
+#2120,2025-09-16,C0816,Germany,Instagram,Pearl Studs,Studs,1,$14,0
+#2800,2025-12-09,C1318,Canada,Website,Everyday Set of 3,Sets,1,39,0
+#1379,2025-04-09,C0285,United States,Website,Mini Hoops,Hoops,1,16,0
+#1848,2025-07-31,C0609,Canada,Instagram,Star Studs,Studs,1,12,0
+#1127,2025-02-10,C0098,United States,Website,Mini Hoops,Hoops,1,16,10
